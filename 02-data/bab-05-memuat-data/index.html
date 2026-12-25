@@ -1,0 +1,1628 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Belajar Orange Data Mining">
+      
+      
+      
+        <link rel="canonical" href="https://topekox.github.io/materi-orange-datamining/02-data/bab-05-memuat-data/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../bab-06-tipe-dan-peran-variabel/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Bab 5: Memuat Data - Belajar Orange Data Mining</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#bab-5-memuat-data" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-header__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Belajar Orange Data Mining
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Bab 5: Memuat Data
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: system (click for light)"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Theme: system (click for light)" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: light (click for dark)"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Theme: light (click for dark)" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: dark (click for system)"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Theme: dark (click for system)" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-nav__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Belajar Orange Data Mining
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../01-pengenalan/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 1: Pengenalan
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 1: Pengenalan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-01-pengenalan-data-mining/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 1: Pengenalan Data Mining
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-02-instalasi-dan-antarmuka/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 2: Instalasi dan Antarmuka
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-03-workflow-pertama/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 3: Workflow Pertama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-04-mengelola-workflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 4: Mengelola Workflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 2: Data
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 2: Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 5: Memuat Data
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 5: Memuat Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-memuat-berkas-dengan-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Memuat berkas dengan File
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-memuat-data-dari-alamat-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Memuat data dari alamat web
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-mencoba-csv-indonesia-di-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Mencoba CSV Indonesia di File
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-mengatur-impor-dengan-csv-file-import" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Mengatur impor dengan CSV File Import
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-mengunduh-data-contoh-dengan-datasets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E. Mengunduh data contoh dengan Datasets
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#f-mengenal-sql-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        F. Mengenal SQL Table
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-06-tipe-dan-peran-variabel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 6: Tipe dan Peran Variabel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-memuat-berkas-dengan-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Memuat berkas dengan File
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-memuat-data-dari-alamat-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Memuat data dari alamat web
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-mencoba-csv-indonesia-di-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Mencoba CSV Indonesia di File
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-mengatur-impor-dengan-csv-file-import" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Mengatur impor dengan CSV File Import
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-mengunduh-data-contoh-dengan-datasets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E. Mengunduh data contoh dengan Datasets
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#f-mengenal-sql-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        F. Mengenal SQL Table
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Bagian 2: Data
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="bab-5-memuat-data">Bab 5: Memuat Data<a class="headerlink" href="#bab-5-memuat-data" title="Permanent link">&para;</a></h1>
+<p><strong>Tingkat:</strong> Pemula · <strong>Prasyarat:</strong> <a href="../../01-pengenalan/bab-03-workflow-pertama/">Bab 3</a> · <strong>Add-on:</strong> tidak ada · <strong>Versi yang dipakai:</strong> Orange 3.41.0 di macOS</p>
+<p>Sejauh ini Anda memakai data bawaan Orange. Di bab ini Anda memuat data dari sumber lain, termasuk berkas CSV dengan format yang umum di Indonesia: titik koma sebagai pemisah kolom dan koma sebagai tanda desimal.</p>
+<h2 id="tujuan-belajar">Tujuan belajar<a class="headerlink" href="#tujuan-belajar" title="Permanent link">&para;</a></h2>
+<p>Setelah menyelesaikan bab ini, Anda dapat:</p>
+<ul>
+<li>memilih widget yang tepat untuk setiap sumber data</li>
+<li>memuat data dengan <strong>File</strong>, dari komputer maupun alamat web</li>
+<li>mengatur pemisah, desimal, dan tipe kolom dengan <strong>CSV File Import</strong></li>
+<li>mengunduh data contoh dengan <strong>Datasets</strong></li>
+<li>memeriksa apakah data terbaca dengan benar</li>
+</ul>
+<h2 id="konsep-singkat">Konsep singkat<a class="headerlink" href="#konsep-singkat" title="Permanent link">&para;</a></h2>
+<p>Ada empat widget untuk memuat data, semuanya di kategori <strong>Data</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Widget</th>
+<th>Pakai saat</th>
+<th>Butuh internet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>File</strong></td>
+<td>Datanya berupa Excel, <code>.tab</code>, atau CSV yang formatnya sederhana</td>
+<td>Hanya untuk URL</td>
+</tr>
+<tr>
+<td><strong>CSV File Import</strong></td>
+<td>CSV perlu diatur: pemisah, desimal, atau tipe kolom</td>
+<td>Tidak</td>
+</tr>
+<tr>
+<td><strong>Datasets</strong></td>
+<td>Anda mencari data contoh untuk belajar</td>
+<td>Ya</td>
+</tr>
+<tr>
+<td><strong>SQL Table</strong></td>
+<td>Datanya ada di server basis data</td>
+<td>Tergantung letak server</td>
+</tr>
+</tbody>
+</table>
+<p><strong>CSV</strong> (<em>comma-separated values</em>) adalah berkas teks berisi tabel. Setiap baris teks adalah satu baris data, dan antar-kolom dipisahkan sebuah karakter. Namanya "koma", tetapi pemisahnya bisa berbeda:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Format internasional:  Beras Premium,3,5.0
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>Format Indonesia:      Beras Premium;3;5,0
+</span></code></pre></div>
+<p>Isinya sama, tetapi aplikasi harus tahu format mana yang dipakai. Jika salah, angka <code>5,0</code> bisa terbaca sebagai teks.</p>
+<h2 id="dataset">Dataset<a class="headerlink" href="#dataset" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Dataset</th>
+<th>Asal</th>
+<th style="text-align: right;">Baris</th>
+<th style="text-align: right;">Kolom</th>
+<th>Target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Iris</strong></td>
+<td>Bawaan Orange</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">5</td>
+<td><strong>iris</strong></td>
+</tr>
+<tr>
+<td><strong>Penjualan toko</strong></td>
+<td>Data fiktif buatan materi ini</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">8</td>
+<td>Tidak ada</td>
+</tr>
+<tr>
+<td><strong>Advertising</strong></td>
+<td>Diunduh lewat <strong>Datasets</strong></td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">4</td>
+<td><strong>sales</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Unduh data penjualan sebelum mulai:</p>
+<p><a class="md-button" download="penjualan-toko.csv" href="../../assets/datasets/penjualan-toko.csv"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Unduh penjualan-toko.csv</a></p>
+<p>Arti kolomnya:</p>
+<table>
+<thead>
+<tr>
+<th>Kolom</th>
+<th>Isi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tanggal</code></td>
+<td>Tanggal transaksi</td>
+</tr>
+<tr>
+<td><code>kode_produk</code></td>
+<td>Kode lima digit, misalnya <code>00101</code></td>
+</tr>
+<tr>
+<td><code>produk</code>, <code>kategori</code></td>
+<td>Nama dan kelompok barang</td>
+</tr>
+<tr>
+<td><code>jumlah</code></td>
+<td>Banyaknya barang. Satu nilai sengaja dikosongkan</td>
+</tr>
+<tr>
+<td><code>harga_satuan</code></td>
+<td>Harga dalam rupiah</td>
+</tr>
+<tr>
+<td><code>berat_kg</code></td>
+<td>Berat per barang, dengan koma desimal</td>
+</tr>
+<tr>
+<td><code>metode_bayar</code></td>
+<td>Tunai, QRIS, atau Debit. Satu nilai sengaja dikosongkan</td>
+</tr>
+</tbody>
+</table>
+<h2 id="langkah-praktik">Langkah praktik<a class="headerlink" href="#langkah-praktik" title="Permanent link">&para;</a></h2>
+<h3 id="a-memuat-berkas-dengan-file">A. Memuat berkas dengan File<a class="headerlink" href="#a-memuat-berkas-dengan-file" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Tambahkan widget <strong>File</strong>, lalu klik dua kali untuk membukanya. Dataset Iris biasanya sudah terpilih.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-05/01-file-iris.png"><img alt="Jendela File memuat dataset Iris dengan lima kolom" src="../../assets/images/bab-05/01-file-iris.png" /></a>
+  <figcaption>Gambar 5.1. Widget File dengan dataset Iris</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Kenali bagian-bagiannya:</p>
+<table>
+<thead>
+<tr>
+<th>Bagian</th>
+<th>Kegunaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>File</strong></td>
+<td>Memilih berkas. Tombol <strong>...</strong> mencari berkas di komputer, dan <strong>Reload</strong> membaca ulang berkas yang sudah berubah</td>
+</tr>
+<tr>
+<td><strong>URL</strong></td>
+<td>Memuat berkas dari alamat web</td>
+</tr>
+<tr>
+<td><strong>File Type</strong></td>
+<td>Biarkan pada <strong>Determine type from the file extension</strong>, kecuali Orange salah mengenali jenisnya</td>
+</tr>
+<tr>
+<td><strong>Info</strong></td>
+<td>Jumlah baris, kolom, dan nilai kosong</td>
+</tr>
+<tr>
+<td><strong>Columns</strong></td>
+<td>Nama, tipe, dan peran setiap kolom</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Berkas Excel</p>
+<p><strong>File</strong> bisa membaca <code>.xlsx</code> dan <code>.xls</code>. Jika berkasnya memiliki beberapa lembar, pilihan <strong>Sheet</strong> muncul untuk menentukan lembar yang dimuat.</p>
+</div>
+</li>
+</ol>
+<h3 id="b-memuat-data-dari-alamat-web">B. Memuat data dari alamat web<a class="headerlink" href="#b-memuat-data-dari-alamat-web" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Masih di widget <strong>File</strong>, pilih <strong>URL</strong>. Ketik <code>https://datasets.biolab.si/core/iris.tab</code>, lalu tekan <span class="keys"><kbd class="key-enter">Enter</kbd></span>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-05/02-file-url.png"><img alt="Widget File dengan pilihan URL aktif dan alamat iris.tab" src="../../assets/images/bab-05/02-file-url.png" /></a>
+  <figcaption>Gambar 5.2. Memuat Iris dari alamat web</figcaption>
+</figure></p>
+<p>Alamatnya harus langsung menuju berkas data, bukan halaman web yang menampilkan data itu.</p>
+</li>
+</ol>
+<h3 id="c-mencoba-csv-indonesia-di-file">C. Mencoba CSV Indonesia di File<a class="headerlink" href="#c-mencoba-csv-indonesia-di-file" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Pilih <strong>File</strong>, klik <strong>...</strong>, lalu buka <code>penjualan-toko.csv</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-05/03-csv-di-widget-file.png"><img alt="Widget File memuat penjualan-toko.csv; berat_kg bertipe text dan kode_produk bertipe numeric" src="../../assets/images/bab-05/03-csv-di-widget-file.png" /></a>
+  <figcaption>Gambar 5.3. CSV penjualan di File: berat_kg menjadi text, kode_produk menjadi numeric</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Periksa bagian <strong>Columns</strong>. Pemisah titik koma dikenali, dan ke-12 baris termuat. Namun, ada dua kolom yang salah:</p>
+<table>
+<thead>
+<tr>
+<th>Kolom</th>
+<th>Terbaca sebagai</th>
+<th>Akibatnya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>berat_kg</code></td>
+<td><strong>text</strong></td>
+<td><code>5,0</code> dianggap tulisan, sehingga tidak bisa dihitung</td>
+</tr>
+<tr>
+<td><code>kode_produk</code></td>
+<td><strong>numeric</strong></td>
+<td><code>00101</code> berubah menjadi <code>101</code></td>
+</tr>
+</tbody>
+</table>
+<p>Tidak ada pesan kesalahan. Karena itu, biasakan memeriksa <strong>Columns</strong> setiap kali memuat data.</p>
+</li>
+<li>
+<p>Coba juga mengubah peran kolom. Klik dua kali <strong>feature</strong> pada baris <code>kategori</code>, pilih <strong>target</strong>, lalu klik <strong>Apply</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-05/04-mengubah-peran.png"><img alt="Baris kategori tercetak tebal dengan peran target dan tombol Apply aktif" src="../../assets/images/bab-05/04-mengubah-peran.png" /></a>
+  <figcaption>Gambar 5.4. Mengubah peran kategori menjadi target</figcaption>
+</figure></p>
+<p>Baris yang diubah tercetak tebal. Perubahan baru dikirim setelah <strong>Apply</strong> diklik, sedangkan <strong>Reset</strong> mengembalikannya. Tipe dan peran kolom dibahas lengkap di Bab 6.</p>
+<p>Widget <strong>File</strong> tidak punya pengaturan tanda desimal. Untuk berkas seperti ini, pakai <strong>CSV File Import</strong> di bagian D.</p>
+</li>
+</ol>
+<h3 id="d-mengatur-impor-dengan-csv-file-import">D. Mengatur impor dengan CSV File Import<a class="headerlink" href="#d-mengatur-impor-dengan-csv-file-import" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Tambahkan widget <strong>CSV File Import</strong> dan buka jendelanya. Klik <strong>...</strong>, lalu pilih <code>penjualan-toko.csv</code>. Dialog <strong>Import Options</strong> terbuka.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-05/05-opsi-impor-awal.png"><img alt="Dialog Import Options dengan pemisah Comma dan pratinjau dua kolom yang berantakan" src="../../assets/images/bab-05/05-opsi-impor-awal.png" /></a>
+  <figcaption>Gambar 5.5. Pengaturan awal, kolom masih menyatu</figcaption>
+</figure></p>
+<p>Pratinjau di bawah masih berantakan: beberapa kolom menyatu karena pemisahnya dianggap koma.</p>
+</li>
+<li>
+<p>Ubah <strong>Cell delimiter</strong> menjadi <strong>Semicolon</strong>. Pratinjau langsung menampilkan delapan kolom.</p>
+</li>
+<li>
+<p>Ubah <strong>Decimal</strong> menjadi koma (<code>,</code>).</p>
+</li>
+<li>
+<p>Klik kepala kolom <strong>2</strong> (<code>kode_produk</code>) di pratinjau, lalu ubah <strong>Column type</strong> menjadi <strong>Text</strong>. Ikon <strong>S</strong> muncul di kepala kolomnya.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-05/06-opsi-impor-siap.png"><img alt="Dialog Import Options dengan pemisah Semicolon, desimal koma, dan kolom kode_produk bertipe Text" src="../../assets/images/bab-05/06-opsi-impor-siap.png" /></a>
+  <figcaption>Gambar 5.6. Pengaturan yang benar, delapan kolom terpisah</figcaption>
+</figure></p>
+<p>Kode, nomor telepon, dan NIK sebaiknya selalu dimuat sebagai teks. Bentuknya angka, tetapi tidak untuk dihitung, dan nol di depannya harus dipertahankan.</p>
+</li>
+<li>
+<p>Pastikan baris pertama berwarna abu-abu, artinya dipakai sebagai nama kolom. Klik <strong>OK</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-05/07-hasil-impor.png"><img alt="Widget CSV File Import menampilkan 12 rows, 6 features, 2 metas" src="../../assets/images/bab-05/07-hasil-impor.png" /></a>
+  <figcaption>Gambar 5.7. Berkas berhasil diimpor</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Hubungkan <strong>CSV File Import</strong> ke <strong>Data Table</strong>, lalu buka tabelnya.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-05/08-tabel-penjualan.png"><img alt="Data Table berisi 12 baris penjualan dengan kode 00101 dan berat 0.9" src="../../assets/images/bab-05/08-tabel-penjualan.png" /></a>
+  <figcaption>Gambar 5.8. Kode dan berat terbaca dengan benar</figcaption>
+</figure></p>
+<p>Panel kiri pada gambar dilipat supaya semua kolom terlihat. Klik tanda panah di tepinya untuk melipat atau membukanya.</p>
+</li>
+</ol>
+<p>Untuk memperbaiki pengaturan, klik <strong>Import Options...</strong> di widget. Berkas tidak perlu dipilih ulang.</p>
+<h3 id="e-mengunduh-data-contoh-dengan-datasets">E. Mengunduh data contoh dengan Datasets<a class="headerlink" href="#e-mengunduh-data-contoh-dengan-datasets" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Tambahkan widget <strong>Datasets</strong> dan buka jendelanya. Tunggu sampai daftarnya muncul. Daftar ini diambil dari internet, sehingga isinya bisa berubah.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-05/09-daftar-datasets.png"><img alt="Daftar dataset daring beserta ukuran, jumlah baris, dan targetnya" src="../../assets/images/bab-05/09-daftar-datasets.png" /></a>
+  <figcaption>Gambar 5.9. Daftar dataset di widget Datasets</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Ketik <code>Advertising</code> di kotak pencarian, lalu klik barisnya. Penjelasan dan sumber datanya tampil di <strong>Description</strong>.</p>
+</li>
+<li>
+<p>Klik dua kali baris itu, atau tekan <span class="keys"><kbd class="key-enter">Enter</kbd></span>, untuk mengunduhnya. Bulatan hijau di kiri menandakan dataset sudah tersimpan di komputer.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-05/10-dataset-terunduh.png"><img alt="Dataset Advertising dengan bulatan hijau dan deskripsinya" src="../../assets/images/bab-05/10-dataset-terunduh.png" /></a>
+  <figcaption>Gambar 5.10. Advertising sudah terunduh</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Hubungkan <strong>Datasets</strong> ke <strong>Data Table</strong> baru, lalu buka tabelnya.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-05/11-tabel-advertising.png"><img alt="Data Table berisi 200 baris data Advertising dengan target sales" src="../../assets/images/bab-05/11-tabel-advertising.png" /></a>
+  <figcaption>Gambar 5.11. Isi dataset Advertising</figcaption>
+</figure></p>
+<div class="admonition warning">
+<p class="admonition-title">Periksa ukurannya</p>
+<p>Kolom <strong>Size</strong> menunjukkan ukuran unduhan. Sebagian dataset berukuran ratusan megabita.</p>
+</div>
+</li>
+</ol>
+<h3 id="f-mengenal-sql-table">F. Mengenal SQL Table<a class="headerlink" href="#f-mengenal-sql-table" title="Permanent link">&para;</a></h3>
+<p><strong>SQL Table</strong> mengambil data langsung dari server <strong>PostgreSQL</strong> atau <strong>SQL Server</strong>. Bagian ini hanya pengenalan. Anda boleh melewatinya jika tidak memakai basis data.</p>
+<figure>
+  <a href="../../assets/images/bab-05/12-sql-table.png"><img alt="Widget SQL Table dengan pesan Please install a backend to use this widget" src="../../assets/images/bab-05/12-sql-table.png" /></a>
+<br />
+<figcaption>Gambar 5.12. SQL Table sebelum modul basis data dipasang</figcaption>
+</figure>
+<p>Pada Orange yang baru dipasang, widget ini menampilkan <strong>Please install a backend to use this widget.</strong> Artinya, modul penghubung ke basis data belum ada: <code>psycopg2</code> untuk PostgreSQL, atau <code>pymssql</code> untuk SQL Server.</p>
+<p>Setelah modul terpasang, isiannya adalah:</p>
+<table>
+<thead>
+<tr>
+<th>Isian</th>
+<th>Diisi dengan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Server</strong></td>
+<td>Alamat server</td>
+</tr>
+<tr>
+<td><strong>Database[/Schema]</strong></td>
+<td>Nama basis data, boleh diikuti nama skema</td>
+</tr>
+<tr>
+<td><strong>Username</strong> dan <strong>Password</strong></td>
+<td>Akun basis data, sebaiknya yang hanya bisa membaca</td>
+</tr>
+<tr>
+<td><strong>Table</strong> atau <strong>Custom SQL</strong></td>
+<td>Tabel yang dipilih, atau perintah SQL Anda sendiri</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Cara yang lebih mudah</p>
+<p>Ekspor tabelnya ke CSV dari aplikasi basis data Anda, lalu muat dengan <strong>CSV File Import</strong>.</p>
+</div>
+<h2 id="membaca-hasil">Membaca hasil<a class="headerlink" href="#membaca-hasil" title="Permanent link">&para;</a></h2>
+<p>Workflow akhirnya terdiri dari tiga sumber data, masing-masing dengan tabelnya. Di sini <strong>File</strong> sudah dikembalikan ke <code>iris.tab</code>, dan tabelnya diberi nama supaya mudah dibedakan.</p>
+<figure>
+  <a href="../../assets/images/bab-05/13-kanvas-akhir.png"><img alt="Kanvas berisi File, CSV File Import, dan Datasets yang masing-masing terhubung ke Data Table" src="../../assets/images/bab-05/13-kanvas-akhir.png" /></a>
+<br />
+<figcaption>Gambar 5.13. Workflow akhir dengan tiga sumber data</figcaption>
+</figure>
+<p>Bandingkan hasil dua widget untuk berkas penjualan yang sama:</p>
+<table>
+<thead>
+<tr>
+<th>Yang diperiksa</th>
+<th><strong>File</strong></th>
+<th><strong>CSV File Import</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kode beras</td>
+<td><code>101</code></td>
+<td><code>00101</code></td>
+</tr>
+<tr>
+<td>Berat beras</td>
+<td>teks <code>5,0</code></td>
+<td>angka 5</td>
+</tr>
+<tr>
+<td>Jumlah baris</td>
+<td>12</td>
+<td>12</td>
+</tr>
+</tbody>
+</table>
+<p>Tanda <code>?</code> di <strong>Data Table</strong> berarti nilainya kosong. Ada dua: <code>jumlah</code> di baris 8 dan <code>metode_bayar</code> di baris 11. Orange menulis desimal dengan titik, sehingga <code>0,9</code> tampil sebagai <code>0.9</code>.</p>
+<p><strong>Setiap kali memuat data, periksa empat hal:</strong></p>
+<ol>
+<li>Apakah jumlah barisnya sesuai?</li>
+<li>Apakah nama kolomnya benar, bukan berisi data?</li>
+<li>Apakah kolom angka terbaca sebagai angka?</li>
+<li>Apakah kode masih utuh, dan nilai kosongnya wajar?</li>
+</ol>
+<h2 id="kesalahan-umum">Kesalahan umum<a class="headerlink" href="#kesalahan-umum" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Gejala</th>
+<th>Penyebab</th>
+<th>Solusi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Beberapa kolom menyatu</td>
+<td>Pemisah kolom salah</td>
+<td>Ubah <strong>Cell delimiter</strong> di <strong>Import Options</strong></td>
+</tr>
+<tr>
+<td>Kolom angka terbaca sebagai teks</td>
+<td>Tanda desimal tidak cocok</td>
+<td>Ubah <strong>Decimal</strong> menjadi koma</td>
+</tr>
+<tr>
+<td>Nol di depan kode hilang</td>
+<td>Kode terbaca sebagai angka</td>
+<td>Ubah <strong>Column type</strong> menjadi <strong>Text</strong></td>
+</tr>
+<tr>
+<td>Perubahan peran tidak berpengaruh</td>
+<td><strong>Apply</strong> belum diklik</td>
+<td>Klik <strong>Apply</strong> di widget <strong>File</strong></td>
+</tr>
+<tr>
+<td>Berkas sudah diubah, tetapi datanya masih lama</td>
+<td>Orange belum membaca ulang</td>
+<td>Klik <strong>Reload</strong></td>
+</tr>
+<tr>
+<td>Muncul <strong>Unexpected error</strong> di <strong>CSV File Import</strong> saat workflow dibuka</td>
+<td>Berkas CSV dipindahkan atau tidak ikut disalin</td>
+<td>Simpan CSV dan <code>.ows</code> di folder yang sama</td>
+</tr>
+<tr>
+<td>Daftar <strong>Datasets</strong> kosong</td>
+<td>Tidak ada internet</td>
+<td>Periksa koneksi, lalu buka ulang widgetnya</td>
+</tr>
+</tbody>
+</table>
+<h2 id="latihan">Latihan<a class="headerlink" href="#latihan" title="Permanent link">&para;</a></h2>
+<p>Kerjakan dulu, lalu klik <strong>Lihat jawaban</strong> untuk mencocokkan.</p>
+<ol>
+<li>
+<p>Di <strong>Import Options</strong>, kembalikan <strong>Decimal</strong> menjadi titik dan klik <strong>OK</strong>. Apa yang berubah di <strong>Data Table</strong>?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p><code>berat_kg</code> terbaca sebagai teks dan pindah ke kelompok kolom meta di sebelah kiri. Info tabel berubah dari 6 <em>features</em> dan 2 <em>meta attributes</em> menjadi 5 dan 3.</p>
+</details>
+</li>
+<li>
+<p>Kembalikan <strong>Decimal</strong> ke koma, lalu ubah <strong>Column type</strong> <code>kode_produk</code> menjadi <strong>Auto</strong>. Apa isi <code>kode_produk</code> di baris pertama?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p><code>101</code>, bukan <code>00101</code>. Orange menganggapnya angka, sehingga nol di depannya hilang.</p>
+</details>
+</li>
+<li>
+<p>Widget apa yang Anda pakai untuk: (a) berkas Excel dengan tiga lembar, (b) CSV dari kasir dengan pemisah titik koma dan desimal koma, (c) mencari data untuk berlatih?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>(a) <strong>File</strong>, lalu pilih lembarnya di <strong>Sheet</strong>. (b) <strong>CSV File Import</strong>. (c) <strong>Datasets</strong>.</p>
+</details>
+</li>
+<li>
+<p>Lihat Gambar 5.9. Berapa baris dan kolom pada dataset <strong>HDI</strong>, dan apakah cocok untuk latihan prediksi yang membutuhkan target?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>188 baris dan 54 kolom. Kolom <strong>Target</strong> berisi <strong>none</strong>, jadi target harus ditentukan sendiri dulu sebelum dataset ini dipakai untuk prediksi.</p>
+</details>
+</li>
+</ol>
+<h2 id="ringkasan">Ringkasan<a class="headerlink" href="#ringkasan" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>File</strong> cocok untuk Excel, <code>.tab</code>, dan CSV sederhana, dari komputer maupun URL.</li>
+<li><strong>CSV File Import</strong> dipakai saat pemisah, desimal, atau tipe kolom perlu diatur.</li>
+<li><strong>Datasets</strong> menyediakan data contoh dari internet, dan <strong>SQL Table</strong> membaca basis data.</li>
+<li>Data yang termuat tanpa pesan kesalahan belum tentu benar. Selalu periksa tipe kolomnya.</li>
+</ul>
+<p>Simpan berkas ini di folder yang sama dengan <code>penjualan-toko.csv</code>, lalu buka di Orange lewat <strong>File &gt; Open</strong> untuk mencocokkan hasil Anda. Data Advertising memerlukan internet saat pertama kali dibuka.</p>
+<p><a class="md-button md-button--primary" download="bab-05-memuat-data.ows" href="../../assets/workflows/bab-05-memuat-data.ows"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Unduh contoh workflow (.ows)</a></p>
+<p><strong>Bab berikutnya:</strong> <a href="../bab-06-tipe-dan-peran-variabel/">Bab 6: Tipe dan Peran Variabel</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Bagian 2: Data">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Bagian 2: Data
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../bab-06-tipe-dan-peran-variabel/" class="md-footer__link md-footer__link--next" aria-label="Next: Bab 6: Tipe dan Peran Variabel">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Bab 6: Tipe dan Peran Variabel
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.indexes", "navigation.path", "navigation.footer", "navigation.top", "navigation.tracking", "toc.follow", "search.highlight", "search.suggest", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/vendor/mermaid/mermaid.min.js"></script>
+      
+        <script src="../../javascripts/mermaid-config.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

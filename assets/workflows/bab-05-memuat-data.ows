@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scheme version="2.0" title="Memuat Data" description="">
+	<nodes>
+		<node id="0" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="File" position="(120, 90)" />
+		<node id="1" name="CSV File Import" qualified_name="Orange.widgets.data.owcsvimport.OWCSVFileImport" project_name="Orange3" version="" title="CSV File Import" position="(120, 210)" />
+		<node id="2" name="Datasets" qualified_name="Orange.widgets.data.owdatasets.OWDataSets" project_name="Orange3" version="" title="Datasets" position="(120, 330)" />
+		<node id="3" name="Data Table" qualified_name="Orange.widgets.data.owtable.OWTable" project_name="Orange3" version="" title="Tabel Penjualan" position="(320, 210)" />
+		<node id="4" name="Data Table" qualified_name="Orange.widgets.data.owtable.OWTable" project_name="Orange3" version="" title="Tabel Advertising" position="(320, 330)" />
+		<node id="5" name="Data Table" qualified_name="Orange.widgets.data.owtable.OWTable" project_name="Orange3" version="" title="Tabel Iris" position="(320, 90)" />
+	</nodes>
+	<links>
+		<link id="0" source_node_id="1" sink_node_id="3" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="1" source_node_id="2" sink_node_id="4" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="2" source_node_id="0" sink_node_id="5" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+	</links>
+	<annotations />
+	<thumbnail />
+	<node_properties>
+		<properties node_id="0" format="pickle">gASVzQUAAAAAAAB9lCiMC2FjdGl2ZV9wYXRolIweb3Jhbmdld2lkZ2V0LnV0aWxzLmZpbGVkaWFs
+b2dzlIwKUmVjZW50UGF0aJSTlCmBlH2UKIwHYWJzcGF0aJSMgS9BcHBsaWNhdGlvbnMvT3Jhbmdl
+LmFwcC9Db250ZW50cy9GcmFtZXdvcmtzL1B5dGhvbi5mcmFtZXdvcmsvVmVyc2lvbnMvMy4xMy9s
+aWIvcHl0aG9uMy4xMy9zaXRlLXBhY2thZ2VzL09yYW5nZS9kYXRhc2V0cy9pcmlzLnRhYpSMBnBy
+ZWZpeJSMD3NhbXBsZS1kYXRhc2V0c5SMB3JlbHBhdGiUjAhpcmlzLnRhYpSMBXRpdGxllIwAlIwF
+c2hlZXSUaA6MC2ZpbGVfZm9ybWF0lE51YowSY29udHJvbEFyZWFWaXNpYmxllIiMC3JlY2VudF91
+cmxzlF2UjBNzYXZlZFdpZGdldEdlb21ldHJ5lENCAdnQywADAAAAAAA8AAAADwAAA4MAAAKPAAAA
+PAAAAB8AAAODAAACjwAAAAAAAAAAA8AAAAA8AAAAHwAAA4MAAAKPlIwLc2hlZXRfbmFtZXOUfZSM
+BnNvdXJjZZRLAIwDdXJslGgOjA1kb21haW5fZWRpdG9ylH2UjAtfX3ZlcnNpb25fX5RLAowQY29u
+dGV4dF9zZXR0aW5nc5RdlCiMFW9yYW5nZXdpZGdldC5zZXR0aW5nc5SMB0NvbnRleHSUk5QpgZR9
+lCiMBnZhbHVlc5R9lCiMCXZhcmlhYmxlc5RdlGgafZRoJl2UKF2UKIwMc2VwYWwgbGVuZ3RolIwU
+T3JhbmdlLmRhdGEudmFyaWFibGWUjBJDb250aW51b3VzVmFyaWFibGWUk5RLAGgOiGVdlCiMC3Nl
+cGFsIHdpZHRolGguSwBoDohlXZQojAxwZXRhbCBsZW5ndGiUaC5LAGgOiGVdlCiMC3BldGFsIHdp
+ZHRolGguSwBoDohlXZQojARpcmlzlGgsjBBEaXNjcmV0ZVZhcmlhYmxllJOUSwGMLElyaXMtc2V0
+b3NhLCBJcmlzLXZlcnNpY29sb3IsIElyaXMtdmlyZ2luaWNhlIllZXNoHEsCdYwKYXR0cmlidXRl
+c5QoaCtLAoaUaDBLAoaUaDJLAoaUaDRLAoaUdJSMBW1ldGFzlCmMCmNsYXNzX3ZhcnOUaDZdlCiM
+C0lyaXMtc2V0b3NhlIwPSXJpcy12ZXJzaWNvbG9ylIwOSXJpcy12aXJnaW5pY2GUZYaUhZSMEm1v
+ZGlmaWVkX3ZhcmlhYmxlc5RdlHViaCEpgZR9lChoJH2UKGgmXZRoGn2UaCZdlChdlCiMB3Rhbmdn
+YWyUaCyMDFRpbWVWYXJpYWJsZZSTlEsAaA6IZV2UKIwLa29kZV9wcm9kdWuUaC5LAGgOiGVdlCiM
+CGthdGVnb3JplGg4SwGMHEtlYmVyc2loYW4sIE1pbnVtYW4sIFNlbWJha2+UiWVdlCiMBmp1bWxh
+aJRoLksAaA6IZV2UKIwMaGFyZ2Ffc2F0dWFulGguSwBoDohlXZQojAxtZXRvZGVfYmF5YXKUaDhL
+AIwSRGViaXQsIFFSSVMsIFR1bmFplIllXZQojAZwcm9kdWuUaCyMDlN0cmluZ1ZhcmlhYmxllJOU
+SwJoDollXZQojAhiZXJhdF9rZ5RoY0sCaA6JZWVzaBxLAnVoOiiMB3RhbmdnYWyUSwSGlIwLa29k
+ZV9wcm9kdWuUSwKGlIwIa2F0ZWdvcmmUXZQojApLZWJlcnNpaGFulIwHTWludW1hbpSMB1NlbWJh
+a2+UZYaUjAZqdW1sYWiUSwKGlIwMaGFyZ2Ffc2F0dWFulEsChpSMDG1ldG9kZV9iYXlhcpRdlCiM
+BURlYml0lIwEUVJJU5SMBVR1bmFplGWGlHSUaECMBnByb2R1a5RLA4aUjAhiZXJhdF9rZ5RLA4aU
+hpRoQSloSF2UdWJldS4=
+</properties>
+		<properties node_id="1" format="literal">{'_session_items': [], '_session_items_v2': [({'type': 'VarPath', 'name': 'basedir', 'relpath': 'penjualan-toko.csv'}, {'encoding': 'utf-8', 'delimiter': ';', 'quotechar': '"', 'doublequote': True, 'skipinitialspace': True, 'quoting': 0, 'columntypes': [{'start': 0, 'stop': 1, 'value': 'Auto'}, {'start': 1, 'stop': 2, 'value': 'Text'}, {'start': 2, 'stop': 8, 'value': 'Auto'}], 'rowspec': [{'start': 0, 'stop': 1, 'value': 'Header'}], 'decimal_separator': ',', 'group_separator': ''})], 'compatibility_mode': False, 'controlAreaVisible': True, 'dialog_state': {'directory': '', 'filter': ''}, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x00&lt;\x00\x00\x00\x0f\x00\x00\x01\x83\x00\x00\x01z\x00\x00\x00&lt;\x00\x00\x00\x1f\x00\x00\x01\x83\x00\x00\x01z\x00\x00\x00\x00\x00\x00\x00\x00\x03\xc0\x00\x00\x00&lt;\x00\x00\x00\x1f\x00\x00\x01\x83\x00\x00\x01z', '__version__': 3}</properties>
+		<properties node_id="2" format="literal">{'controlAreaVisible': True, 'domain': None, 'filter_hint': 'Advertising', 'header_state': b'\x00\x00\x00\xff\x00\x00\x00\x00\x00\x00\x00\x01\x00\x00\x00\x01\x00\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x03\x8a\x00\x00\x00\x07\x01\x01\x00\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00d\xff\xff\xff\xff\x00\x00\x00\x81\x00\x00\x00\x00\x00\x00\x00\x07\x00\x00\x00$\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x01@\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x00[\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x00Z\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x00J\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x00d\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x00\xc3\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x03\xe8\x00\x00\x00\x00d\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x01', 'language': 'English', 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x00\x1e\x00\x00\x00\x0f\x00\x00\x03\xb5\x00\x00\x02\x12\x00\x00\x00\x1e\x00\x00\x00\x1f\x00\x00\x03\xb5\x00\x00\x02\x12\x00\x00\x00\x00\x00\x00\x00\x00\x03\xc0\x00\x00\x00\x1e\x00\x00\x00\x1f\x00\x00\x03\xb5\x00\x00\x02\x12', 'selected_id': 'advertising.xlsx', 'splitter_state': b'\x00\x00\x00\xff\x00\x00\x00\x01\x00\x00\x00\x02\x00\x00\x01,\x00\x00\x00\xc8\x01\xff\xff\xff\xff\x01\x00\x00\x00\x02\x00', '__version__': 2}</properties>
+		<properties node_id="3" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': False, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x00\x14\x00\x00\x00\x0f\x00\x00\x03\xab\x00\x00\x01\xb8\x00\x00\x00\x14\x00\x00\x00\x1f\x00\x00\x03\xab\x00\x00\x01\xb8\x00\x00\x00\x00\x00\x00\x00\x00\x03\xc0\x00\x00\x00\x14\x00\x00\x00\x1f\x00\x00\x03\xab\x00\x00\x01\xb8', 'select_rows': True, 'show_attribute_labels': True, 'show_distributions': False, 'stored_selection': {'rows': [], 'columns': []}, 'stored_sort': [], '__version__': 1}</properties>
+		<properties node_id="4" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': True, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x00&lt;\x00\x00\x00\x0f\x00\x00\x03o\x00\x00\x01\xd6\x00\x00\x00&lt;\x00\x00\x00\x1f\x00\x00\x03o\x00\x00\x01\xd6\x00\x00\x00\x00\x00\x00\x00\x00\x03\xc0\x00\x00\x00&lt;\x00\x00\x00\x1f\x00\x00\x03o\x00\x00\x01\xd6', 'select_rows': True, 'show_attribute_labels': True, 'show_distributions': False, 'stored_selection': {'rows': [], 'columns': []}, 'stored_sort': [], '__version__': 1}</properties>
+		<properties node_id="5" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': True, 'savedWidgetGeometry': None, 'select_rows': True, 'show_attribute_labels': True, 'show_distributions': False, 'stored_selection': {'rows': [], 'columns': []}, 'stored_sort': [], '__version__': 1}</properties>
+	</node_properties>
+	<session_state>
+		<window_groups />
+	</session_state>
+</scheme>

@@ -1,0 +1,1551 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Belajar Orange Data Mining">
+      
+      
+      
+        <link rel="canonical" href="https://topekox.github.io/materi-orange-datamining/01-pengenalan/bab-04-mengelola-workflow/">
+      
+      
+        <link rel="prev" href="../bab-03-workflow-pertama/">
+      
+      
+        <link rel="next" href="../../02-data/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Bab 4: Mengelola Workflow - Belajar Orange Data Mining</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#bab-4-mengelola-workflow" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-header__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Belajar Orange Data Mining
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Bab 4: Mengelola Workflow
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: system (click for light)"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Theme: system (click for light)" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: light (click for dark)"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Theme: light (click for dark)" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: dark (click for system)"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Theme: dark (click for system)" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-nav__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Belajar Orange Data Mining
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 1: Pengenalan
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 1: Pengenalan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-01-pengenalan-data-mining/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 1: Pengenalan Data Mining
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-02-instalasi-dan-antarmuka/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 2: Instalasi dan Antarmuka
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-03-workflow-pertama/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 3: Workflow Pertama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 4: Mengelola Workflow
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 4: Mengelola Workflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-menyiapkan-dan-merapikan-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Menyiapkan dan merapikan workflow
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-memberi-catatan-di-kanvas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Memberi catatan di kanvas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-mengisi-judul-dan-deskripsi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Mengisi judul dan deskripsi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-mengatur-aliran-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Mengatur aliran data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-menyusun-laporan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E. Menyusun laporan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#f-belajar-dari-contoh-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        F. Belajar dari contoh workflow
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g-mencari-bantuan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        G. Mencari bantuan
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../02-data/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 2: Data
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 2: Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-05-memuat-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 5: Memuat Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-06-tipe-dan-peran-variabel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 6: Tipe dan Peran Variabel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-menyiapkan-dan-merapikan-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Menyiapkan dan merapikan workflow
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-memberi-catatan-di-kanvas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Memberi catatan di kanvas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-mengisi-judul-dan-deskripsi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Mengisi judul dan deskripsi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-mengatur-aliran-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Mengatur aliran data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-menyusun-laporan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E. Menyusun laporan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#f-belajar-dari-contoh-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        F. Belajar dari contoh workflow
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g-mencari-bantuan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        G. Mencari bantuan
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Bagian 1: Pengenalan
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="bab-4-mengelola-workflow">Bab 4: Mengelola Workflow<a class="headerlink" href="#bab-4-mengelola-workflow" title="Permanent link">&para;</a></h1>
+<p><strong>Tingkat:</strong> Pemula · <strong>Prasyarat:</strong> <a href="../bab-03-workflow-pertama/">Bab 3</a> · <strong>Add-on:</strong> tidak ada · <strong>Versi yang dipakai:</strong> Orange 3.41.0 di macOS</p>
+<p>Workflow yang jalan belum tentu mudah dipahami, terutama saat dibuka lagi sebulan kemudian atau dibagikan ke orang lain. Di bab ini Anda merapikan workflow, memberinya catatan, mengatur aliran datanya, dan mengumpulkan hasilnya dalam sebuah laporan.</p>
+<h2 id="tujuan-belajar">Tujuan belajar<a class="headerlink" href="#tujuan-belajar" title="Permanent link">&para;</a></h2>
+<p>Setelah menyelesaikan bab ini, Anda dapat:</p>
+<ul>
+<li>merapikan letak widget dengan <strong>Clean Up</strong></li>
+<li>menambahkan catatan teks, panah, judul, dan deskripsi</li>
+<li>menonaktifkan koneksi dan menahan aliran data dengan <strong>Freeze</strong></li>
+<li>menyusun dan menyimpan laporan dengan <strong>Report</strong></li>
+<li>membuka contoh workflow bawaan dan mencari bantuan</li>
+</ul>
+<h2 id="konsep-singkat">Konsep singkat<a class="headerlink" href="#konsep-singkat" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Istilah</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Anotasi</strong></td>
+<td>Catatan teks atau panah di kanvas. Anotasi hanya untuk dibaca dan tidak memengaruhi data</td>
+</tr>
+<tr>
+<td><strong>Workflow Info</strong></td>
+<td>Judul dan deskripsi yang tersimpan di dalam berkas <code>.ows</code></td>
+</tr>
+<tr>
+<td><strong>Freeze</strong></td>
+<td>Menahan semua pengiriman data baru di workflow</td>
+</tr>
+<tr>
+<td><strong>Report</strong></td>
+<td>Jendela yang mengumpulkan grafik dan tabel dari berbagai widget, lengkap dengan komentar</td>
+</tr>
+</tbody>
+</table>
+<p>Workflow dan laporan punya kegunaan berbeda. <strong>Workflow</strong> (<code>.ows</code>) menyimpan langkah kerja sehingga analisis bisa dijalankan lagi. <strong>Laporan</strong> menyimpan hasil pada satu saat, sehingga bisa dibaca orang yang tidak memakai Orange.</p>
+<h2 id="dataset">Dataset<a class="headerlink" href="#dataset" title="Permanent link">&para;</a></h2>
+<p>Bab ini memakai dua dataset bawaan Orange:</p>
+<ul>
+<li><strong>Iris</strong> (<code>iris.tab</code>): 150 bunga, empat ukuran dalam sentimeter, dan target <strong>iris</strong> berisi tiga spesies. Ini data utama, sama seperti di Bab 3.</li>
+<li><strong>Zoo</strong> (<code>zoo.tab</code>): 101 hewan. Hanya dipakai sebentar di bagian D, untuk melihat apa yang terjadi saat data diganti.</li>
+</ul>
+<h2 id="langkah-praktik">Langkah praktik<a class="headerlink" href="#langkah-praktik" title="Permanent link">&para;</a></h2>
+<h3 id="a-menyiapkan-dan-merapikan-workflow">A. Menyiapkan dan merapikan workflow<a class="headerlink" href="#a-menyiapkan-dan-merapikan-workflow" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Buat workflow baru lewat <strong>File &gt; New</strong>. Tambahkan <strong>File</strong>, <strong>Scatter Plot</strong>, <strong>Distributions</strong>, dan <strong>Data Table</strong>. Letaknya tidak perlu rapi.</p>
+<p><strong>Distributions</strong> ada di kategori <strong>Visualize</strong>. Widget ini menampilkan sebaran nilai satu kolom.</p>
+</li>
+<li>
+<p>Hubungkan <strong>File</strong> ke <strong>Scatter Plot</strong>, <strong>File</strong> ke <strong>Distributions</strong>, lalu <strong>Scatter Plot</strong> ke <strong>Data Table</strong>. Pastikan widget <strong>File</strong> memuat <code>iris.tab</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-04/01-kanvas-berantakan.png"><img alt="Kanvas dengan empat widget yang letaknya belum sejajar" src="../../assets/images/bab-04/01-kanvas-berantakan.png" /></a>
+  <figcaption>Gambar 4.1. Workflow sebelum dirapikan</figcaption>
+</figure></p>
+<p>Garis ke <strong>Data Table</strong> putus-putus karena belum ada titik yang dipilih di <strong>Scatter Plot</strong>.</p>
+</li>
+<li>
+<p>Klik <strong>Clean Up</strong> (ikon pagar) di toolbar bawah, atau tekan <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-a">A</kbd></span>. Widget berpindah ke posisi yang sejajar.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-04/02-setelah-clean-up.png"><img alt="Kanvas yang sama dengan widget yang sudah sejajar" src="../../assets/images/bab-04/02-setelah-clean-up.png" /></a>
+  <figcaption>Gambar 4.2. Workflow setelah Clean Up</figcaption>
+</figure></p>
+<div class="admonition tip">
+<p class="admonition-title">Hasilnya kurang cocok?</p>
+<p>Pilih <strong>Edit &gt; Undo</strong> untuk mengembalikan letak semula. Anda juga tetap bisa menggeser widget satu per satu.</p>
+</div>
+</li>
+</ol>
+<h3 id="b-memberi-catatan-di-kanvas">B. Memberi catatan di kanvas<a class="headerlink" href="#b-memberi-catatan-di-kanvas" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Klik <strong>Text</strong> (ikon huruf T) di toolbar bawah. Seret di area kosong di atas <strong>File</strong> untuk membuat kotak, lalu ketik <code>Data 150 bunga iris</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-04/03-menulis-catatan.png"><img alt="Kotak teks berisi Data 150 bunga iris yang sedang disunting di atas widget File" src="../../assets/images/bab-04/03-menulis-catatan.png" /></a>
+  <figcaption>Gambar 4.3. Menulis catatan teks di kanvas</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Klik area kosong di kanvas untuk selesai mengetik.</p>
+</li>
+<li>
+<p>Klik <strong>Arrow</strong> (ikon panah) di toolbar bawah. Seret dari bawah catatan ke arah widget <strong>File</strong>. Kepala panah muncul di titik tempat Anda melepas tombol mouse.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-04/04-catatan-dan-panah.png"><img alt="Catatan Data 150 bunga iris dengan panah merah menuju widget File" src="../../assets/images/bab-04/04-catatan-dan-panah.png" /></a>
+  <figcaption>Gambar 4.4. Catatan dengan panah ke widget File</figcaption>
+</figure></p>
+</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">Rapikan dulu, baru beri catatan</p>
+<p><strong>Clean Up</strong> hanya memindahkan widget. Catatan dan panah tetap di tempatnya, sehingga bisa tidak lagi menunjuk ke widget yang benar.</p>
+</div>
+<h3 id="c-mengisi-judul-dan-deskripsi">C. Mengisi judul dan deskripsi<a class="headerlink" href="#c-mengisi-judul-dan-deskripsi" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Klik <strong>Workflow Info</strong> (ikon paling kiri) di toolbar bawah, atau pilih <strong>File &gt; Workflow Info</strong>.</p>
+</li>
+<li>
+<p>Isi <strong>Title</strong> dengan <code>Eksplorasi Bunga Iris</code>. Di <strong>Description</strong>, tulis tujuan dan sumber datanya, lalu klik <strong>OK</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-04/05-workflow-info.png"><img alt="Dialog Workflow Info dengan judul Eksplorasi Bunga Iris dan deskripsinya" src="../../assets/images/bab-04/05-workflow-info.png" /></a>
+  <figcaption>Gambar 4.5. Mengisi judul dan deskripsi workflow</figcaption>
+</figure></p>
+<p>Judul ini berbeda dari nama berkas. Judul bilah jendela tetap <strong>Untitled</strong> sampai workflow disimpan.</p>
+</li>
+<li>
+<p>Simpan dengan <strong>File &gt; Save</strong> dan beri nama, misalnya <code>bab-04-mengelola-workflow.ows</code>. Catatan, panah, judul, dan deskripsi ikut tersimpan.</p>
+</li>
+</ol>
+<h3 id="d-mengatur-aliran-data">D. Mengatur aliran data<a class="headerlink" href="#d-mengatur-aliran-data" title="Permanent link">&para;</a></h3>
+<p>Secara bawaan, setiap perubahan langsung diteruskan ke widget berikutnya. Ada dua cara menahannya: pada <strong>satu koneksi</strong>, atau pada <strong>seluruh workflow</strong>.</p>
+<p><strong>Menonaktifkan satu koneksi</strong></p>
+<ol>
+<li>
+<p>Klik kanan garis dari <strong>File</strong> ke <strong>Distributions</strong>. Menu koneksi muncul, dan <strong>Enabled</strong> tercentang.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-04/06-menu-koneksi.png"><img alt="Menu koneksi berisi Enabled yang tercentang, Insert Widget, Remove, dan Reset Signals" src="../../assets/images/bab-04/06-menu-koneksi.png" /></a>
+  <figcaption>Gambar 4.6. Menu yang muncul saat garis koneksi diklik kanan</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Pilih <strong>Enabled</strong> untuk menghilangkan centangnya. Garisnya kini terputus di tengah.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-04/07-koneksi-nonaktif.png"><img alt="Garis dari File ke Distributions terputus di tengah" src="../../assets/images/bab-04/07-koneksi-nonaktif.png" /></a>
+  <figcaption>Gambar 4.7. Koneksi ke Distributions dinonaktifkan</figcaption>
+</figure></p>
+<p><strong>Distributions</strong> tidak menjadi kosong. Widget ini tetap memakai data terakhir yang diterimanya, tetapi tidak menerima data baru.</p>
+</li>
+<li>
+<p>Klik kanan garis yang sama dan pilih <strong>Enabled</strong> lagi. Koneksi tersambung kembali dan data terbaru langsung dikirim.</p>
+<p>Jangan tertukar dengan <strong>Remove</strong> di menu yang sama. <strong>Remove</strong> menghapus garisnya.</p>
+</li>
+</ol>
+<p><strong>Menahan seluruh workflow</strong></p>
+<ol>
+<li>
+<p>Klik <strong>Freeze</strong> (ikon jeda) di toolbar bawah, atau tekan <span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-f">F</kbd></span>. Tombolnya berubah oranye.</p>
+</li>
+<li>
+<p>Buka widget <strong>File</strong> dan ganti datanya menjadi <code>zoo.tab</code>. Lihat kanvasnya: titik merah muncul di ujung koneksi, tanda ada data yang menunggu dikirim.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-04/08-freeze.png"><img alt="Tombol Freeze berwarna oranye dan titik merah di ujung koneksi dari File" src="../../assets/images/bab-04/08-freeze.png" /></a>
+  <figcaption>Gambar 4.8. Freeze aktif, data baru masih tertahan</figcaption>
+</figure></p>
+<p><strong>Distributions</strong> masih memakai 150 baris Iris, padahal <strong>File</strong> sudah memuat Zoo.</p>
+</li>
+<li>
+<p>Klik <strong>Freeze</strong> sekali lagi. Data yang tertahan terkirim, dan <strong>Distributions</strong> kini menerima 101 baris Zoo.</p>
+</li>
+<li>
+<p>Kembalikan widget <strong>File</strong> ke <code>iris.tab</code> sebelum melanjutkan.</p>
+</li>
+</ol>
+<div class="admonition info">
+<p class="admonition-title">Kapan Freeze berguna?</p>
+<p>Saat datanya besar atau modelnya lama dihitung. Aktifkan <strong>Freeze</strong>, ubah semua pengaturan yang perlu, lalu matikan supaya Orange menghitung setelah semuanya siap. Untuk membuka berkas dalam keadaan tertahan, pakai <strong>File &gt; Open and Freeze</strong>.</p>
+</div>
+<h3 id="e-menyusun-laporan">E. Menyusun laporan<a class="headerlink" href="#e-menyusun-laporan" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Klik dua kali <strong>Scatter Plot</strong>. Pilih <strong>petal length</strong> untuk <strong>Axis x</strong> dan <strong>petal width</strong> untuk <strong>Axis y</strong>.</p>
+</li>
+<li>
+<p>Klik tombol laporan di baris bawah jendela. Keterangannya saat ditunjuk adalah <strong>Create and display a report</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-04/09-tombol-laporan.png"><img alt="Jendela Scatter Plot dengan kotak merah pada tombol laporan di baris bawah" src="../../assets/images/bab-04/09-tombol-laporan.png" /></a>
+  <figcaption>Gambar 4.9. Tombol laporan di jendela Scatter Plot</figcaption>
+</figure></p>
+<p>Jendela <strong>Report</strong> terbuka dan berisi grafik tersebut.</p>
+</li>
+<li>
+<p>Klik dua kali <strong>Distributions</strong>, pilih <strong>petal length</strong> di daftar <strong>Variable</strong>, lalu klik tombol laporannya. Laporan kini berisi dua item.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-04/10-jendela-report.png"><img alt="Jendela Report berisi dua item dengan grafik Distributions" src="../../assets/images/bab-04/10-jendela-report.png" /></a>
+  <figcaption>Gambar 4.10. Laporan berisi dua item</figcaption>
+</figure></p>
+<p>Daftar di kiri menunjukkan isi laporan. Klik salah satu item untuk melompat ke hasilnya. Untuk menghapusnya, arahkan mouse ke item itu dan klik ikon <strong>Remove</strong>.</p>
+</li>
+<li>
+<p>Gulir ke bawah grafik <strong>Distributions</strong>. Klik kotak <strong>Write a comment...</strong> dan ketik kesimpulan singkat.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-04/11-komentar-laporan.png"><img alt="Kotak komentar di bawah grafik berisi Setosa: petal length di bawah 2 cm." src="../../assets/images/bab-04/11-komentar-laporan.png" /></a>
+  <figcaption>Gambar 4.11. Menulis komentar di bawah grafik</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Klik <strong>Save</strong> di jendela <strong>Report</strong> dan pilih formatnya:</p>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Kegunaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>HTML</strong> (<code>.html</code>)</td>
+<td>Dibaca di browser</td>
+</tr>
+<tr>
+<td><strong>PDF</strong> (<code>.pdf</code>)</td>
+<td>Dicetak atau dikirim</td>
+</tr>
+<tr>
+<td><strong>Report</strong> (<code>.report</code>)</td>
+<td>Dibuka lagi di Orange lewat <strong>File &gt; Open Report...</strong></td>
+</tr>
+</tbody>
+</table>
+</li>
+</ol>
+<p>Jendela <strong>Report</strong> yang tertutup bisa ditampilkan lagi lewat <strong>View &gt; Show report</strong> (<span class="keys"><kbd class="key-shift">Shift</kbd><span>+</span><kbd class="key-r">R</kbd></span>).</p>
+<div class="admonition note">
+<p class="admonition-title">Tombol Back to Last Scheme</p>
+<p>Setiap item laporan menyimpan workflow saat item itu dibuat. Klik ikon <strong>Open Scheme</strong> pada item untuk memuat workflow tersebut ke kanvas. <strong>Back to Last Scheme</strong> mengembalikan workflow yang Anda ubah sebelum itu. Simpan dulu workflow Anda, karena riwayat <strong>Undo</strong> ikut terhapus.</p>
+</div>
+<h3 id="f-belajar-dari-contoh-workflow">F. Belajar dari contoh workflow<a class="headerlink" href="#f-belajar-dari-contoh-workflow" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Pilih <strong>Help &gt; Example Workflows</strong>, lalu klik salah satu gambar kecil di bagian bawah. Deskripsi dan pratinjaunya tampil di atas.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-04/12-example-workflows.png"><img alt="Dialog Example Workflows dengan contoh Interactive Visualizations terpilih" src="../../assets/images/bab-04/12-example-workflows.png" /></a>
+  <figcaption>Gambar 4.12. Memilih contoh workflow</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Klik <strong>Open</strong>. Jika kanvas Anda sudah berisi workflow, contoh terbuka di jendela baru dan pekerjaan Anda tidak tertimpa.</p>
+</li>
+</ol>
+<p>Tersedia sembilan contoh. Untuk tahap ini, mulailah dari <strong>File and Data Table</strong> dan <strong>Interactive Visualizations</strong>.</p>
+<h3 id="g-mencari-bantuan">G. Mencari bantuan<a class="headerlink" href="#g-mencari-bantuan" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Klik <strong>Show Help</strong> (ikon tanda tanya) di toolbar bawah sampai berwarna oranye, lalu klik widget <strong>Scatter Plot</strong> di kanvas. Penjelasan singkatnya muncul di kiri bawah.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-04/13-panel-bantuan.png"><img alt="Panel bantuan di kiri bawah menjelaskan widget Scatter Plot" src="../../assets/images/bab-04/13-panel-bantuan.png" /></a>
+  <figcaption>Gambar 4.13. Penjelasan singkat Scatter Plot di panel bantuan</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Untuk penjelasan lengkap, pilih widgetnya lalu tekan <span class="keys"><kbd class="key-f1">F1</kbd></span>, atau klik ikon tanda tanya di baris bawah jendela widget. Halaman dokumentasinya terbuka di browser. Langkah ini membutuhkan internet, dan isinya berbahasa Inggris.</p>
+</li>
+</ol>
+<h2 id="membaca-hasil">Membaca hasil<a class="headerlink" href="#membaca-hasil" title="Permanent link">&para;</a></h2>
+<p>Laporan yang Anda susun menjawab satu pertanyaan: apakah ukuran mahkota bisa membedakan spesies iris?</p>
+<ul>
+<li><strong>Scatter Plot:</strong> titik <em>Iris-setosa</em> berkumpul sendiri di kiri bawah. Dua spesies lain berdekatan.</li>
+<li><strong>Distributions:</strong> setiap kelompok batang mewakili rentang 2 cm, sesuai <strong>Bin width</strong> 2.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Petal length</th>
+<th style="text-align: right;"><em>Iris-setosa</em></th>
+<th style="text-align: right;"><em>Iris-versicolor</em></th>
+<th style="text-align: right;"><em>Iris-virginica</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 sampai kurang dari 2 cm</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>2 sampai kurang dari 4 cm</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>4 sampai kurang dari 6 cm</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">39</td>
+</tr>
+<tr>
+<td>6 sampai kurang dari 8 cm</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">11</td>
+</tr>
+</tbody>
+</table>
+<p>Semua <em>Iris-setosa</em> berada di bawah 2 cm, dan tidak ada spesies lain di rentang itu. Inilah dasar komentar pada Gambar 4.11. Pada rentang 4 sampai 6 cm, dua spesies lain sama banyak, sehingga <strong>petal length</strong> dengan rentang selebar ini belum cukup untuk membedakannya.</p>
+<p>Komentar laporan yang baik menyebut temuan dan angkanya, bukan hanya nama grafiknya.</p>
+<h2 id="kesalahan-umum">Kesalahan umum<a class="headerlink" href="#kesalahan-umum" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Gejala</th>
+<th>Penyebab</th>
+<th>Solusi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Panah menunjuk ke tempat yang salah</td>
+<td><strong>Clean Up</strong> dijalankan setelah catatan dibuat</td>
+<td>Geser catatannya, atau pilih <strong>Edit &gt; Undo</strong></td>
+</tr>
+<tr>
+<td>Hasil tidak berubah walau data diganti</td>
+<td><strong>Freeze</strong> aktif, atau koneksinya nonaktif</td>
+<td>Periksa tombol <strong>Freeze</strong> dan garis yang terputus</td>
+</tr>
+<tr>
+<td>Grafik di laporan masih yang lama</td>
+<td>Item laporan tidak ikut diperbarui</td>
+<td>Klik tombol laporan lagi, lalu hapus item lama</td>
+</tr>
+<tr>
+<td>Workflow berubah setelah membuka laporan</td>
+<td>Ikon <strong>Open Scheme</strong> terklik</td>
+<td>Klik <strong>Back to Last Scheme</strong></td>
+</tr>
+<tr>
+<td>Muncul pesan <strong>No help found</strong></td>
+<td>Indeks dokumentasi belum selesai diunduh, atau tidak ada internet</td>
+<td>Periksa internet, tunggu sebentar, lalu coba lagi</td>
+</tr>
+</tbody>
+</table>
+<h2 id="latihan">Latihan<a class="headerlink" href="#latihan" title="Permanent link">&para;</a></h2>
+<p>Kerjakan dulu, lalu klik <strong>Lihat jawaban</strong> untuk mencocokkan.</p>
+<ol>
+<li>
+<p>Nonaktifkan koneksi dari <strong>File</strong> ke <strong>Distributions</strong>, lalu ganti data di <strong>File</strong> menjadi <code>zoo.tab</code>. Berapa baris yang dipakai <strong>Distributions</strong> dan <strong>Scatter Plot</strong>?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p><strong>Distributions</strong> tetap memakai 150 baris Iris karena koneksinya nonaktif. <strong>Scatter Plot</strong> menerima 101 baris Zoo karena koneksinya masih aktif. Setelah koneksi diaktifkan lagi, <strong>Distributions</strong> juga menerima 101 baris.</p>
+</details>
+</li>
+<li>
+<p>Apa beda menonaktifkan koneksi dan memakai <strong>Freeze</strong>?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>Menonaktifkan koneksi hanya menahan data pada satu garis. <strong>Freeze</strong> menahan pengiriman data di seluruh workflow.</p>
+</details>
+</li>
+<li>
+<p>Rekan Anda tidak memasang Orange, tetapi ingin membaca hasil analisis Anda. Berkas apa yang Anda kirim?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>Laporan berformat <strong>HTML</strong> atau <strong>PDF</strong>. Berkas <code>.ows</code> dan <code>.report</code> memerlukan Orange untuk dibuka.</p>
+</details>
+</li>
+<li>
+<p>Kembalikan data ke <code>iris.tab</code>. Dari grafik <strong>Distributions</strong> untuk <strong>petal length</strong> dengan <strong>Bin width</strong> 2, berapa bunga yang panjang mahkotanya 6 cm atau lebih, dan apa spesiesnya?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>Ada 11 bunga, semuanya <em>Iris-virginica</em>.</p>
+</details>
+</li>
+</ol>
+<h2 id="ringkasan">Ringkasan<a class="headerlink" href="#ringkasan" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Clean Up</strong> merapikan widget. Jalankan sebelum menambahkan catatan.</li>
+<li>Catatan, panah, dan <strong>Workflow Info</strong> menjelaskan maksud workflow tanpa mengubah data.</li>
+<li>Koneksi nonaktif menahan satu jalur, sedangkan <strong>Freeze</strong> menahan seluruh workflow.</li>
+<li><strong>Report</strong> mengumpulkan hasil dan komentar, lalu menyimpannya sebagai HTML, PDF, atau <code>.report</code>.</li>
+<li><strong>Example Workflows</strong> dan <span class="keys"><kbd class="key-f1">F1</kbd></span> adalah tempat pertama untuk belajar mandiri.</li>
+</ul>
+<p>Buka berkas ini di Orange lewat <strong>File &gt; Open</strong> untuk mencocokkan hasil Anda.</p>
+<p><a class="md-button md-button--primary" download="bab-04-mengelola-workflow.ows" href="../../assets/workflows/bab-04-mengelola-workflow.ows"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Unduh contoh workflow (.ows)</a></p>
+<p><strong>Bab berikutnya:</strong> <a href="../../02-data/bab-05-memuat-data/">Bab 5: Memuat Data</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../bab-03-workflow-pertama/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Bab 3: Workflow Pertama">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Bab 3: Workflow Pertama
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../02-data/" class="md-footer__link md-footer__link--next" aria-label="Next: Bagian 2: Data">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Bagian 2: Data
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.indexes", "navigation.path", "navigation.footer", "navigation.top", "navigation.tracking", "toc.follow", "search.highlight", "search.suggest", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/vendor/mermaid/mermaid.min.js"></script>
+      
+        <script src="../../javascripts/mermaid-config.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

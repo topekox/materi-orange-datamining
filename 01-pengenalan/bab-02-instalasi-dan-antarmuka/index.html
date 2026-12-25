@@ -1,0 +1,1728 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Belajar Orange Data Mining">
+      
+      
+      
+        <link rel="canonical" href="https://topekox.github.io/materi-orange-datamining/01-pengenalan/bab-02-instalasi-dan-antarmuka/">
+      
+      
+        <link rel="prev" href="../bab-01-pengenalan-data-mining/">
+      
+      
+        <link rel="next" href="../bab-03-workflow-pertama/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Bab 2: Instalasi dan Antarmuka - Belajar Orange Data Mining</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#bab-2-instalasi-dan-antarmuka" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-header__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Belajar Orange Data Mining
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Bab 2: Instalasi dan Antarmuka
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: system (click for light)"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Theme: system (click for light)" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: light (click for dark)"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Theme: light (click for dark)" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: dark (click for system)"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Theme: dark (click for system)" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-nav__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Belajar Orange Data Mining
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 1: Pengenalan
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 1: Pengenalan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-01-pengenalan-data-mining/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 1: Pengenalan Data Mining
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 2: Instalasi dan Antarmuka
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 2: Instalasi dan Antarmuka
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-memasang-orange" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Memasang Orange
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-membuka-orange-dan-memeriksa-versi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Membuka Orange dan memeriksa versi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-mengenal-jendela-utama" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Mengenal jendela utama
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-menemukan-widget" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Menemukan widget
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-menyusun-widget-dan-membaca-jendelanya" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E. Menyusun widget dan membaca jendelanya
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#f-mengenal-menu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        F. Mengenal menu
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g-menyesuaikan-pengaturan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        G. Menyesuaikan pengaturan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#h-melihat-daftar-add-on" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        H. Melihat daftar add-on
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-03-workflow-pertama/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 3: Workflow Pertama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-04-mengelola-workflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 4: Mengelola Workflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../02-data/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 2: Data
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 2: Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-05-memuat-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 5: Memuat Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-06-tipe-dan-peran-variabel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 6: Tipe dan Peran Variabel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-memasang-orange" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Memasang Orange
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-membuka-orange-dan-memeriksa-versi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Membuka Orange dan memeriksa versi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-mengenal-jendela-utama" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Mengenal jendela utama
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-menemukan-widget" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Menemukan widget
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-menyusun-widget-dan-membaca-jendelanya" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E. Menyusun widget dan membaca jendelanya
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#f-mengenal-menu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        F. Mengenal menu
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g-menyesuaikan-pengaturan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        G. Menyesuaikan pengaturan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#h-melihat-daftar-add-on" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        H. Melihat daftar add-on
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Bagian 1: Pengenalan
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="bab-2-instalasi-dan-antarmuka">Bab 2: Instalasi dan Antarmuka<a class="headerlink" href="#bab-2-instalasi-dan-antarmuka" title="Permanent link">&para;</a></h1>
+<p><strong>Tingkat:</strong> Pemula · <strong>Prasyarat:</strong> <a href="../bab-01-pengenalan-data-mining/">Bab 1</a> disarankan · <strong>Add-on:</strong> tidak ada · <strong>Versi yang dipakai:</strong> Orange 3.41.0 di macOS</p>
+<p>Di bab ini Anda memasang Orange, lalu mengenal setiap bagian layarnya: toolbox, kanvas, toolbar, jendela widget, menu, dan pengaturan.</p>
+<h2 id="tujuan-belajar">Tujuan belajar<a class="headerlink" href="#tujuan-belajar" title="Permanent link">&para;</a></h2>
+<p>Setelah menyelesaikan bab ini, Anda dapat:</p>
+<ul>
+<li>memilih pemasang Orange yang sesuai dan memeriksa versinya</li>
+<li>menyebutkan bagian-bagian jendela utama</li>
+<li>mencari widget dengan tiga cara</li>
+<li>membaca jendela widget dan tanda kesalahan</li>
+<li>menemukan pengaturan dan daftar add-on</li>
+</ul>
+<h2 id="konsep-singkat">Konsep singkat<a class="headerlink" href="#konsep-singkat" title="Permanent link">&para;</a></h2>
+<p>Layar Orange bekerja seperti meja kerja. <strong>Toolbox</strong> adalah laci peralatan, <strong>widget</strong> adalah alatnya, dan <strong>kanvas</strong> adalah meja tempat alat itu disusun. Susunan alat yang saling terhubung disebut <strong>workflow</strong> dan disimpan sebagai berkas <code>.ows</code>.</p>
+<h2 id="dataset">Dataset<a class="headerlink" href="#dataset" title="Permanent link">&para;</a></h2>
+<p>Kita memakai <strong>Iris</strong>, yaitu data 150 bunga yang sudah tersedia di Orange, hanya untuk mencoba antarmuka. Isinya dijelaskan lengkap di <a href="../bab-03-workflow-pertama/#dataset">Bab 3</a>.</p>
+<h2 id="langkah-praktik">Langkah praktik<a class="headerlink" href="#langkah-praktik" title="Permanent link">&para;</a></h2>
+<h3 id="a-memasang-orange">A. Memasang Orange<a class="headerlink" href="#a-memasang-orange" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Buka halaman unduhan resmi: <a href="https://orangedatamining.com/download/">orangedatamining.com/download</a>. Hindari situs lain agar berkasnya terjamin asli.</p>
+</li>
+<li>
+<p>Ikuti petunjuk sesuai sistem operasi Anda.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Windows</label><label for="__tabbed_1_2">macOS</label><label for="__tabbed_1_3">Lainnya</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<ol>
+<li>Unduh <strong>Standalone installer</strong>, misalnya <code>Orange3-3.41.0-x86_64.exe</code>.</li>
+<li>Klik dua kali berkas itu dan ikuti petunjuknya. Menurut situs resminya, pemasang ini bisa dipakai tanpa hak administrator.</li>
+<li>Buka Orange dari menu Start.</li>
+</ol>
+<p>Tidak ingin memasang apa pun? Unduh <strong>Portable Orange</strong> (<code>.zip</code>), ekstrak, lalu buka pintasan di dalam foldernya.</p>
+</div>
+<div class="tabbed-block">
+<ol>
+<li>Klik logo Apple di kiri atas, pilih <strong>About This Mac</strong>, lalu lihat <strong>Chip</strong> atau <strong>Processor</strong>.</li>
+<li>Jika tertulis <strong>Apple</strong>, unduh <strong>Orange for Apple silicon</strong>. Jika tertulis <strong>Intel</strong>, unduh <strong>Orange for Intel</strong>.</li>
+<li>Buka berkas <code>.dmg</code>, lalu seret ikon Orange ke folder <strong>Applications</strong>.</li>
+<li>Buka Orange dari folder <strong>Applications</strong>.</li>
+</ol>
+</div>
+<div class="tabbed-block">
+<p>Orange juga bisa dipasang lewat Anaconda atau pip, termasuk di Linux. Perintahnya tersedia di halaman unduhan resmi pada bagian <strong>Other platforms</strong>. Cara ini cocok jika Anda sudah terbiasa dengan terminal.</p>
+</div>
+</div>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Orange tidak mau terbuka di Windows?</p>
+<p>Menurut situs resminya, <strong>Smart App Control</strong> di Windows bisa memblokir Orange. Baca dulu penjelasan di halaman unduhan. Fitur itu melindungi komputer Anda, jadi pertimbangkan baik-baik sebelum mematikannya.</p>
+</div>
+</li>
+</ol>
+<h3 id="b-membuka-orange-dan-memeriksa-versi">B. Membuka Orange dan memeriksa versi<a class="headerlink" href="#b-membuka-orange-dan-memeriksa-versi" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Buka Orange. Jendela <strong>Welcome to Orange</strong> akan muncul.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-02/01-jendela-selamat-datang.png"><img alt="Jendela Welcome to Orange dengan tombol New, Open, Recent, Video Tutorials, Get Started, Examples, dan Documentation" src="../../assets/images/bab-02/01-jendela-selamat-datang.png" /></a>
+  <figcaption>Gambar 2.1. Jendela selamat datang</figcaption>
+</figure></p>
+<table>
+<thead>
+<tr>
+<th>Tombol</th>
+<th>Kegunaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>New</strong></td>
+<td>Membuat workflow kosong</td>
+</tr>
+<tr>
+<td><strong>Open</strong></td>
+<td>Membuka berkas <code>.ows</code></td>
+</tr>
+<tr>
+<td><strong>Recent</strong></td>
+<td>Membuka workflow yang terakhir dipakai</td>
+</tr>
+<tr>
+<td><strong>Video Tutorials</strong>, <strong>Get Started</strong>, <strong>Documentation</strong></td>
+<td>Membuka bahan belajar resmi di internet</td>
+</tr>
+<tr>
+<td><strong>Examples</strong></td>
+<td>Membuka contoh workflow bawaan</td>
+</tr>
+</tbody>
+</table>
+<p>Hilangkan centang <strong>Show at startup</strong> jika Anda tidak ingin jendela ini muncul setiap kali.</p>
+</li>
+<li>
+<p>Klik <strong>New</strong> untuk masuk ke jendela utama.</p>
+</li>
+<li>
+<p>Periksa versinya. Di macOS, buka menu <strong>Orange &gt; About</strong>. Di Windows, buka <strong>Help &gt; About</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-02/02-versi-orange.png"><img alt="Jendela About Orange yang menampilkan Version 3.41.0" src="../../assets/images/bab-02/02-versi-orange.png" /></a>
+  <figcaption>Gambar 2.2. Memeriksa versi Orange</figcaption>
+</figure></p>
+<p>Materi ini memakai versi 3.41.0. Pada versi lain, letak atau nama beberapa tombol bisa sedikit berbeda. Klik <strong>Close</strong> untuk menutup.</p>
+</li>
+</ol>
+<h3 id="c-mengenal-jendela-utama">C. Mengenal jendela utama<a class="headerlink" href="#c-mengenal-jendela-utama" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Perhatikan lima bagian yang diberi nomor.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-02/03-jendela-utama.png"><img alt="Jendela utama Orange dengan nomor 1 kotak pencarian, 2 toolbox, 3 panel deskripsi, 4 toolbar, dan 5 kanvas" src="../../assets/images/bab-02/03-jendela-utama.png" /></a>
+  <figcaption>Gambar 2.3. Lima bagian jendela utama</figcaption>
+</figure></p>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Bagian</th>
+<th>Kegunaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Filter</strong></td>
+<td>Mencari widget berdasarkan nama</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Toolbox</strong></td>
+<td>Daftar widget dalam enam kategori</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Panel deskripsi</strong></td>
+<td>Penjelasan singkat widget yang ditunjuk</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Toolbar</strong></td>
+<td>Tombol cepat untuk kanvas</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Kanvas</strong></td>
+<td>Tempat menyusun workflow</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p>Perhatikan toolbar di kiri bawah.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-02/04-toolbar.png"><img alt="Enam tombol toolbar: Workflow Info, Clean Up, Text, Arrow, Freeze, dan Show Help" src="../../assets/images/bab-02/04-toolbar.png" /></a>
+  <figcaption>Gambar 2.4. Enam tombol di toolbar</figcaption>
+</figure></p>
+<p>Dari kiri ke kanan:</p>
+<table>
+<thead>
+<tr>
+<th>Tombol</th>
+<th>Kegunaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Workflow Info</strong></td>
+<td>Memberi judul dan keterangan pada workflow</td>
+</tr>
+<tr>
+<td><strong>Clean Up</strong></td>
+<td>Merapikan letak widget</td>
+</tr>
+<tr>
+<td><strong>Text</strong></td>
+<td>Menambahkan catatan teks di kanvas</td>
+</tr>
+<tr>
+<td><strong>Arrow</strong></td>
+<td>Menambahkan panah penunjuk</td>
+</tr>
+<tr>
+<td><strong>Freeze</strong></td>
+<td>Menjeda pengiriman data antar-widget</td>
+</tr>
+<tr>
+<td><strong>Show Help</strong></td>
+<td>Menampilkan atau menyembunyikan panel deskripsi</td>
+</tr>
+</tbody>
+</table>
+<p>Tombol berwarna oranye berarti sedang aktif.</p>
+<div class="admonition tip">
+<p class="admonition-title">Widget tidak bereaksi?</p>
+<p>Periksa tombol <strong>Freeze</strong>. Selama aktif, data tidak dikirim ke widget berikutnya.</p>
+</div>
+</li>
+</ol>
+<h3 id="d-menemukan-widget">D. Menemukan widget<a class="headerlink" href="#d-menemukan-widget" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p><strong>Lewat kategori.</strong> Klik nama kategori untuk membuka atau menutupnya. Berikut kategori <strong>Visualize</strong>:</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-02/05-kategori-visualize.png"><img alt="Kategori Visualize terbuka dengan widget seperti Box Plot, Scatter Plot, dan Heat Map" src="../../assets/images/bab-02/05-kategori-visualize.png" /></a>
+  <figcaption>Gambar 2.5. Isi kategori Visualize</figcaption>
+</figure></p>
+<table>
+<thead>
+<tr>
+<th>Kategori</th>
+<th>Isinya</th>
+<th>Contoh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Data</strong></td>
+<td>Memuat, melihat, dan menyimpan data</td>
+<td><strong>File</strong>, <strong>Data Table</strong></td>
+</tr>
+<tr>
+<td><strong>Transform</strong></td>
+<td>Mengubah dan menggabungkan data</td>
+<td><strong>Select Columns</strong>, <strong>Merge Data</strong></td>
+</tr>
+<tr>
+<td><strong>Visualize</strong></td>
+<td>Membuat grafik</td>
+<td><strong>Scatter Plot</strong>, <strong>Box Plot</strong></td>
+</tr>
+<tr>
+<td><strong>Model</strong></td>
+<td>Membuat model prediksi</td>
+<td><strong>Tree</strong>, <strong>Linear Regression</strong></td>
+</tr>
+<tr>
+<td><strong>Evaluate</strong></td>
+<td>Menguji model</td>
+<td><strong>Test and Score</strong>, <strong>Confusion Matrix</strong></td>
+</tr>
+<tr>
+<td><strong>Unsupervised</strong></td>
+<td>Mencari pola tanpa target</td>
+<td><strong>k-Means</strong>, <strong>PCA</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Warna kategori sama dengan warna widget di kanvas, sehingga jenis widget mudah dikenali.</p>
+</li>
+<li>
+<p><strong>Lewat pencarian.</strong> Ketik <code>tree</code> di kotak <strong>Filter</strong>. Hanya widget yang cocok yang ditampilkan.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-02/06-pencarian-widget.png"><img alt="Hasil pencarian tree: Tree Viewer, Pythagorean Tree, Tree, dan Gradient Boosting" src="../../assets/images/bab-02/06-pencarian-widget.png" /></a>
+  <figcaption>Gambar 2.6. Mencari widget dengan kata tree</figcaption>
+</figure></p>
+<p>Klik tanda silang di kotak pencarian untuk menampilkan semua widget lagi.</p>
+</li>
+<li>
+<p><strong>Lewat menu cepat.</strong> Klik dua kali area kosong di kanvas. Klik kanan atau tombol <span class="keys"><kbd class="key-space">Space</kbd></span> juga bisa dipakai.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-02/07-menu-cepat.png"><img alt="Menu cepat dengan kotak Search for a widget dan daftar widget" src="../../assets/images/bab-02/07-menu-cepat.png" /></a>
+  <figcaption>Gambar 2.7. Menu cepat di kanvas</figcaption>
+</figure></p>
+<p>Ketik nama widget, lalu tekan <span class="keys"><kbd class="key-enter">Enter</kbd></span>. Ini cara tercepat setelah Anda hafal beberapa nama widget. Tekan <span class="keys"><kbd class="key-escape">Esc</kbd></span> untuk menutupnya.</p>
+</li>
+</ol>
+<h3 id="e-menyusun-widget-dan-membaca-jendelanya">E. Menyusun widget dan membaca jendelanya<a class="headerlink" href="#e-menyusun-widget-dan-membaca-jendelanya" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Tambahkan <strong>File</strong> dan <strong>Distributions</strong> ke kanvas. Hubungkan keduanya dengan menyeret dari sisi kanan <strong>File</strong> ke sisi kiri <strong>Distributions</strong>.</p>
+</li>
+<li>
+<p>Tambahkan <strong>Linear Regression</strong>, lalu hubungkan <strong>File</strong> ke widget itu juga. Tanda merah akan muncul.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-02/08-tanda-kesalahan.png"><img alt="File terhubung ke Distributions dan Linear Regression, dengan tanda seru merah di atas Linear Regression" src="../../assets/images/bab-02/08-tanda-kesalahan.png" /></a>
+  <figcaption>Gambar 2.8. Tanda merah menunjukkan widget yang bermasalah</figcaption>
+</figure></p>
+<table>
+<thead>
+<tr>
+<th>Tanda di kanvas</th>
+<th>Artinya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Garis putus-putus di sisi widget</td>
+<td>Masukan atau keluaran belum terhubung</td>
+</tr>
+<tr>
+<td>Garis utuh di sisi widget</td>
+<td>Sudah terhubung</td>
+</tr>
+<tr>
+<td>Tanda seru merah</td>
+<td>Ada kesalahan, widget tidak bisa bekerja</td>
+</tr>
+<tr>
+<td>Tanda kuning</td>
+<td>Ada peringatan, hasilnya perlu diperiksa</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p>Klik dua kali <strong>Linear Regression</strong> dan lihat pesan di bagian bawah jendelanya.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-02/09-pesan-kesalahan.png"><img alt="Jendela Linear Regression dengan pesan kesalahan Numeric target variable di bagian bawah" src="../../assets/images/bab-02/09-pesan-kesalahan.png" /></a>
+  <figcaption>Gambar 2.9. Pesan kesalahan ada di bagian bawah jendela</figcaption>
+</figure></p>
+<p>Pesan lengkapnya adalah <strong>Numeric target variable expected.</strong> Artinya, widget ini membutuhkan target berupa angka, sedangkan target Iris berupa kategori spesies. Seperti dibahas di Bab 1, target kategori adalah masalah klasifikasi, bukan regresi.</p>
+</li>
+<li>
+<p>Tutup jendelanya. Klik <strong>Linear Regression</strong> di kanvas, lalu tekan <span class="keys"><kbd class="key-backspace">Backspace</kbd></span> untuk menghapusnya. Salah hapus? Batalkan dengan <strong>Edit &gt; Undo</strong>.</p>
+</li>
+<li>
+<p>Klik dua kali <strong>Distributions</strong>. Pilih <strong>petal length</strong>, lalu geser <strong>Bin width</strong> sampai bernilai 1.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-02/10-jendela-widget.png"><img alt="Jendela Distributions dengan pengaturan di kiri dan grafik batang panjang mahkota per spesies di kanan" src="../../assets/images/bab-02/10-jendela-widget.png" /></a>
+  <figcaption>Gambar 2.10. Susunan umum jendela widget</figcaption>
+</figure></p>
+<p>Kebanyakan jendela widget memiliki susunan yang sama:</p>
+<ul>
+<li><strong>Kiri</strong>: pengaturan. Tanda <strong>&gt;</strong> di tengah dipakai untuk menyembunyikannya.</li>
+<li><strong>Kanan</strong>: hasil, berupa grafik atau tabel.</li>
+<li><strong>Apply Automatically</strong>: jika dicentang, perubahan langsung diterapkan.</li>
+<li><strong>Baris bawah</strong>: bantuan (<strong>?</strong>), simpan gambar, laporan, pengaturan tampilan, serta jumlah data yang masuk dan keluar.</li>
+</ul>
+<p>Angka <strong>150</strong> di sebelah ikon masuk berarti widget menerima 150 baris.</p>
+</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Menutup jendela tidak menghapus widget</p>
+<p>Jendela widget boleh ditutup kapan saja. Widget tetap ada di kanvas dan pengaturannya tersimpan. Untuk membukanya lagi, klik dua kali widgetnya.</p>
+</div>
+<h3 id="f-mengenal-menu">F. Mengenal menu<a class="headerlink" href="#f-mengenal-menu" title="Permanent link">&para;</a></h3>
+<p>Di macOS, menu berada di bagian paling atas layar. Di Windows, menu berada di bagian atas jendela Orange.</p>
+<table>
+<thead>
+<tr>
+<th>Menu</th>
+<th>Isi yang sering dipakai</th>
+<th>Pintasan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>File</strong></td>
+<td><strong>New</strong>, <strong>Open</strong>, <strong>Save</strong></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-n">N</kbd></span>, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-o">O</kbd></span>, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-s">S</kbd></span></td>
+</tr>
+<tr>
+<td><strong>Edit</strong></td>
+<td><strong>Undo</strong>, <strong>Duplicate</strong>, <strong>Select all</strong></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-z">Z</kbd></span>, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-d">D</kbd></span>, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-a">A</kbd></span></td>
+</tr>
+<tr>
+<td><strong>View</strong></td>
+<td><strong>Zoom in</strong>, <strong>Zoom out</strong>, <strong>Reset Zoom</strong></td>
+<td><span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-plus">+</kbd></span>, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-minus">-</kbd></span>, <span class="keys"><kbd class="key-control">Ctrl</kbd><span>+</span><kbd class="key-0">0</kbd></span></td>
+</tr>
+<tr>
+<td><strong>Widget</strong></td>
+<td><strong>Rename</strong>, <strong>Remove</strong>, <strong>Help</strong></td>
+<td><span class="keys"><kbd class="key-f2">F2</kbd></span>, <span class="keys"><kbd class="key-backspace">Backspace</kbd></span>, <span class="keys"><kbd class="key-f1">F1</kbd></span></td>
+</tr>
+<tr>
+<td><strong>Options</strong></td>
+<td><strong>Add-ons...</strong>, <strong>Reset Widget Settings...</strong></td>
+<td>-</td>
+</tr>
+<tr>
+<td><strong>Help</strong></td>
+<td><strong>Example Workflows</strong>, <strong>Documentation</strong></td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<p>Di macOS, pakai <span class="keys"><kbd class="key-command">Cmd</kbd></span> sebagai pengganti <span class="keys"><kbd class="key-control">Ctrl</kbd></span>.</p>
+<h3 id="g-menyesuaikan-pengaturan">G. Menyesuaikan pengaturan<a class="headerlink" href="#g-menyesuaikan-pengaturan" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Buka pengaturan. Di macOS, tekan <span class="keys"><kbd class="key-command">Cmd</kbd><span>+</span><kbd class="key-comma">,</kbd></span>. Di Windows, pilih <strong>Options &gt; Settings</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-02/11-pengaturan-umum.png"><img alt="Jendela Preferences tab General berisi pilihan bahasa, menu cepat, layar pembuka, dan pembaruan" src="../../assets/images/bab-02/11-pengaturan-umum.png" /></a>
+  <figcaption>Gambar 2.11. Pengaturan umum</figcaption>
+</figure></p>
+<table>
+<thead>
+<tr>
+<th>Bagian</th>
+<th>Saran untuk pemula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Language</strong></td>
+<td>Biarkan <strong>English</strong> agar sama dengan materi ini</td>
+</tr>
+<tr>
+<td><strong>Links</strong></td>
+<td>Biarkan <strong>Show channel names between widgets</strong> dicentang supaya nama sinyal terlihat</td>
+</tr>
+<tr>
+<td><strong>Quick menu</strong></td>
+<td>Biarkan bawaan</td>
+</tr>
+<tr>
+<td><strong>On startup</strong></td>
+<td>Atur apakah layar pembuka ditampilkan</td>
+</tr>
+<tr>
+<td><strong>Updates</strong></td>
+<td>Biarkan dicentang agar ada pemberitahuan versi baru</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p>Klik <strong>Close</strong> untuk menutup pengaturan.</p>
+</li>
+</ol>
+<h3 id="h-melihat-daftar-add-on">H. Melihat daftar add-on<a class="headerlink" href="#h-melihat-daftar-add-on" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Pilih <strong>Options &gt; Add-ons...</strong>. Daftarnya diambil dari internet, jadi tunggu beberapa detik.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-02/12-daftar-add-on.png"><img alt="Jendela Installer berisi daftar add-on seperti Associate, Educational, Explain, dan Geo" src="../../assets/images/bab-02/12-daftar-add-on.png" /></a>
+  <figcaption>Gambar 2.12. Daftar add-on Orange</figcaption>
+</figure></p>
+<p><strong>Add-on</strong> adalah tambahan widget untuk kebutuhan khusus, misalnya teks, gambar, atau peta. Versi yang tampil di layar Anda bisa lebih baru.</p>
+</li>
+<li>
+<p>Klik <strong>Cancel</strong>. Bab 1 sampai 32 tidak membutuhkan add-on. Pemasangannya dibahas di Bab 33.</p>
+</li>
+</ol>
+<h2 id="membaca-hasil">Membaca hasil<a class="headerlink" href="#membaca-hasil" title="Permanent link">&para;</a></h2>
+<p>Dari percobaan tadi, dua hal penting sudah terlihat:</p>
+<ul>
+<li><strong>Grafik Distributions menunjukkan perbedaan spesies.</strong> Semua 50 bunga setosa bermahkota pendek, antara 1 dan 2 cm. Mahkota virginica umumnya paling panjang.</li>
+<li><strong>Pesan kesalahan adalah petunjuk.</strong> Tanda merah pada <strong>Linear Regression</strong> bukan kerusakan aplikasi, melainkan pemberitahuan bahwa datanya tidak cocok dengan metodenya.</li>
+</ul>
+<h2 id="kesalahan-umum">Kesalahan umum<a class="headerlink" href="#kesalahan-umum" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Gejala</th>
+<th>Penyebab</th>
+<th>Solusi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Orange tidak terbuka di Mac</td>
+<td>Salah memilih pemasang Apple silicon atau Intel</td>
+<td>Periksa chip, lalu unduh yang sesuai</td>
+</tr>
+<tr>
+<td>Toolbox hanya menampilkan sedikit widget</td>
+<td>Kotak <strong>Filter</strong> masih berisi teks</td>
+<td>Hapus teks pencarian</td>
+</tr>
+<tr>
+<td>Toolbox mengecil menjadi deretan ikon</td>
+<td>Panel sedang diciutkan</td>
+<td>Pilih <strong>View &gt; Expand Tool Dock</strong></td>
+</tr>
+<tr>
+<td>Panel deskripsi hilang</td>
+<td><strong>Show Help</strong> tidak aktif</td>
+<td>Klik tombol <strong>?</strong> di toolbar</td>
+</tr>
+<tr>
+<td>Data tidak mengalir</td>
+<td><strong>Freeze</strong> sedang aktif</td>
+<td>Klik <strong>Freeze</strong> sekali lagi</td>
+</tr>
+<tr>
+<td>Pengaturan widget kacau</td>
+<td>Banyak pengaturan telah diubah</td>
+<td>Pilih <strong>Options &gt; Reset Widget Settings...</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="latihan">Latihan<a class="headerlink" href="#latihan" title="Permanent link">&para;</a></h2>
+<p>Kerjakan dulu, lalu klik <strong>Lihat jawaban</strong> untuk mencocokkan.</p>
+<ol>
+<li>
+<p>Ketik <code>cluster</code> di kotak <strong>Filter</strong>. Widget apa saja yang muncul?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p><strong>Hierarchical Clustering</strong>, <strong>k-Means</strong>, <strong>Louvain Clustering</strong>, dan <strong>DBSCAN</strong>. Semuanya berada di kategori <strong>Unsupervised</strong>. Pencarian juga memeriksa kata kunci, sehingga <strong>k-Means</strong> dan <strong>DBSCAN</strong> ikut muncul walaupun namanya tidak mengandung kata itu.</p>
+</details>
+</li>
+<li>
+<p>Di kategori mana Anda mencari widget untuk (a) membuat grafik, (b) menguji model, (c) menggabungkan dua tabel?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>(a) <strong>Visualize</strong>. (b) <strong>Evaluate</strong>. (c) <strong>Transform</strong>, dengan widget <strong>Merge Data</strong>.</p>
+</details>
+</li>
+<li>
+<p>Sebuah widget memiliki tanda seru merah. Apa langkah pertama Anda?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>Klik dua kali widget itu dan baca pesan di bagian bawah jendelanya. Pesan tersebut menjelaskan apa yang tidak sesuai.</p>
+</details>
+</li>
+<li>
+<p>Buka kembali <strong>Distributions</strong>, lalu pilih <strong>sepal width</strong>. Apakah spesies masih mudah dibedakan seperti pada <strong>petal length</strong>?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>Tidak. Batang ketiga spesies banyak berada pada rentang yang sama, sehingga lebar sepal saja kurang membantu membedakan spesies.</p>
+</details>
+</li>
+</ol>
+<h2 id="ringkasan">Ringkasan<a class="headerlink" href="#ringkasan" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Unduh Orange hanya dari situs resminya, dan pilih pemasang yang sesuai dengan komputer Anda.</li>
+<li>Jendela utama terdiri dari pencarian, toolbox, panel deskripsi, toolbar, dan kanvas.</li>
+<li>Widget dapat dicari lewat kategori, kotak <strong>Filter</strong>, atau menu cepat.</li>
+<li>Jendela widget umumnya berisi pengaturan di kiri, hasil di kanan, dan status di bawah.</li>
+<li>Tanda merah berarti ada kesalahan. Baca pesannya sebelum mencoba hal lain.</li>
+</ul>
+<p>Buka berkas ini di Orange lewat <strong>File &gt; Open</strong> untuk mencocokkan hasil Anda.</p>
+<p><a class="md-button md-button--primary" download="bab-02-mengenal-antarmuka.ows" href="../../assets/workflows/bab-02-mengenal-antarmuka.ows"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Unduh contoh workflow (.ows)</a></p>
+<p><strong>Bab berikutnya:</strong> <a href="../bab-03-workflow-pertama/">Bab 3: Workflow Pertama</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../bab-01-pengenalan-data-mining/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Bab 1: Pengenalan Data Mining">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Bab 1: Pengenalan Data Mining
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../bab-03-workflow-pertama/" class="md-footer__link md-footer__link--next" aria-label="Next: Bab 3: Workflow Pertama">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Bab 3: Workflow Pertama
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.indexes", "navigation.path", "navigation.footer", "navigation.top", "navigation.tracking", "toc.follow", "search.highlight", "search.suggest", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/vendor/mermaid/mermaid.min.js"></script>
+      
+        <script src="../../javascripts/mermaid-config.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

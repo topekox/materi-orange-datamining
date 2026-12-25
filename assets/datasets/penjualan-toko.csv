@@ -1,0 +1,13 @@
+tanggal;kode_produk;produk;kategori;jumlah;harga_satuan;berat_kg;metode_bayar
+2026-11-02;00101;Beras Premium;Sembako;3;74500;5,0;Tunai
+2026-11-02;00102;Minyak Goreng;Sembako;2;18900;0,9;QRIS
+2026-11-03;00201;Sabun Mandi;Kebersihan;6;4250;0,1;QRIS
+2026-11-03;00301;Kopi Bubuk;Minuman;4;13750;0,2;Tunai
+2026-11-04;00302;Teh Celup;Minuman;5;8500;0,05;Debit
+2026-11-04;00101;Beras Premium;Sembako;1;74500;5,0;Debit
+2026-11-05;00202;Deterjen;Kebersihan;2;21500;0,8;Tunai
+2026-11-05;00103;Gula Pasir;Sembako;;17250;1,0;QRIS
+2026-11-06;00301;Kopi Bubuk;Minuman;2;13750;0,2;QRIS
+2026-11-06;00201;Sabun Mandi;Kebersihan;8;4250;0,1;Tunai
+2026-11-07;00102;Minyak Goreng;Sembako;4;18900;0,9;
+2026-11-07;00202;Deterjen;Kebersihan;1;21500;0,8;Debit

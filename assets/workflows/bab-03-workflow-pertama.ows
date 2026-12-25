@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scheme version="2.0" title="" description="">
+	<nodes>
+		<node id="0" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="File" position="(80, 240)" />
+		<node id="1" name="Data Table" qualified_name="Orange.widgets.data.owtable.OWTable" project_name="Orange3" version="" title="Semua Data" position="(290, 90)" />
+		<node id="2" name="Scatter Plot" qualified_name="Orange.widgets.visualize.owscatterplot.OWScatterPlot" project_name="Orange3" version="" title="Scatter Plot" position="(290, 390)" />
+		<node id="3" name="Data Table" qualified_name="Orange.widgets.data.owtable.OWTable" project_name="Orange3" version="" title="Data Terpilih" position="(455, 390)" />
+	</nodes>
+	<links>
+		<link id="0" source_node_id="0" sink_node_id="1" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="1" source_node_id="0" sink_node_id="2" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="2" source_node_id="2" sink_node_id="3" source_channel="Selected Data" sink_channel="Data" enabled="true" source_channel_id="selected_data" sink_channel_id="data" />
+	</links>
+	<annotations />
+	<thumbnail />
+	<node_properties>
+		<properties node_id="0" format="pickle">gASV1QMAAAAAAAB9lCiMC2FjdGl2ZV9wYXRolIweb3Jhbmdld2lkZ2V0LnV0aWxzLmZpbGVkaWFs
+b2dzlIwKUmVjZW50UGF0aJSTlCmBlH2UKIwHYWJzcGF0aJSMgS9BcHBsaWNhdGlvbnMvT3Jhbmdl
+LmFwcC9Db250ZW50cy9GcmFtZXdvcmtzL1B5dGhvbi5mcmFtZXdvcmsvVmVyc2lvbnMvMy4xMy9s
+aWIvcHl0aG9uMy4xMy9zaXRlLXBhY2thZ2VzL09yYW5nZS9kYXRhc2V0cy9pcmlzLnRhYpSMBnBy
+ZWZpeJSMD3NhbXBsZS1kYXRhc2V0c5SMB3JlbHBhdGiUjAhpcmlzLnRhYpSMBXRpdGxllIwAlIwF
+c2hlZXSUaA6MC2ZpbGVfZm9ybWF0lE51YowSY29udHJvbEFyZWFWaXNpYmxllIiMC3JlY2VudF91
+cmxzlF2UjBNzYXZlZFdpZGdldEdlb21ldHJ5lENCAdnQywADAAAAAABkAAAADwAAAs8AAAK7AAAA
+ZAAAAB8AAALPAAACuwAAAAAAAAAAA8AAAABkAAAAHwAAAs8AAAK7lIwLc2hlZXRfbmFtZXOUfZSM
+BnNvdXJjZZRLAIwDdXJslGgOjA1kb21haW5fZWRpdG9ylH2UjAtfX3ZlcnNpb25fX5RLAowQY29u
+dGV4dF9zZXR0aW5nc5RdlIwVb3Jhbmdld2lkZ2V0LnNldHRpbmdzlIwHQ29udGV4dJSTlCmBlH2U
+KIwGdmFsdWVzlH2UKIwJdmFyaWFibGVzlF2UaBp9lGgmXZQoXZQojAxzZXBhbCBsZW5ndGiUjBRP
+cmFuZ2UuZGF0YS52YXJpYWJsZZSMEkNvbnRpbnVvdXNWYXJpYWJsZZSTlEsAaA6IZV2UKIwLc2Vw
+YWwgd2lkdGiUaC5LAGgOiGVdlCiMDHBldGFsIGxlbmd0aJRoLksAaA6IZV2UKIwLcGV0YWwgd2lk
+dGiUaC5LAGgOiGVdlCiMBGlyaXOUaCyMEERpc2NyZXRlVmFyaWFibGWUk5RLAYwsSXJpcy1zZXRv
+c2EsIElyaXMtdmVyc2ljb2xvciwgSXJpcy12aXJnaW5pY2GUiWVlc2gcSwJ1jAphdHRyaWJ1dGVz
+lChoK0sChpRoMEsChpRoMksChpRoNEsChpR0lIwFbWV0YXOUKYwKY2xhc3NfdmFyc5RoNl2UKIwL
+SXJpcy1zZXRvc2GUjA9JcmlzLXZlcnNpY29sb3KUjA5JcmlzLXZpcmdpbmljYZRlhpSFlIwSbW9k
+aWZpZWRfdmFyaWFibGVzlF2UdWJhdS4=
+</properties>
+		<properties node_id="1" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': True, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x00(\x00\x00\x00\x0f\x00\x00\x03\x97\x00\x00\x01\xea\x00\x00\x00(\x00\x00\x00\x1f\x00\x00\x03\x97\x00\x00\x01\xea\x00\x00\x00\x00\x00\x00\x00\x00\x03\xc0\x00\x00\x00(\x00\x00\x00\x1f\x00\x00\x03\x97\x00\x00\x01\xea', 'select_rows': True, 'show_attribute_labels': True, 'show_distributions': False, 'stored_selection': {'rows': [], 'columns': []}, 'stored_sort': [], '__version__': 1}</properties>
+		<properties node_id="2" format="pickle">gASVhgYAAAAAAAB9lCiMDWF0dHJfeF9pc19hYnOUiYwNYXR0cl95X2lzX2Fic5SJjAthdXRvX2Nv
+bW1pdJSIjAthdXRvX3NhbXBsZZSIjBJjb250cm9sQXJlYVZpc2libGWUiIwTc2F2ZWRXaWRnZXRH
+ZW9tZXRyeZRDQgHZ0MsAAwAAAAAAPAAAAA8AAAODAAAB/gAAADwAAAAfAAADgwAAAf4AAAAAAAAA
+AAPAAAAAPAAAAB8AAAODAAAB/pSMCXNlbGVjdGlvbpRdlChLAIwWbnVtcHkuX2NvcmUubXVsdGlh
+cnJheZSMBnNjYWxhcpSTlIwFbnVtcHmUjAVkdHlwZZSTlIwCdTGUiYiHlFKUKEsDjAF8lE5OTkr/
+////Sv////9LAHSUYkMBAZSGlFKUhpRLAWgMaBJoFYaUUpSGlEsCaAxoEmgVhpRSlIaUSwNoDGgS
+aBWGlFKUhpRLBGgMaBJoFYaUUpSGlEsFaAxoEmgVhpRSlIaUSwZoDGgSaBWGlFKUhpRLB2gMaBJo
+FYaUUpSGlEsIaAxoEmgVhpRSlIaUSwloDGgSaBWGlFKUhpRLCmgMaBJoFYaUUpSGlEsLaAxoEmgV
+hpRSlIaUSwxoDGgSaBWGlFKUhpRLDWgMaBJoFYaUUpSGlEsOaAxoEmgVhpRSlIaUSw9oDGgSaBWG
+lFKUhpRLEGgMaBJoFYaUUpSGlEsRaAxoEmgVhpRSlIaUSxJoDGgSaBWGlFKUhpRLE2gMaBJoFYaU
+UpSGlEsUaAxoEmgVhpRSlIaUSxVoDGgSaBWGlFKUhpRLFmgMaBJoFYaUUpSGlEsXaAxoEmgVhpRS
+lIaUSxhoDGgSaBWGlFKUhpRLGWgMaBJoFYaUUpSGlEsaaAxoEmgVhpRSlIaUSxtoDGgSaBWGlFKU
+hpRLHGgMaBJoFYaUUpSGlEsdaAxoEmgVhpRSlIaUSx5oDGgSaBWGlFKUhpRLH2gMaBJoFYaUUpSG
+lEsgaAxoEmgVhpRSlIaUSyFoDGgSaBWGlFKUhpRLImgMaBJoFYaUUpSGlEsjaAxoEmgVhpRSlIaU
+SyRoDGgSaBWGlFKUhpRLJWgMaBJoFYaUUpSGlEsmaAxoEmgVhpRSlIaUSydoDGgSaBWGlFKUhpRL
+KGgMaBJoFYaUUpSGlEspaAxoEmgVhpRSlIaUSypoDGgSaBWGlFKUhpRLK2gMaBJoFYaUUpSGlEss
+aAxoEmgVhpRSlIaUSy1oDGgSaBWGlFKUhpRLLmgMaBJoFYaUUpSGlEsvaAxoEmgVhpRSlIaUSzBo
+DGgSaBWGlFKUhpRLMWgMaBJoFYaUUpSGlGWMEXRvb2x0aXBfc2hvd3NfYWxslIiMD3Zpc3VhbF9z
+ZXR0aW5nc5R9lIwFZ3JhcGiUfZQojBdhZ2dyZWdhdGVfZGVuc2VfcmVnaW9uc5SJjAthbHBoYV92
+YWx1ZZRLgIwNY2xhc3NfZGVuc2l0eZSJjBFqaXR0ZXJfY29udGludW91c5SJjAtqaXR0ZXJfc2l6
+ZZRLAIwTbGFiZWxfb25seV9zZWxlY3RlZJSJjBZvcnRob25vcm1hbF9yZWdyZXNzaW9ulImMC3Bv
+aW50X3dpZHRolEsKjAxzaG93X2VsbGlwc2WUiYwJc2hvd19ncmlklImMC3Nob3dfbGVnZW5klIiM
+DXNob3dfcmVnX2xpbmWUiXWMC19fdmVyc2lvbl9flEsFjBBjb250ZXh0X3NldHRpbmdzlF2UjBVv
+cmFuZ2V3aWRnZXQuc2V0dGluZ3OUjAdDb250ZXh0lJOUKYGUfZQojAZ2YWx1ZXOUfZQojAphdHRy
+X2NvbG9ylIwEaXJpc5RLZYaUjAphdHRyX2xhYmVslE5K/v///4aUjAphdHRyX3NoYXBllE5K/v//
+/4aUjAlhdHRyX3NpemWUTkr+////hpSMBmF0dHJfeJSMDHBldGFsIGxlbmd0aJRLZoaUjAxhdHRy
+X3hfbG93ZXKUTkr+////hpSMDGF0dHJfeF91cHBlcpROSv7///+GlIwGYXR0cl95lIwLcGV0YWwg
+d2lkdGiUS2aGlIwMYXR0cl95X2xvd2VylE5K/v///4aUjAxhdHRyX3lfdXBwZXKUTkr+////hpRo
+r32UaL1LBXWMCmF0dHJpYnV0ZXOUfZQojAxzZXBhbCBsZW5ndGiUSwKMC3NlcGFsIHdpZHRolEsC
+aNFLAmjYSwJoyEsBdYwFbWV0YXOUfZR1YmF1Lg==
+</properties>
+		<properties node_id="3" format="literal">{'auto_commit': True, 'color_by_class': True, 'controlAreaVisible': True, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x00\x05\x00\x00\x00\x0f\x00\x00\x03\xba\x00\x00\x01\xea\x00\x00\x00\x05\x00\x00\x00\x1f\x00\x00\x03\xba\x00\x00\x01\xea\x00\x00\x00\x00\x00\x00\x00\x00\x03\xc0\x00\x00\x00\x05\x00\x00\x00\x1f\x00\x00\x03\xba\x00\x00\x01\xea', 'select_rows': True, 'show_attribute_labels': True, 'show_distributions': False, 'stored_selection': {'rows': [], 'columns': []}, 'stored_sort': [], '__version__': 1}</properties>
+	</node_properties>
+	<session_state>
+		<window_groups />
+	</session_state>
+</scheme>
