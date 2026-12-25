@@ -10,3 +10,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 2: Instalasi dan Antarmuka](01-pengenalan/bab-02-instalasi-dan-antarmuka.md)
 - [Bab 3: Workflow Pertama](01-pengenalan/bab-03-workflow-pertama.md)
 - [Bab 4: Mengelola Workflow](01-pengenalan/bab-04-mengelola-workflow.md)
+- [Bab 5: Memuat Data](02-data/bab-05-memuat-data.md)

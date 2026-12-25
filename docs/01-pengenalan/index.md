@@ -9,4 +9,4 @@ Bagian ini mengenalkan Orange dari nol: cara kerjanya, cara menyusun workflow, d
 - [Bab 3: Workflow Pertama](bab-03-workflow-pertama.md): memuat data, melihatnya sebagai tabel dan grafik, lalu menyimpan workflow.
 - [Bab 4: Mengelola Workflow](bab-04-mengelola-workflow.md): merapikan dan memberi catatan, mengatur aliran data, menyusun laporan, dan mencari bantuan.
 
-Bagian 2 sedang disiapkan.
+Lanjutkan ke [Bagian 2: Data](../02-data/index.md).

@@ -271,4 +271,4 @@ Buka berkas ini di Orange lewat **File > Open** untuk mencocokkan hasil Anda.
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-04-mengelola-workflow.ows){ .md-button .md-button--primary download="bab-04-mengelola-workflow.ows" }
 
-**Bab berikutnya:** Bab 5, Memuat Data (sedang disiapkan).
+**Bab berikutnya:** [Bab 5: Memuat Data](../02-data/bab-05-memuat-data.md).
