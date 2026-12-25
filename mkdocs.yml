@@ -54,6 +54,7 @@ nav:
       - "Bab 1: Pengenalan Data Mining": 01-pengenalan/bab-01-pengenalan-data-mining.md
       - "Bab 2: Instalasi dan Antarmuka": 01-pengenalan/bab-02-instalasi-dan-antarmuka.md
       - "Bab 3: Workflow Pertama": 01-pengenalan/bab-03-workflow-pertama.md
+      - "Bab 4: Mengelola Workflow": 01-pengenalan/bab-04-mengelola-workflow.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
