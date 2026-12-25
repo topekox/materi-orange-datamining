@@ -1,0 +1,1585 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Belajar Orange Data Mining">
+      
+      
+      
+        <link rel="canonical" href="https://topekox.github.io/materi-orange-datamining/03-visualisasi/bab-10-distribusi/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Bab 10: Distribusi - Belajar Orange Data Mining</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#bab-10-distribusi" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-header__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Belajar Orange Data Mining
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Bab 10: Distribusi
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: system (click for light)"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Theme: system (click for light)" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: light (click for dark)"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Theme: light (click for dark)" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: dark (click for system)"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Theme: dark (click for system)" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-nav__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Belajar Orange Data Mining
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../01-pengenalan/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 1: Pengenalan
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 1: Pengenalan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-01-pengenalan-data-mining/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 1: Pengenalan Data Mining
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-02-instalasi-dan-antarmuka/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 2: Instalasi dan Antarmuka
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-03-workflow-pertama/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 3: Workflow Pertama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-04-mengelola-workflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 4: Mengelola Workflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../02-data/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 2: Data
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 2: Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-05-memuat-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 5: Memuat Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-06-tipe-dan-peran-variabel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 6: Tipe dan Peran Variabel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-07-memeriksa-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 7: Memeriksa Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-08-memilih-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 8: Memilih Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-09-menyimpan-hasil/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 9: Menyimpan Hasil
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 3: Visualisasi
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 3: Visualisasi
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 10: Distribusi
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 10: Distribusi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-histogram-dengan-distributions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Histogram dengan Distributions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-membandingkan-kelas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Membandingkan kelas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-ringkasan-dengan-box-plot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Ringkasan dengan Box Plot
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-bentuk-sebaran-dengan-violin-plot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Bentuk sebaran dengan Violin Plot
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-histogram-dengan-distributions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Histogram dengan Distributions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-membandingkan-kelas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Membandingkan kelas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-ringkasan-dengan-box-plot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Ringkasan dengan Box Plot
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-bentuk-sebaran-dengan-violin-plot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Bentuk sebaran dengan Violin Plot
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Bagian 3: Visualisasi
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="bab-10-distribusi">Bab 10: Distribusi<a class="headerlink" href="#bab-10-distribusi" title="Permanent link">&para;</a></h1>
+<p><strong>Tingkat:</strong> Pemula-Menengah · <strong>Prasyarat:</strong> <a href="../../02-data/bab-07-memeriksa-data/">Bab 7</a> · <strong>Add-on:</strong> tidak ada · <strong>Versi yang dipakai:</strong> Orange 3.41.0 di macOS</p>
+<p>Rata-rata saja tidak cukup untuk mengenal sebuah kolom. Di bab ini Anda melihat bagaimana nilainya tersebar, lalu membandingkan sebarannya antara pasien sakit dan sehat.</p>
+<h2 id="tujuan-belajar">Tujuan belajar<a class="headerlink" href="#tujuan-belajar" title="Permanent link">&para;</a></h2>
+<p>Setelah menyelesaikan bab ini, Anda dapat:</p>
+<ul>
+<li>membuat histogram dengan <strong>Distributions</strong> dan memilih lebar kelompok yang wajar</li>
+<li>membaca median, kuartil, dan rentang di <strong>Box Plot</strong></li>
+<li>melihat bentuk sebaran dengan <strong>Violin Plot</strong></li>
+<li>menemukan kolom yang nilainya berbeda antarkelompok</li>
+</ul>
+<h2 id="konsep-singkat">Konsep singkat<a class="headerlink" href="#konsep-singkat" title="Permanent link">&para;</a></h2>
+<p><strong>Distribusi</strong> adalah gambaran nilai apa saja yang muncul di sebuah kolom dan seberapa sering.</p>
+<table>
+<thead>
+<tr>
+<th>Widget</th>
+<th>Menunjukkan</th>
+<th>Pakai untuk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Distributions</strong></td>
+<td>Jumlah baris per kelompok nilai (<strong>histogram</strong>) atau per kategori</td>
+<td>Mengenal satu kolom</td>
+</tr>
+<tr>
+<td><strong>Box Plot</strong></td>
+<td>Ringkasan: median, kuartil, rata-rata, rentang</td>
+<td>Membandingkan kelompok</td>
+</tr>
+<tr>
+<td><strong>Violin Plot</strong></td>
+<td>Bentuk sebaran yang dihaluskan</td>
+<td>Melihat puncak dan ekor sebaran</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Kuartil</strong> membagi data terurut menjadi empat bagian sama banyak. Kuartil pertama (Q1) membatasi 25% nilai terkecil, kuartil kedua adalah <strong>median</strong>, dan kuartil ketiga (Q3) membatasi 25% nilai terbesar. Jarak Q1 ke Q3 disebut <strong>IQR</strong> dan berisi separuh data yang di tengah.</p>
+<h2 id="dataset">Dataset<a class="headerlink" href="#dataset" title="Permanent link">&para;</a></h2>
+<p>Bab ini memakai <strong>Heart Disease</strong>, dataset bawaan Orange berisi 303 pasien. Targetnya <code>diameter narrowing</code>: 164 pasien berkelas 0 (tidak ada penyempitan) dan 139 berkelas 1 (ada penyempitan).</p>
+<table>
+<thead>
+<tr>
+<th>Kolom</th>
+<th>Tipe</th>
+<th>Isi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>age</code></td>
+<td>numerik</td>
+<td>Umur pasien</td>
+</tr>
+<tr>
+<td><code>max HR</code></td>
+<td>numerik</td>
+<td>Denyut jantung tertinggi saat tes</td>
+</tr>
+<tr>
+<td><code>ST by exercise</code></td>
+<td>numerik</td>
+<td>Perubahan pada rekaman jantung akibat olahraga</td>
+</tr>
+<tr>
+<td><code>chest pain</code></td>
+<td>kategorikal</td>
+<td>Jenis nyeri dada, 4 pilihan</td>
+</tr>
+<tr>
+<td><code>gender</code></td>
+<td>kategorikal</td>
+<td><em>female</em> atau <em>male</em></td>
+</tr>
+</tbody>
+</table>
+<h2 id="langkah-praktik">Langkah praktik<a class="headerlink" href="#langkah-praktik" title="Permanent link">&para;</a></h2>
+<h3 id="a-histogram-dengan-distributions">A. Histogram dengan Distributions<a class="headerlink" href="#a-histogram-dengan-distributions" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Tambahkan widget <strong>File</strong>, ganti namanya menjadi <code>Data Jantung</code>, lalu muat <code>heart_disease.tab</code>. Hubungkan ke <strong>Distributions</strong> dan buka jendelanya.</p>
+</li>
+<li>
+<p>Pilih <code>age</code> di <strong>Variable</strong>, ubah <strong>Split by</strong> menjadi <strong>(None)</strong>, lalu geser <strong>Bin width</strong> ke 10.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-10/01-umur-10.png"><img alt="Distributions untuk age dengan Bin width 10; batang tertinggi pada umur 50 sampai 60" src="../../assets/images/bab-10/01-umur-10.png" /></a>
+  <figcaption>Gambar 10.1. Sebaran umur dengan lebar kelompok 10 tahun</figcaption>
+</figure></p>
+<p>Setiap batang mewakili rentang 10 tahun. Yang terbanyak berumur 50 sampai di bawah 60 tahun, yaitu 125 pasien. Arahkan kursor ke sebuah batang untuk melihat jumlahnya.</p>
+</li>
+<li>
+<p>Geser <strong>Bin width</strong> ke 2.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-10/02-umur-2.png"><img alt="Distributions untuk age dengan Bin width 2; batang lebih banyak dan naik turun" src="../../assets/images/bab-10/02-umur-2.png" /></a>
+  <figcaption>Gambar 10.2. Sebaran umur dengan lebar kelompok 2 tahun</figcaption>
+</figure></p>
+<p>Datanya sama, tetapi grafiknya naik turun. Sebagian lekukan itu hanya kebetulan karena isi setiap batang sedikit.</p>
+<div class="admonition tip">
+<p class="admonition-title">Memilih lebar kelompok</p>
+<p>Terlalu lebar menyembunyikan pola, terlalu sempit menonjolkan kebetulan. Coba beberapa nilai, lalu percayai pola yang tetap terlihat.</p>
+</div>
+</li>
+</ol>
+<h3 id="b-membandingkan-kelas">B. Membandingkan kelas<a class="headerlink" href="#b-membandingkan-kelas" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Pilih <code>max HR</code>, ubah <strong>Split by</strong> menjadi <code>diameter narrowing</code>, lalu atur <strong>Bin width</strong> ke 10.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-10/03-maxhr-split.png"><img alt="Distributions untuk max HR dibagi menurut diameter narrowing; batang merah lebih ke kiri daripada batang biru" src="../../assets/images/bab-10/03-maxhr-split.png" /></a>
+  <figcaption>Gambar 10.3. Denyut jantung maksimum menurut target</figcaption>
+</figure></p>
+<p>Batang merah (kelas 1) cenderung lebih ke kiri. Pasien dengan penyempitan umumnya mencapai denyut maksimum yang lebih rendah.</p>
+</li>
+<li>
+<p>Pilih <code>chest pain</code>, lalu centang <strong>Show probabilities</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-10/04-nyeri-peluang.png"><img alt="Distributions untuk chest pain dengan Show probabilities; batang merah tertinggi pada asymptomatic" src="../../assets/images/bab-10/04-nyeri-peluang.png" /></a>
+  <figcaption>Gambar 10.4. Peluang setiap kelas menurut jenis nyeri dada</figcaption>
+</figure></p>
+<p>Sekarang tinggi batang menunjukkan bagian setiap kelas dalam satu jenis nyeri. Pada <code>asymptomatic</code> (tanpa gejala), 105 dari 144 pasien atau 73% berkelas 1. Pada <code>atypical ang</code>, hanya 9 dari 50 atau 18%.</p>
+<p>Pakai peluang jika jumlah baris setiap kategori berbeda jauh, supaya perbandingannya adil.</p>
+</li>
+</ol>
+<h3 id="c-ringkasan-dengan-box-plot">C. Ringkasan dengan Box Plot<a class="headerlink" href="#c-ringkasan-dengan-box-plot" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Hubungkan <strong>Data Jantung</strong> ke <strong>Box Plot</strong> dan buka jendelanya. Pilih <code>max HR</code> di <strong>Variable</strong> dan <code>diameter narrowing</code> di <strong>Subgroups</strong>. Di <strong>Display</strong>, pilih <strong>No comparison</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-10/05-box-maxhr.png"><img alt="Box Plot max HR per kelas dengan No comparison; median kelas 0 adalah 161 dan kelas 1 adalah 142" src="../../assets/images/bab-10/05-box-maxhr.png" /></a>
+  <figcaption>Gambar 10.5. Box plot denyut jantung maksimum</figcaption>
+</figure></p>
+<p>Bagian-bagiannya:</p>
+<table>
+<thead>
+<tr>
+<th>Bagian</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kotak biru</td>
+<td>Q1 sampai Q3, separuh data yang di tengah</td>
+</tr>
+<tr>
+<td>Garis kuning</td>
+<td>Median</td>
+</tr>
+<tr>
+<td>Garis biru tegak</td>
+<td>Rata-rata, dengan angka di atasnya</td>
+</tr>
+<tr>
+<td>Garis biru mendatar</td>
+<td>Rata-rata ± simpangan baku</td>
+</tr>
+<tr>
+<td>Garis putus-putus</td>
+<td>Nilai terkecil sampai terbesar</td>
+</tr>
+</tbody>
+</table>
+<p>Median kelas 0 adalah 161, sedangkan kelas 1 adalah 142.</p>
+</li>
+<li>
+<p>Hapus centang <strong>Annotate</strong> supaya angkanya tidak bertumpuk dengan garis pembanding, lalu pilih <strong>Compare means</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-10/06-box-uji.png"><img alt="Box Plot max HR dengan Compare means; tertulis Student's t 7.885, p=0.000, N=303" src="../../assets/images/bab-10/06-box-uji.png" /></a>
+  <figcaption>Gambar 10.6. Membandingkan rata-rata dua kelompok</figcaption>
+</figure></p>
+<p>Di bawah grafik muncul hasil <strong>uji t</strong>, yang memeriksa apakah selisih rata-rata mungkin hanya kebetulan. <strong>Nilai p</strong> adalah peluang munculnya selisih sebesar ini atau lebih jika sebenarnya kedua kelompok tidak berbeda. Tulisan <strong>p=0.000</strong> berarti sangat kecil (di bawah 0,0005), bukan tepat nol.</p>
+</li>
+<li>
+<p>Centang <strong>Order by relevance to subgroups</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-10/07-relevansi.png"><img alt="Daftar Variable di Box Plot terurut: thal, chest pain, major vessels colored, ST by exercise, max HR" src="../../assets/images/bab-10/07-relevansi.png" /></a>
+  <figcaption>Gambar 10.7. Kolom diurutkan menurut perbedaannya antarkelompok</figcaption>
+</figure></p>
+<p>Kolom yang paling berbeda antarkelompok naik ke atas: <code>thal</code>, <code>chest pain</code>, <code>major vessels colored</code>, <code>ST by exercise</code>, lalu <code>max HR</code>. Ini cara cepat menemukan kolom yang layak diperiksa.</p>
+</li>
+<li>
+<p>Pilih <code>gender</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-10/08-box-gender.png"><img alt="Box Plot gender per kelas berupa batang persentase female dan male" src="../../assets/images/bab-10/08-box-gender.png" /></a>
+  <figcaption>Gambar 10.8. Perbandingan kolom kategorikal</figcaption>
+</figure></p>
+<p>Untuk kolom kategorikal, <strong>Box Plot</strong> menampilkan batang persentase. Perempuan mengisi 44% kelas 0, tetapi hanya 18% kelas 1. Uji yang dipakai adalah <strong>χ²</strong> (<em>chi-square</em>), untuk membandingkan jumlah per kategori.</p>
+</li>
+</ol>
+<h3 id="d-bentuk-sebaran-dengan-violin-plot">D. Bentuk sebaran dengan Violin Plot<a class="headerlink" href="#d-bentuk-sebaran-dengan-violin-plot" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Hubungkan <strong>Data Jantung</strong> ke <strong>Violin Plot</strong> dan buka jendelanya. Pilih <code>max HR</code> di <strong>Variable</strong> dan <code>diameter narrowing</code> di <strong>Subgroups</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-10/09-violin-maxhr.png"><img alt="Violin Plot max HR untuk kelas 0 dan 1, masing-masing dengan box plot kecil di tengah" src="../../assets/images/bab-10/09-violin-maxhr.png" /></a>
+  <figcaption>Gambar 10.9. Violin plot denyut jantung maksimum</figcaption>
+</figure></p>
+<p>Semakin lebar bentuknya, semakin banyak pasien di sekitar nilai itu. Titik putih adalah median, dan garis hitam tebal adalah Q1 sampai Q3.</p>
+</li>
+<li>
+<p>Pilih <code>ST by exercise</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-10/10-violin-st.png"><img alt="Violin Plot ST by exercise; kelas 0 melebar di dekat nol, kelas 1 lebih merata" src="../../assets/images/bab-10/10-violin-st.png" /></a>
+  <figcaption>Gambar 10.10. Bentuk sebaran yang berbeda</figcaption>
+</figure></p>
+<p>Kelas 0 menumpuk di dekat nol, sedangkan kelas 1 lebih merata ke atas.</p>
+<p>Bentuknya turun sampai di bawah nol, padahal nilai terkecil di data adalah 0. Ini akibat penghalusan, bukan data sungguhan.</p>
+</li>
+</ol>
+<p>Workflow Anda sekarang seperti ini:</p>
+<figure>
+  <a href="../../assets/images/bab-10/11-kanvas-akhir.png"><img alt="Kanvas: Data Jantung terhubung ke Distributions, Box Plot, dan Violin Plot" src="../../assets/images/bab-10/11-kanvas-akhir.png" /></a>
+<br />
+<figcaption>Gambar 10.11. Workflow akhir</figcaption>
+</figure>
+<h2 id="membaca-hasil">Membaca hasil<a class="headerlink" href="#membaca-hasil" title="Permanent link">&para;</a></h2>
+<p><strong>Ketiga grafik saling melengkapi.</strong> Untuk <code>max HR</code>, histogram menunjukkan batang merah bergeser ke kiri, <strong>Box Plot</strong> memberi angkanya (142 dan 161), dan <strong>Violin Plot</strong> memperlihatkan bentuknya.</p>
+<p><strong>Ujung garisnya berbeda.</strong> Di <strong>Box Plot</strong>, garis putus-putus sampai ke nilai terkecil dan terbesar. Di <strong>Violin Plot</strong>, garis tipis berhenti di nilai terjauh yang masih dalam 1,5 × IQR dari kotak. Untuk <code>max HR</code> kelas 1, ujung bawahnya 71 di <strong>Box Plot</strong>, tetapi 88 di <strong>Violin Plot</strong>. Nilai di luar garis itu bisa dianggap calon pencilan.</p>
+<p><strong>Berbeda bukan berarti penyebab.</strong> Denyut maksimum yang rendah berkaitan dengan penyempitan, tetapi grafik ini tidak membuktikan yang satu menyebabkan yang lain. Umur, misalnya, bisa memengaruhi keduanya.</p>
+<h2 id="kesalahan-umum">Kesalahan umum<a class="headerlink" href="#kesalahan-umum" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Gejala</th>
+<th>Penyebab</th>
+<th>Solusi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Histogram hanya berisi dua atau tiga batang</td>
+<td><strong>Bin width</strong> terlalu besar</td>
+<td>Geser ke nilai yang lebih kecil</td>
+</tr>
+<tr>
+<td><strong>Bin width</strong> tidak bisa diatur</td>
+<td>Kolomnya kategorikal</td>
+<td>Pilih kolom numerik</td>
+</tr>
+<tr>
+<td>Kolom tidak muncul di <strong>Violin Plot</strong></td>
+<td>Widget ini hanya menampilkan kolom numerik di <strong>Variable</strong></td>
+<td>Pakai <strong>Distributions</strong> atau <strong>Box Plot</strong></td>
+</tr>
+<tr>
+<td>Hasil uji tidak muncul di <strong>Box Plot</strong></td>
+<td><strong>No comparison</strong> atau <strong>Compare medians</strong> terpilih</td>
+<td>Pilih <strong>Compare means</strong></td>
+</tr>
+<tr>
+<td>Violin menunjukkan nilai yang mustahil</td>
+<td>Akibat penghalusan</td>
+<td>Periksa nilai terkecil dan terbesar di <strong>Box Plot</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="latihan">Latihan<a class="headerlink" href="#latihan" title="Permanent link">&para;</a></h2>
+<p>Kerjakan dulu, lalu klik <strong>Lihat jawaban</strong> untuk mencocokkan.</p>
+<ol>
+<li>
+<p>Di <strong>Box Plot</strong>, bandingkan <code>age</code> menurut <code>diameter narrowing</code>. Berapa median setiap kelas?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>Median kelas 0 adalah 52 tahun dan kelas 1 adalah 58 tahun. Centang <strong>Annotate</strong> untuk melihat angkanya.</p>
+</details>
+</li>
+<li>
+<p>Masih di <strong>Box Plot</strong>, pilih <code>cholesterol</code> dan <strong>Compare means</strong>. Apakah rata-rata kedua kelas jelas berbeda?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>Tidak. Rata-ratanya 242,64 dan 251,47, dengan <strong>p=0.135</strong>. Batas yang umum dipakai adalah 0,05, jadi selisih ini masih mungkin hanya kebetulan. Itu tidak membuktikan keduanya sama.</p>
+</details>
+</li>
+<li>
+<p>Di <strong>Distributions</strong>, tampilkan <code>exerc ind ang</code> (nyeri dada saat olahraga; 1 = ya) dengan <strong>Split by</strong> <code>diameter narrowing</code> dan <strong>Show probabilities</strong>. Berapa peluang kelas 1 pada setiap kategori?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>Sekitar 0,31 pada pasien tanpa nyeri (63 dari 204) dan 0,77 pada pasien dengan nyeri (76 dari 99).</p>
+</details>
+</li>
+<li>
+<p>Bandingkan <code>cholesterol</code> di <strong>Violin Plot</strong> dan <strong>Box Plot</strong>. Mengapa garis kelas 0 berakhir di nilai yang berbeda?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>Di <strong>Box Plot</strong>, garisnya sampai nilai terbesar, yaitu 564. Di <strong>Violin Plot</strong>, garisnya berhenti di 354 karena nilai yang lebih tinggi berjarak lebih dari 1,5 × IQR dari kotak. Nilai 564 adalah pencilan yang Anda temukan di Bab 7.</p>
+</details>
+</li>
+</ol>
+<h2 id="ringkasan">Ringkasan<a class="headerlink" href="#ringkasan" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Distributions</strong> menampilkan sebaran satu kolom; <strong>Bin width</strong> memengaruhi kesan yang terlihat.</li>
+<li><strong>Show probabilities</strong> membuat perbandingan antarkategori lebih adil.</li>
+<li><strong>Box Plot</strong> meringkas dan menguji perbedaan antarkelompok.</li>
+<li><strong>Violin Plot</strong> memperlihatkan bentuk, tetapi penghalusannya bisa melewati nilai asli.</li>
+<li>Perbedaan antarkelompok bukan bukti sebab akibat.</li>
+</ul>
+<p>Buka berkas ini di Orange lewat <strong>File &gt; Open</strong> untuk mencocokkan hasil Anda.</p>
+<p><a class="md-button md-button--primary" download="bab-10-distribusi.ows" href="../../assets/workflows/bab-10-distribusi.ows"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Unduh contoh workflow (.ows)</a></p>
+<p><strong>Bab berikutnya:</strong> Bab 11, Perbandingan dan Tren (sedang disiapkan).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Bagian 3: Visualisasi">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Bagian 3: Visualisasi
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.indexes", "navigation.path", "navigation.footer", "navigation.top", "navigation.tracking", "toc.follow", "search.highlight", "search.suggest", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/vendor/mermaid/mermaid.min.js"></script>
+      
+        <script src="../../javascripts/mermaid-config.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

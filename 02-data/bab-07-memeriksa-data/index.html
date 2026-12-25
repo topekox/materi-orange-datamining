@@ -1,0 +1,1652 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Belajar Orange Data Mining">
+      
+      
+      
+        <link rel="canonical" href="https://topekox.github.io/materi-orange-datamining/02-data/bab-07-memeriksa-data/">
+      
+      
+        <link rel="prev" href="../bab-06-tipe-dan-peran-variabel/">
+      
+      
+        <link rel="next" href="../bab-08-memilih-data/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Bab 7: Memeriksa Data - Belajar Orange Data Mining</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#bab-7-memeriksa-data" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-header__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Belajar Orange Data Mining
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Bab 7: Memeriksa Data
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: system (click for light)"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Theme: system (click for light)" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: light (click for dark)"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Theme: light (click for dark)" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: dark (click for system)"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Theme: dark (click for system)" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-nav__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Belajar Orange Data Mining
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../01-pengenalan/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 1: Pengenalan
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 1: Pengenalan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-01-pengenalan-data-mining/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 1: Pengenalan Data Mining
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-02-instalasi-dan-antarmuka/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 2: Instalasi dan Antarmuka
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-03-workflow-pertama/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 3: Workflow Pertama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-04-mengelola-workflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 4: Mengelola Workflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 2: Data
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 2: Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-05-memuat-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 5: Memuat Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-06-tipe-dan-peran-variabel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 6: Tipe dan Peran Variabel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 7: Memeriksa Data
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 7: Memeriksa Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Konsep singkat">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tiga-widget-tiga-sudut-pandang" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tiga widget, tiga sudut pandang
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#istilah-statistik-yang-dipakai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Istilah statistik yang dipakai
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-melihat-baris-dengan-data-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Melihat baris dengan Data Table
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-melihat-ringkasan-dengan-data-info" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Melihat ringkasan dengan Data Info
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-memeriksa-setiap-kolom-dengan-column-statistics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Memeriksa setiap kolom dengan Column Statistics
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-08-memilih-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 8: Memilih Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-09-menyimpan-hasil/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 9: Menyimpan Hasil
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../03-visualisasi/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 3: Visualisasi
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 3: Visualisasi
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-visualisasi/bab-10-distribusi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 10: Distribusi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Konsep singkat">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tiga-widget-tiga-sudut-pandang" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tiga widget, tiga sudut pandang
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#istilah-statistik-yang-dipakai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Istilah statistik yang dipakai
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-melihat-baris-dengan-data-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Melihat baris dengan Data Table
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-melihat-ringkasan-dengan-data-info" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Melihat ringkasan dengan Data Info
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-memeriksa-setiap-kolom-dengan-column-statistics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Memeriksa setiap kolom dengan Column Statistics
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Bagian 2: Data
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="bab-7-memeriksa-data">Bab 7: Memeriksa Data<a class="headerlink" href="#bab-7-memeriksa-data" title="Permanent link">&para;</a></h1>
+<p><strong>Tingkat:</strong> Pemula · <strong>Prasyarat:</strong> <a href="../bab-06-tipe-dan-peran-variabel/">Bab 6</a> · <strong>Add-on:</strong> tidak ada · <strong>Versi yang dipakai:</strong> Orange 3.41.0 di macOS</p>
+<p>Data jarang datang dalam keadaan sempurna. Ada nilai yang kosong, angka yang janggal, atau kolom yang hampir semua isinya sama. Di bab ini Anda memeriksa data dengan tiga widget, sebelum membuat grafik atau model.</p>
+<h2 id="tujuan-belajar">Tujuan belajar<a class="headerlink" href="#tujuan-belajar" title="Permanent link">&para;</a></h2>
+<p>Setelah menyelesaikan bab ini, Anda dapat:</p>
+<ul>
+<li>melihat ukuran, tipe kolom, dan jumlah nilai kosong dengan <strong>Data Info</strong></li>
+<li>mengurutkan data dan menemukan nilai kosong di <strong>Data Table</strong></li>
+<li>membaca ringkasan setiap kolom di <strong>Column Statistics</strong></li>
+<li>menemukan nilai yang mencolok dan menentukan tindak lanjutnya</li>
+</ul>
+<h2 id="konsep-singkat">Konsep singkat<a class="headerlink" href="#konsep-singkat" title="Permanent link">&para;</a></h2>
+<h3 id="tiga-widget-tiga-sudut-pandang">Tiga widget, tiga sudut pandang<a class="headerlink" href="#tiga-widget-tiga-sudut-pandang" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Widget</th>
+<th>Menjawab pertanyaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Data Info</strong></td>
+<td>Seberapa besar datanya, dan apa saja isinya?</td>
+</tr>
+<tr>
+<td><strong>Data Table</strong></td>
+<td>Seperti apa baris-barisnya?</td>
+</tr>
+<tr>
+<td><strong>Column Statistics</strong></td>
+<td>Bagaimana sebaran nilai di setiap kolom?</td>
+</tr>
+</tbody>
+</table>
+<h3 id="istilah-statistik-yang-dipakai">Istilah statistik yang dipakai<a class="headerlink" href="#istilah-statistik-yang-dipakai" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Istilah di Orange</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mean</strong></td>
+<td>Rata-rata</td>
+</tr>
+<tr>
+<td><strong>Median</strong></td>
+<td>Nilai tengah setelah data diurutkan</td>
+</tr>
+<tr>
+<td><strong>Mode</strong></td>
+<td>Nilai yang paling sering muncul</td>
+</tr>
+<tr>
+<td><strong>Dispersion</strong></td>
+<td>Seberapa beragam nilainya. Makin besar, makin beragam</td>
+</tr>
+<tr>
+<td><strong>Min.</strong> dan <strong>Max.</strong></td>
+<td>Nilai terkecil dan terbesar</td>
+</tr>
+<tr>
+<td><strong>Missing</strong></td>
+<td>Jumlah dan persentase nilai kosong</td>
+</tr>
+</tbody>
+</table>
+<p>Nilai yang jauh berbeda dari kebanyakan nilai lain disebut <strong>pencilan</strong> (<em>outlier</em>). Pencilan bisa berupa salah ketik, bisa juga kejadian langka yang benar-benar terjadi.</p>
+<h2 id="dataset">Dataset<a class="headerlink" href="#dataset" title="Permanent link">&para;</a></h2>
+<p><strong>Heart Disease</strong> adalah dataset bawaan Orange berisi pemeriksaan 303 pasien. Ada 13 feature dan 1 target. Beberapa kolom yang penting di bab ini:</p>
+<table>
+<thead>
+<tr>
+<th>Kolom</th>
+<th>Tipe</th>
+<th>Isi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>diameter narrowing</code></td>
+<td>kategorikal, target</td>
+<td>1 = ada penyempitan pembuluh jantung, 0 = tidak</td>
+</tr>
+<tr>
+<td><code>age</code></td>
+<td>numerik</td>
+<td>Umur pasien</td>
+</tr>
+<tr>
+<td><code>rest SBP</code></td>
+<td>numerik</td>
+<td>Tekanan darah sistolik saat istirahat</td>
+</tr>
+<tr>
+<td><code>cholesterol</code></td>
+<td>numerik</td>
+<td>Kadar kolesterol</td>
+</tr>
+<tr>
+<td><code>chest pain</code></td>
+<td>kategorikal</td>
+<td>Jenis nyeri dada, 4 pilihan</td>
+</tr>
+<tr>
+<td><code>major vessels colored</code></td>
+<td>numerik</td>
+<td>Jumlah pembuluh utama yang terlihat saat pemeriksaan, 0 sampai 3</td>
+</tr>
+<tr>
+<td><code>thal</code></td>
+<td>kategorikal</td>
+<td>Hasil tes thalium, 3 pilihan</td>
+</tr>
+</tbody>
+</table>
+<h2 id="langkah-praktik">Langkah praktik<a class="headerlink" href="#langkah-praktik" title="Permanent link">&para;</a></h2>
+<h3 id="a-melihat-baris-dengan-data-table">A. Melihat baris dengan Data Table<a class="headerlink" href="#a-melihat-baris-dengan-data-table" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Tambahkan widget <strong>File</strong> dan ganti namanya menjadi <code>Data Jantung</code>. Muat <code>heart_disease.tab</code> lewat <strong>Browse documentation datasets</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-07/01-memuat-data-jantung.png"><img alt="Widget File berisi heart_disease.tab dengan 303 baris dan 13 feature" src="../../assets/images/bab-07/01-memuat-data-jantung.png" /></a>
+  <figcaption>Gambar 7.1. Memuat dataset Heart Disease</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Hubungkan <strong>Data Jantung</strong> ke <strong>Data Table</strong>, lalu buka tabelnya. Baca bagian <strong>Info</strong> lebih dulu.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-07/02-ringkasan-data-table.png"><img alt="Data Table dengan info 303 instances, 13 features, 0.2 % missing data, dan target dengan 2 nilai" src="../../assets/images/bab-07/02-ringkasan-data-table.png" /></a>
+  <figcaption>Gambar 7.2. Ringkasan data di bagian Info</figcaption>
+</figure></p>
+<p>Tulisan <strong>0.2 % missing data</strong> berarti ada nilai yang kosong, tetapi belum terlihat di kolom mana. Jika judul kolom terpotong, seret batas kanannya untuk melebarkan.</p>
+</li>
+<li>
+<p>Klik judul kolom <code>cholesterol</code> dua kali. Klik pertama mengurutkan dari yang terkecil, klik kedua dari yang terbesar.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-07/03-kolesterol-terurut.png"><img alt="Tabel terurut menurut kolesterol, baris teratas bernomor 153 dengan nilai 564" src="../../assets/images/bab-07/03-kolesterol-terurut.png" /></a>
+  <figcaption>Gambar 7.3. Kolesterol diurutkan dari yang terbesar</figcaption>
+</figure></p>
+<p>Nilai tertinggi adalah 564, jauh di atas urutan kedua, yaitu 417. Nomor di kiri tetap nomor baris aslinya, sehingga Anda tahu nilai itu ada di baris 153.</p>
+</li>
+<li>
+<p>Klik <strong>Restore Original Order</strong> untuk mengembalikan urutan semula.</p>
+</li>
+<li>
+<p>Centang <strong>Visualize numeric values</strong>. Setiap angka mendapat garis yang panjangnya mengikuti nilainya.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-07/04-visualize-numeric.png"><img alt="Kolom numerik dengan garis biru untuk target 0 dan merah untuk target 1" src="../../assets/images/bab-07/04-visualize-numeric.png" /></a>
+  <figcaption>Gambar 7.4. Angka ditampilkan bersama garis</figcaption>
+</figure></p>
+<p>Warnanya mengikuti target karena <strong>Color by instance classes</strong> aktif: biru untuk 0, merah untuk 1. Hapus centang <strong>Visualize numeric values</strong> sebelum melanjutkan.</p>
+</li>
+<li>
+<p>Geser tabel ke kanan sampai kolom <code>major vessels colored</code>, lalu gulir ke baris 167.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-07/05-nilai-kosong.png"><img alt="Baris 167 berisi tanda tanya pada kolom major vessels colored" src="../../assets/images/bab-07/05-nilai-kosong.png" /></a>
+  <figcaption>Gambar 7.5. Tanda tanya di baris 167 berarti nilainya kosong</figcaption>
+</figure></p>
+<p>Orange menampilkan nilai kosong sebagai <strong>?</strong>. Nilai kosong tidak sama dengan 0. Angka 0 berarti "tidak ada pembuluh yang terlihat", sedangkan <strong>?</strong> berarti "tidak diketahui".</p>
+<div class="admonition tip">
+<p class="admonition-title">Menemukan nilai kosong dengan cepat</p>
+<p>Klik judul kolomnya dua kali. Pada urutan terbesar ke terkecil, semua <strong>?</strong> berkumpul di atas.</p>
+</div>
+</li>
+</ol>
+<h3 id="b-melihat-ringkasan-dengan-data-info">B. Melihat ringkasan dengan Data Info<a class="headerlink" href="#b-melihat-ringkasan-dengan-data-info" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Hubungkan <strong>Data Jantung</strong> ke <strong>Data Info</strong>, lalu buka jendelanya.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-07/06-data-info.png"><img alt="Data Info: 303 rows, 14 columns, 7 categorical, 6 numeric, 6 nilai kosong" src="../../assets/images/bab-07/06-data-info.png" /></a>
+  <figcaption>Gambar 7.6. Ringkasan data dan asal-usulnya</figcaption>
+</figure></p>
+<p><strong>Missing data</strong> menulis jumlah pastinya: 6 nilai kosong. Bagian <strong>Additional attributes</strong> berisi keterangan sumber data, dan hanya muncul jika berkasnya menyertakan keterangan itu.</p>
+</li>
+</ol>
+<h3 id="c-memeriksa-setiap-kolom-dengan-column-statistics">C. Memeriksa setiap kolom dengan Column Statistics<a class="headerlink" href="#c-memeriksa-setiap-kolom-dengan-column-statistics" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Hubungkan <strong>Data Jantung</strong> ke <strong>Column Statistics</strong>, lalu buka jendelanya. Setiap baris di sini mewakili satu <strong>kolom</strong> data.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-07/07-column-statistics.png"><img alt="Column Statistics menampilkan sebaran, mean, mode, median, dispersion, min, max, dan missing setiap kolom" src="../../assets/images/bab-07/07-column-statistics.png" /></a>
+  <figcaption>Gambar 7.7. Statistik setiap kolom</figcaption>
+</figure></p>
+<p>Kolom kategorikal tidak memiliki <strong>Mean</strong>, <strong>Median</strong>, <strong>Min.</strong>, dan <strong>Max.</strong>, karena isinya bukan angka yang bisa dihitung.</p>
+</li>
+<li>
+<p>Klik judul <strong>Missing</strong> dua kali. Kolom dengan nilai kosong terbanyak naik ke atas.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-07/08-urut-missing.png"><img alt="Baris teratas: major vessels colored dengan 4 nilai kosong dan thal dengan 2 nilai kosong" src="../../assets/images/bab-07/08-urut-missing.png" /></a>
+  <figcaption>Gambar 7.8. Kolom diurutkan menurut nilai kosong</figcaption>
+</figure></p>
+<p>Keenam nilai kosong tadi ada di dua kolom: 4 di <code>major vessels colored</code> dan 2 di <code>thal</code>.</p>
+</li>
+<li>
+<p>Klik baris <code>major vessels colored</code>. Tahan <span class="keys"><kbd class="key-command">Cmd</kbd></span> (di Windows <span class="keys"><kbd class="key-control">Ctrl</kbd></span>), lalu klik baris <code>thal</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-07/09-kolom-dipilih.png"><img alt="Baris major vessels colored dan thal terpilih dan berwarna biru" src="../../assets/images/bab-07/09-kolom-dipilih.png" /></a>
+  <figcaption>Gambar 7.9. Memilih dua kolom sekaligus</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Hubungkan <strong>Column Statistics</strong> ke <strong>Data Table</strong> baru, ganti namanya menjadi <code>Kolom Terpilih</code>, lalu buka jendelanya.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-07/10-tabel-kolom-terpilih.png"><img alt="Data Table berisi dua kolom saja dengan 1.0 % missing data" src="../../assets/images/bab-07/10-tabel-kolom-terpilih.png" /></a>
+  <figcaption>Gambar 7.10. Hanya kolom terpilih yang dikirim</figcaption>
+</figure></p>
+<p>Isinya tetap 303 baris, tetapi hanya dua kolom. Targetnya tidak ikut karena tidak dipilih.</p>
+</li>
+<li>
+<p>Workflow Anda sekarang seperti ini:</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-07/11-kanvas-akhir.png"><img alt="Kanvas: Data Jantung terhubung ke Data Table, Data Info, dan Column Statistics; Column Statistics terhubung ke Kolom Terpilih" src="../../assets/images/bab-07/11-kanvas-akhir.png" /></a>
+  <figcaption>Gambar 7.11. Workflow akhir</figcaption>
+</figure></p>
+<p>Tulisan <strong>Reduced Data → Data</strong> berarti yang dikirim adalah data dengan kolom terpilih, bukan tabel statistiknya.</p>
+</li>
+</ol>
+<h2 id="membaca-hasil">Membaca hasil<a class="headerlink" href="#membaca-hasil" title="Permanent link">&para;</a></h2>
+<p><strong>Nilai kosong.</strong> Hanya 6 dari 3.939 nilai feature (303 baris × 13 kolom) yang kosong, atau 0,2%. Jumlah ini kecil, tetapi tetap perlu ditangani karena sebagian metode tidak menerima nilai kosong. Caranya dibahas di Bab 16.</p>
+<p><strong>Kolesterol 564.</strong> Nilai ini jauh dari median 241. Jangan langsung menghapusnya. Tanyakan dulu:</p>
+<ol>
+<li>Apakah nilainya mungkin terjadi, atau mustahil seperti umur 250 tahun?</li>
+<li>Bisakah dicocokkan dengan sumber datanya?</li>
+<li>Apakah hasil analisis berubah banyak jika baris itu dikeluarkan?</li>
+</ol>
+<p><strong>Mean dan median.</strong> Jika keduanya berdekatan, sebarannya cenderung seimbang. Jika mean jauh lebih besar, ada nilai besar yang menariknya ke atas. Contohnya <code>ST by exercise</code>: mean 1,040, sedangkan median 0,8.</p>
+<p><strong>Warna pada Distribution.</strong> Warna menunjukkan target. Pada <code>thal</code> di Gambar 7.8, batang pertama (<em>normal</em>) sebagian besar biru, sedangkan batang kedua (<em>reversable defect</em>) sebagian besar merah. Perbedaan seperti ini adalah petunjuk awal bahwa kolom itu berguna untuk memprediksi target.</p>
+<div class="admonition note">
+<p class="admonition-title">Dispersion dihitung dengan dua cara</p>
+<p>Untuk angka, <strong>Dispersion</strong> adalah simpangan baku dibagi rata-rata. Untuk kategori, yang dipakai adalah <em>entropy</em>, yaitu ukuran keberagaman pilihan. Jadi, bandingkan angka dengan angka dan kategori dengan kategori, jangan dicampur.</p>
+</div>
+<h2 id="kesalahan-umum">Kesalahan umum<a class="headerlink" href="#kesalahan-umum" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Gejala</th>
+<th>Penyebab</th>
+<th>Solusi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Urutan baris di <strong>Data Table</strong> berubah</td>
+<td>Judul kolom terklik</td>
+<td>Klik <strong>Restore Original Order</strong></td>
+</tr>
+<tr>
+<td><strong>Data Table</strong> kedua kosong</td>
+<td>Belum ada baris yang dipilih di <strong>Column Statistics</strong></td>
+<td>Pilih satu kolom atau lebih</td>
+</tr>
+<tr>
+<td>Kolom teks tidak ada di <strong>Column Statistics</strong></td>
+<td>Widget ini tidak menampilkan kolom bertipe teks</td>
+<td>Periksa kolom teks di <strong>Data Table</strong></td>
+</tr>
+<tr>
+<td><strong>Missing</strong> menulis 0, padahal ada data yang tidak diisi</td>
+<td>Nilai kosong ditulis sebagai angka, misalnya 0 atau 999</td>
+<td>Periksa <strong>Min.</strong> dan <strong>Max.</strong>, lalu cocokkan dengan keterangan data</td>
+</tr>
+<tr>
+<td><strong>Mean</strong> tampil untuk kode atau nomor identitas</td>
+<td>Kolom kode bertipe numerik</td>
+<td>Ubah tipenya, seperti di Bab 6</td>
+</tr>
+</tbody>
+</table>
+<h2 id="latihan">Latihan<a class="headerlink" href="#latihan" title="Permanent link">&para;</a></h2>
+<p>Kerjakan dulu, lalu klik <strong>Lihat jawaban</strong> untuk mencocokkan.</p>
+<ol>
+<li>
+<p>Di <strong>Data Table</strong>, berapa umur pasien termuda dan tertua, dan di baris berapa?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>Klik judul <code>age</code>. Yang termuda 29 tahun, di baris 133. Klik sekali lagi: yang tertua 77 tahun, di baris 162.</p>
+</details>
+</li>
+<li>
+<p>Di <strong>Column Statistics</strong>, urutkan menurut <strong>Dispersion</strong> dari yang terbesar. Kolom numerik mana yang teratas? Mengapa <code>chest pain</code> (1.2) ada di bawah <code>rest SBP</code> (0.13)?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>Yang teratas <code>major vessels colored</code>, 1.39. Orange mengurutkan kolom numerik dan kategorikal secara terpisah, karena <strong>Dispersion</strong> keduanya dihitung dengan cara berbeda.</p>
+</details>
+</li>
+<li>
+<p>Ganti data di <strong>Data Jantung</strong> menjadi <code>titanic.tab</code>. Menurut <strong>Data Info</strong>, berapa ukurannya, dan adakah nilai yang kosong?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p><strong>Size</strong> menulis <strong>2201 rows, 4 columns</strong>, dan <strong>Missing data</strong> menulis <strong>none</strong>. Tidak ada nilai kosong.</p>
+</details>
+</li>
+<li>
+<p>Ganti lagi menjadi <code>zoo.tab</code>. <strong>Data Info</strong> menulis 18 kolom, tetapi <strong>Column Statistics</strong> hanya menampilkan 17. Kolom apa yang hilang?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>Kolom <code>name</code>. Tipenya teks, dan <strong>Column Statistics</strong> tidak menampilkan kolom teks.</p>
+</details>
+</li>
+</ol>
+<h2 id="ringkasan">Ringkasan<a class="headerlink" href="#ringkasan" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Periksa data sebelum membuat grafik atau model.</li>
+<li><strong>Data Info</strong> untuk gambaran umum, <strong>Data Table</strong> untuk baris, <strong>Column Statistics</strong> untuk kolom.</li>
+<li>Tanda <strong>?</strong> berarti nilai kosong, bukan nol.</li>
+<li>Urutkan <strong>Missing</strong> untuk menemukan kolom yang bermasalah.</li>
+<li>Pencilan perlu diperiksa, bukan langsung dihapus.</li>
+</ul>
+<p>Buka berkas ini di Orange lewat <strong>File &gt; Open</strong> untuk mencocokkan hasil Anda.</p>
+<p><a class="md-button md-button--primary" download="bab-07-memeriksa-data.ows" href="../../assets/workflows/bab-07-memeriksa-data.ows"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Unduh contoh workflow (.ows)</a></p>
+<p><strong>Bab berikutnya:</strong> <a href="../bab-08-memilih-data/">Bab 8: Memilih Data</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../bab-06-tipe-dan-peran-variabel/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Bab 6: Tipe dan Peran Variabel">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Bab 6: Tipe dan Peran Variabel
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../bab-08-memilih-data/" class="md-footer__link md-footer__link--next" aria-label="Next: Bab 8: Memilih Data">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Bab 8: Memilih Data
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.indexes", "navigation.path", "navigation.footer", "navigation.top", "navigation.tracking", "toc.follow", "search.highlight", "search.suggest", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/vendor/mermaid/mermaid.min.js"></script>
+      
+        <script src="../../javascripts/mermaid-config.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
