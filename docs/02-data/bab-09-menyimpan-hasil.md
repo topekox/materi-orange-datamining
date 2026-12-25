@@ -218,4 +218,4 @@ Buka berkas ini di Orange lewat **File > Open** untuk mencocokkan hasil Anda. Is
 
 Dengan ini, Bagian 2 selesai: Anda sudah bisa memuat, memeriksa, memilih, dan menyimpan data.
 
-**Bab berikutnya:** Bab 10, Distribusi (sedang disiapkan).
+**Bab berikutnya:** [Bab 10: Distribusi](../03-visualisasi/bab-10-distribusi.md).
