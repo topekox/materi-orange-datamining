@@ -8,5 +8,4 @@ Bagian ini membahas data sebelum dianalisis: cara memuatnya ke Orange, memeriksa
 - [Bab 6: Tipe dan Peran Variabel](bab-06-tipe-dan-peran-variabel.md): mengenali tipe kolom, menentukan target, dan melihat akibatnya pada grafik dan model.
 - [Bab 7: Memeriksa Data](bab-07-memeriksa-data.md): menemukan nilai kosong dan pencilan, serta membaca statistik setiap kolom.
 - [Bab 8: Memilih Data](bab-08-memilih-data.md): memilih kolom dan baris, mengambil sampel acak, dan mengambil satu baris per kelompok.
-
-Bab 9 sedang disiapkan.
+- [Bab 9: Menyimpan Hasil](bab-09-menyimpan-hasil.md): menyimpan data ke berkas, memilih format, dan menjaga tipe serta peran kolom.

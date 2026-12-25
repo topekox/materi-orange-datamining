@@ -14,3 +14,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 6: Tipe dan Peran Variabel](02-data/bab-06-tipe-dan-peran-variabel.md)
 - [Bab 7: Memeriksa Data](02-data/bab-07-memeriksa-data.md)
 - [Bab 8: Memilih Data](02-data/bab-08-memilih-data.md)
+- [Bab 9: Menyimpan Hasil](02-data/bab-09-menyimpan-hasil.md)

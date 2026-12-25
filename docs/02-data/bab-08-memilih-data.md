@@ -207,4 +207,4 @@ Buka berkas ini di Orange lewat **File > Open** untuk mencocokkan hasil Anda.
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-08-memilih-data.ows){ .md-button .md-button--primary download="bab-08-memilih-data.ows" }
 
-**Bab berikutnya:** Bab 9, Menyimpan Hasil (sedang disiapkan).
+**Bab berikutnya:** [Bab 9: Menyimpan Hasil](bab-09-menyimpan-hasil.md).
