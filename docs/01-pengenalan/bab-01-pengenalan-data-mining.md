@@ -2,17 +2,105 @@
 
 **Tingkat:** Pemula · **Prasyarat:** tidak ada · **Add-on:** tidak ada · **Versi yang dipakai:** Orange 3.41.0
 
-Bab ini menjelaskan apa itu data mining, masalah apa saja yang bisa diselesaikan, dan bagaimana urutan kerjanya. Bab ini lebih banyak berisi konsep. Jika Orange belum terpasang, cukup baca dan perhatikan gambarnya. Pemasangan dibahas di [Bab 2](bab-02-instalasi-dan-antarmuka.md).
+Bab ini menjelaskan mengapa sekarang kita kebanjiran data, bagaimana data berubah menjadi insight, apa itu data mining, masalah apa saja yang bisa diselesaikan, dan bagaimana urutan kerjanya. Bab ini lebih banyak berisi konsep. Jika Orange belum terpasang, cukup baca dan perhatikan gambarnya. Pemasangan dibahas di [Bab 2](bab-02-instalasi-dan-antarmuka.md).
 
 ## Tujuan belajar
 
 Setelah menyelesaikan bab ini, Anda dapat:
 
+- menjelaskan mengapa jumlah data melonjak di era internet
+- membedakan data, informasi, dan insight
+- menjelaskan mengapa data mining diperlukan
 - menjelaskan data mining dengan bahasa sendiri
 - membaca susunan data: baris, kolom, feature, dan target
 - membedakan klasifikasi, regresi, dan clustering
 - menentukan jenis masalah dari sebuah pertanyaan
 - menyebutkan enam tahap CRISP-DM dan isinya
+
+## Dari kekurangan data menjadi kebanjiran data
+
+Dulu, data sulit didapat. Orang harus mencatat di kertas, menyebar kuesioner, atau mengetik satu per satu ke komputer. Karena mahal dan lama, hanya hal penting yang dicatat.
+
+Internet membalik keadaan itu. Sekarang data tercipta dengan sendirinya setiap kali kita beraktivitas.
+
+| Masa | Yang terjadi | Dampaknya pada data |
+|---|---|---|
+| **Sebelum internet meluas** | Data dicatat manual atau tersimpan di komputer masing-masing kantor | Data sedikit dan terpisah-pisah |
+| **1990-an: web** | Tim Berners-Lee mengusulkan web pada 1989. Pada 1993, CERN membukanya untuk dipakai siapa saja | Informasi mulai tersedia daring |
+| **2000-an: media sosial dan belanja daring** | Pengguna tidak hanya membaca, tetapi juga menulis, mengunggah foto, dan bertransaksi | Setiap orang ikut membuat data |
+| **2010-an: ponsel pintar** | Internet dibawa ke mana-mana, lengkap dengan kamera dan GPS | Data tercipta sepanjang hari |
+| **Sekarang: perangkat terhubung dan AI** | Sensor, jam pintar, kamera, dan aplikasi AI ikut menghasilkan data | Data tercipta walaupun tidak ada yang mengetik |
+
+Bayangkan Anda memesan makanan lewat aplikasi. Satu pesanan saja bisa mencatat lokasi, waktu, menu, harga, cara bayar, rute pengemudi, dan ulasan Anda.
+
+### Seberapa besar banjirnya?
+
+| Ukuran | Dulu | Kemudian |
+|---|---|---|
+| Pengguna internet dunia | Sekitar 2 miliar (2010) | Sekitar 6 miliar (2025) |
+| Data yang dibuat dan disalin dalam setahun | Sekitar 1,2 zettabyte (2010) | Sekitar 64,2 zettabyte (2020) |
+
+Satu zettabyte sama dengan satu triliun gigabyte. Dalam sepuluh tahun, jumlah data per tahun naik lebih dari 50 kali lipat. Di Indonesia sendiri, survei APJII 2025 mencatat sekitar 229 juta pengguna internet.
+
+Masalahnya pun berubah. Dulu pertanyaannya "dari mana mendapat data?", sekarang "**apa arti semua data ini?**". Kita kebanjiran data, tetapi belum tentu mendapat pengetahuan darinya.
+
+Angka di atas adalah perkiraan. Sumber: [CERN](https://home.cern/science/computing/the-birth-of-the-web/short-history-web/) (sejarah web), ITU [2010](https://news.un.org/en/node/356362) dan [2025](https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx) (pengguna internet), IDC [2010](https://www.datacenterknowledge.com/archives/2010/05/04/digital-universe-nears-a-zettabyte/) dan [2020](https://www.helpnetsecurity.com/2021/03/30/global-data-creation-2025/) (jumlah data), serta [APJII lewat detikInet](https://inet.detik.com/telecommunication/d-8047759/survei-apjii-pengguna-internet-indonesia-2025-tembus-229-juta-jiwa) (Indonesia).
+
+## Dari data menjadi insight
+
+Mengumpulkan data saja belum memberi manfaat. Data perlu diolah menjadi informasi, lalu dipahami sampai menghasilkan **insight**, yaitu pemahaman yang membantu Anda memutuskan sesuatu.
+
+```mermaid
+flowchart TD
+    A[Data] -->|diolah| B[Informasi]
+    B -->|dipahami| C[Insight]
+    C -->|dipakai| D[Keputusan]
+```
+
+Contoh rekaan berikut memakai catatan sebuah kedai kopi selama tujuh hari.
+
+**1. Data** adalah catatan mentah.
+
+| Hari | Cuaca | Es kopi terjual |
+|---|---|---:|
+| Senin | Cerah | 42 |
+| Selasa | Cerah | 38 |
+| Rabu | Hujan | 15 |
+| Kamis | Cerah | 40 |
+| Jumat | Hujan | 17 |
+| Sabtu | Cerah | 44 |
+| Minggu | Hujan | 13 |
+
+**2. Informasi** adalah data yang sudah diringkas sehingga punya arti.
+
+| Cuaca | Rata-rata es kopi terjual |
+|---|---:|
+| Cerah | 41 |
+| Hujan | 15 |
+
+**3. Insight** menjelaskan apa arti informasi itu bagi kedai: saat hujan, penjualan es kopi turun menjadi sekitar sepertiganya. Kedai bisa menyiapkan lebih sedikit es dan menawarkan minuman hangat pada hari hujan.
+
+| Tahap | Pertanyaan yang dijawab |
+|---|---|
+| **Data** | Apa yang tercatat? |
+| **Informasi** | Apa yang terjadi? |
+| **Insight** | Apa artinya, dan apa yang sebaiknya dilakukan? |
+
+!!! warning "Insight tetap perlu diuji"
+    Tujuh hari terlalu sedikit untuk memastikan sebuah pola. Kedai perlu memeriksa data yang lebih banyak, karena penyebabnya bisa saja hal lain, misalnya hari libur.
+
+## Mengapa perlu data mining?
+
+Pada tujuh baris data, polanya terlihat hanya dengan membaca tabel. Di tengah banjir data, keadaannya jarang sesederhana itu:
+
+- **Datanya terlalu banyak.** Ribuan atau jutaan baris tidak mungkin dibaca satu per satu.
+- **Kolomnya banyak.** Penjualan bisa dipengaruhi cuaca, hari, harga, dan promosi sekaligus. Gabungan pengaruhnya sulit dilihat dengan mata.
+- **Polanya belum diketahui.** Laporan biasa menjawab pertanyaan yang sudah Anda pikirkan. Data mining juga membantu menemukan pola yang belum terpikirkan.
+- **Keputusan menyangkut masa depan.** Laporan menunjukkan apa yang sudah terjadi. Data mining juga dapat memperkirakan apa yang mungkin terjadi.
+
+Jadi, data mining membantu Anda beranjak dari data ke insight saat datanya terlalu besar atau rumit untuk dibaca langsung.
+
+Namun, data mining tidak selalu diperlukan. Jika pertanyaannya cukup dijawab dengan jumlah atau rata-rata, tabel ringkasan sudah memadai.
 
 ## Apa itu data mining?
 
@@ -234,8 +322,16 @@ Kerjakan dulu, lalu klik **Lihat jawaban** untuk mencocokkan.
     ??? success "Lihat jawaban"
         (a) Persiapan data. (b) Pemahaman bisnis. (c) Evaluasi.
 
+5. Tentukan mana data, informasi, dan insight: (a) "Rata-rata pengunjung perpustakaan hari Senin 120 orang, hari lain 60 orang." (b) "Senin, 3 Agustus: 118 pengunjung." (c) "Senin dua kali lebih ramai, jadi petugas perlu ditambah pada hari itu."
+
+    ??? success "Lihat jawaban"
+        (a) Informasi, karena sudah diringkas. (b) Data, karena berupa satu catatan mentah. (c) Insight, karena menjelaskan artinya dan mengarah ke tindakan.
+
 ## Ringkasan
 
+- Internet, ponsel, dan sensor membuat data melimpah. Tantangannya kini memahami data, bukan lagi mendapatkannya.
+- Data adalah catatan mentah, informasi adalah hasil olahannya, dan insight adalah pemahaman untuk mengambil keputusan.
+- Data mining diperlukan saat data terlalu banyak atau rumit untuk dibaca langsung.
 - Data mining mencari pola yang berguna dan berlaku pada data baru.
 - Tabel terdiri dari baris (instance) dan kolom (variabel). Kolom bisa berperan sebagai feature atau target.
 - Target kategori berarti klasifikasi, target angka berarti regresi, dan tanpa target bisa berarti clustering.
