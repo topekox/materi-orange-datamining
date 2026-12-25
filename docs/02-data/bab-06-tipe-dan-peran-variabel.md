@@ -221,4 +221,4 @@ Buka berkas ini di Orange lewat **File > Open** untuk mencocokkan hasil Anda. Di
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-06-tipe-dan-peran-variabel.ows){ .md-button .md-button--primary download="bab-06-tipe-dan-peran-variabel.ows" }
 
-**Bab berikutnya:** Bab 7, Memeriksa Data (sedang disiapkan).
+**Bab berikutnya:** [Bab 7: Memeriksa Data](bab-07-memeriksa-data.md).
