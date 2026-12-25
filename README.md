@@ -80,7 +80,7 @@ The header has one button that cycles **System → Light → Dark** (Material's 
 4. In GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → `gh-pages` / root**.
 5. The site appears at the `site_url`. Asset paths are relative, so the sub-path works. No custom domain is assumed.
 
-Nothing in this repository has been deployed.
+The site is deployed from the `gh-pages` branch. To publish an update, run step 3 again; steps 1, 2 and 4 are one-time setup.
 
 ## Demo
 
