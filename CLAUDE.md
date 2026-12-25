@@ -25,7 +25,7 @@ docs/
 ```
 
 - Nama file: huruf kecil, kata dipisah tanda hubung, nomor bab dua digit.
-- Setiap halaman baru didaftarkan di `nav` pada `mkdocs.yml`. Jangan daftarkan bab yang belum ditulis.
+- Setiap halaman baru didaftarkan di `nav` pada `mkdocs.yml`. Jangan daftarkan bab yang belum ditulis. Bab dikelompokkan di bawah bagiannya supaya bisa dibuka-tutup di sidebar; jangan aktifkan `navigation.sections` atau `navigation.expand`.
 - Tautan antarhalaman memakai path relatif ke file `.md`.
 
 ## Format setiap bab
@@ -37,14 +37,14 @@ docs/
 5. **Langkah praktik:** bernomor, setiap langkah disertai screenshot
 6. **Membaca hasil**
 7. **Kesalahan umum**
-8. **Latihan** (kunci jawaban di Lampiran F)
-9. **Ringkasan**, tautan unduh `.ows`, dan tautan ke bab berikutnya
+8. **Latihan:** jawaban di bawah setiap soal, dalam blok buka-tutup `??? success "Lihat jawaban"` (tertutup saat halaman dibuka)
+9. **Ringkasan**, tombol "Unduh contoh workflow (.ows)" yang didahului satu kalimat cara membukanya (**File > Open**), dan tautan ke bab berikutnya
 
 Bab konsep yang tidak memakai aplikasi (mis. Bab 1) boleh melewati bagian yang tidak relevan.
 
 ## Gaya penulisan
 
-- Bahasa Indonesia yang jelas dan ramah pemula. Jelaskan istilah teknis saat pertama kali muncul.
+- Bahasa Indonesia yang jelas dan ramah pemula. Sebut "materi ini", bukan "buku ini", karena ini situs web. Jelaskan istilah teknis saat pertama kali muncul.
 - Nama widget, menu, tombol, dan opsi ditulis **tebal** dan persis seperti di aplikasi (bahasa Inggris), mis. **Test and Score**.
 - Satu langkah berisi satu tindakan utama: apa yang dilakukan, di mana, dan apa yang akan terlihat.
 - Jalankan setiap langkah di Orange sebelum menulisnya. Angka dan hasil harus berasal dari aplikasi, bukan perkiraan, dan harus sama dengan yang tampak di screenshot. Catat parameter dan random seed jika memengaruhi hasil.
@@ -167,7 +167,7 @@ Gambar diletakkan tepat setelah langkah yang dijelaskan, sebagai blok tersendiri
 - 46 🧩 Proyek 8: klasifikasi gambar
 - 47 Proyek akhir mandiri: panduan, templat laporan, rubrik penilaian
 
-**Lampiran:** A Referensi widget; B Memilih algoritma dan metrik; C Glosarium; D Masalah umum dan solusi; E Dataset, sumber, dan lisensi; F Kunci jawaban latihan
+**Lampiran:** A Referensi widget; B Memilih algoritma dan metrik; C Glosarium; D Masalah umum dan solusi; E Dataset, sumber, dan lisensi
 
 ## Dataset
 

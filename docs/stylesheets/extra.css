@@ -53,3 +53,9 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Screenshots: thin frame so white windows stand out from the page */
+.md-typeset figure img {
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 6px;
+}
