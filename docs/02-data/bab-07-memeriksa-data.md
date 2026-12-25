@@ -221,4 +221,4 @@ Buka berkas ini di Orange lewat **File > Open** untuk mencocokkan hasil Anda.
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-07-memeriksa-data.ows){ .md-button .md-button--primary download="bab-07-memeriksa-data.ows" }
 
-**Bab berikutnya:** Bab 8, Memilih Data (sedang disiapkan).
+**Bab berikutnya:** [Bab 8: Memilih Data](bab-08-memilih-data.md).
