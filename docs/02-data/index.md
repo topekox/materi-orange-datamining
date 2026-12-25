@@ -5,5 +5,6 @@ Bagian ini membahas data sebelum dianalisis: cara memuatnya ke Orange, memeriksa
 ## Bab yang tersedia
 
 - [Bab 5: Memuat Data](bab-05-memuat-data.md): memuat data dari berkas, alamat web, CSV, koleksi daring, dan basis data.
+- [Bab 6: Tipe dan Peran Variabel](bab-06-tipe-dan-peran-variabel.md): mengenali tipe kolom, menentukan target, dan melihat akibatnya pada grafik dan model.
 
-Bab 6 sedang disiapkan.
+Bab 7 sedang disiapkan.

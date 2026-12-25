@@ -58,6 +58,7 @@ nav:
   - "Bagian 2: Data":
       - 02-data/index.md
       - "Bab 5: Memuat Data": 02-data/bab-05-memuat-data.md
+      - "Bab 6: Tipe dan Peran Variabel": 02-data/bab-06-tipe-dan-peran-variabel.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

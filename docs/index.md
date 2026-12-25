@@ -11,3 +11,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 3: Workflow Pertama](01-pengenalan/bab-03-workflow-pertama.md)
 - [Bab 4: Mengelola Workflow](01-pengenalan/bab-04-mengelola-workflow.md)
 - [Bab 5: Memuat Data](02-data/bab-05-memuat-data.md)
+- [Bab 6: Tipe dan Peran Variabel](02-data/bab-06-tipe-dan-peran-variabel.md)

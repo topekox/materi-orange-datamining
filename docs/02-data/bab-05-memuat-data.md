@@ -288,4 +288,4 @@ Simpan berkas ini di folder yang sama dengan `penjualan-toko.csv`, lalu buka di 
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-05-memuat-data.ows){ .md-button .md-button--primary download="bab-05-memuat-data.ows" }
 
-**Bab berikutnya:** Bab 6, Tipe dan Peran Variabel (sedang disiapkan).
+**Bab berikutnya:** [Bab 6: Tipe dan Peran Variabel](bab-06-tipe-dan-peran-variabel.md).
