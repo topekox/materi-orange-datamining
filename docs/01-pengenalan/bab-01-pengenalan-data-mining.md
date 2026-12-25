@@ -57,7 +57,7 @@ flowchart TD
     C -->|dipakai| D[Keputusan]
 ```
 
-Contoh rekaan berikut memakai catatan sebuah kedai kopi selama tujuh hari.
+Contoh berikut memakai data simulasi, yaitu catatan sebuah kedai kopi selama tujuh hari.
 
 **1. Data** adalah catatan mentah.
 
@@ -269,7 +269,7 @@ Garis putus-putus menunjukkan bahwa Anda boleh kembali ke tahap sebelumnya. Itu 
 
 ### Contoh: toko daring
 
-Ini contoh rekaan untuk menggambarkan keenam tahap.
+Ini contoh ilustrasi untuk menggambarkan keenam tahap.
 
 1. **Pemahaman bisnis.** Banyak pelanggan berhenti berbelanja. Toko ingin tahu siapa yang berisiko berhenti supaya bisa dihubungi lebih awal.
 2. **Pemahaman data.** Tim mengumpulkan riwayat belanja dan menemukan sebagian umur pelanggan kosong.

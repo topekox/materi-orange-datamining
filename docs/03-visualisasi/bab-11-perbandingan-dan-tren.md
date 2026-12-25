@@ -36,7 +36,7 @@ Bentuk ini disebut **format lebar**. Data yang bulannya ditulis ke bawah dalam s
 
 ## Dataset
 
-Bab ini memakai **Penjualan kedai**, data fiktif buatan materi ini. Isinya jumlah porsi yang terjual dari 12 menu selama 12 bulan, tanpa target.
+Bab ini memakai **Penjualan kedai**, data simulasi yang dibuat untuk materi ini. Isinya jumlah porsi yang terjual dari 12 menu selama 12 bulan, tanpa target.
 
 [:material-download: Unduh penjualan-kedai.csv](../assets/datasets/penjualan-kedai.csv){ .md-button download="penjualan-kedai.csv" }
 

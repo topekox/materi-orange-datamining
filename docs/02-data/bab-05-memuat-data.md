@@ -39,7 +39,7 @@ Isinya sama, tetapi aplikasi harus tahu format mana yang dipakai. Jika salah, an
 | Dataset | Asal | Baris | Kolom | Target |
 |---|---|---:|---:|---|
 | **Iris** | Bawaan Orange | 150 | 5 | **iris** |
-| **Penjualan toko** | Data fiktif buatan materi ini | 12 | 8 | Tidak ada |
+| **Penjualan toko** | Data simulasi untuk materi ini | 12 | 8 | Tidak ada |
 | **Advertising** | Diunduh lewat **Datasets** | 200 | 4 | **sales** |
 
 Unduh data penjualan sebelum mulai:
