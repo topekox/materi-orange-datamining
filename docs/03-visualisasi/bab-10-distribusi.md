@@ -217,4 +217,4 @@ Buka berkas ini di Orange lewat **File > Open** untuk mencocokkan hasil Anda.
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-10-distribusi.ows){ .md-button .md-button--primary download="bab-10-distribusi.ows" }
 
-**Bab berikutnya:** Bab 11, Perbandingan dan Tren (sedang disiapkan).
+**Bab berikutnya:** [Bab 11: Perbandingan dan Tren](bab-11-perbandingan-dan-tren.md).

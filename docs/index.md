@@ -16,3 +16,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 8: Memilih Data](02-data/bab-08-memilih-data.md)
 - [Bab 9: Menyimpan Hasil](02-data/bab-09-menyimpan-hasil.md)
 - [Bab 10: Distribusi](03-visualisasi/bab-10-distribusi.md)
+- [Bab 11: Perbandingan dan Tren](03-visualisasi/bab-11-perbandingan-dan-tren.md)

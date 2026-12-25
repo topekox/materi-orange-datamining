@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scheme version="2.0" title="Perbandingan dan Tren" description="">
+	<nodes>
+		<node id="0" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="Data Kedai" position="(80, 190)" />
+		<node id="1" name="Bar Plot" qualified_name="Orange.widgets.visualize.owbarplot.OWBarPlot" project_name="Orange3" version="" title="Bar Plot" position="(260, 100)" />
+		<node id="2" name="Line Plot" qualified_name="Orange.widgets.visualize.owlineplot.OWLinePlot" project_name="Orange3" version="" title="Line Plot" position="(260, 280)" />
+	</nodes>
+	<links>
+		<link id="0" source_node_id="0" sink_node_id="1" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="1" source_node_id="0" sink_node_id="2" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+	</links>
+	<annotations />
+	<thumbnail />
+	<node_properties>
+		<properties node_id="0" format="pickle">gASVzQMAAAAAAAB9lCiMC2FjdGl2ZV9wYXRolIweb3Jhbmdld2lkZ2V0LnV0aWxzLmZpbGVkaWFs
+b2dzlIwKUmVjZW50UGF0aJSTlCmBlH2UKIwHYWJzcGF0aJSME3Blbmp1YWxhbi1rZWRhaS5jc3aU
+jAZwcmVmaXiUjAdiYXNlZGlylIwHcmVscGF0aJRoCIwFdGl0bGWUjACUjAVzaGVldJRoDYwLZmls
+ZV9mb3JtYXSUTnVijBJjb250cm9sQXJlYVZpc2libGWUiIwLcmVjZW50X3VybHOUXZSME3NhdmVk
+V2lkZ2V0R2VvbWV0cnmUTowLc2hlZXRfbmFtZXOUfZSMBnNvdXJjZZRLAIwDdXJslGgNjA1kb21h
+aW5fZWRpdG9ylH2UjAtfX3ZlcnNpb25fX5RLAowQY29udGV4dF9zZXR0aW5nc5RdlIwVb3Jhbmdl
+d2lkZ2V0LnNldHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UKIwGdmFsdWVzlH2UKIwJdmFyaWFibGVz
+lF2UaBh9lGgkXZQoXZQojAhrYXRlZ29yaZSMFE9yYW5nZS5kYXRhLnZhcmlhYmxllIwQRGlzY3Jl
+dGVWYXJpYWJsZZSTlEsAjCdNYWthbmFuLCBNaW51bWFuIGRpbmdpbiwgTWludW1hbiBoYW5nYXSU
+iWVdlCiMA0phbpRoKowSQ29udGludW91c1ZhcmlhYmxllJOUSwBoDYhlXZQojANGZWKUaDFLAGgN
+iGVdlCiMA01hcpRoMUsAaA2IZV2UKIwDQXBylGgxSwBoDYhlXZQojANNZWmUaDFLAGgNiGVdlCiM
+A0p1bpRoMUsAaA2IZV2UKIwDSnVslGgxSwBoDYhlXZQojANBZ3WUaDFLAGgNiGVdlCiMA1NlcJRo
+MUsAaA2IZV2UKIwDT2t0lGgxSwBoDYhlXZQojANOb3aUaDFLAGgNiGVdlCiMA0Rlc5RoMUsAaA2I
+ZV2UKIwEbWVudZRoKowOU3RyaW5nVmFyaWFibGWUk5RLAmgNiWVlc2gaSwJ1jAphdHRyaWJ1dGVz
+lChoKV2UKIwHTWFrYW5hbpSMDk1pbnVtYW4gZGluZ2lulIwOTWludW1hbiBoYW5nYXSUZYaUaC9L
+AoaUaDNLAoaUaDVLAoaUaDdLAoaUaDlLAoaUaDtLAoaUaD1LAoaUaD9LAoaUaEFLAoaUaENLAoaU
+aEVLAoaUaEdLAoaUdJSMBW1ldGFzlGhJSwOGlIWUjApjbGFzc192YXJzlCmMEm1vZGlmaWVkX3Zh
+cmlhYmxlc5RdlHViYXUu
+</properties>
+		<properties node_id="1" format="pickle">gASV0wEAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZl
+ZFdpZGdldEdlb21ldHJ5lE6MCXNlbGVjdGlvbpROjAtzaG93X2xlZ2VuZJSIjA92aXN1YWxfc2V0
+dGluZ3OUfZSMBWdyYXBolH2UjAtfX3ZlcnNpb25fX5RLAYwQY29udGV4dF9zZXR0aW5nc5RdlIwV
+b3Jhbmdld2lkZ2V0LnNldHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UKIwGdmFsdWVzlH2UKIwJYW5u
+b3RfdmFylIwEbWVudZRLZ4aUjAljb2xvcl92YXKUjAhrYXRlZ29yaZRLZYaUjAlncm91cF92YXKU
+Tkr+////hpSMDHNlbGVjdGVkX3ZhcpSMA0FndZRLZoaUaAh9lGgKSwF1jAphdHRyaWJ1dGVzlH2U
+KIwIa2F0ZWdvcmmUSwGMA0phbpRLAowDRmVilEsCjANNYXKUSwKMA0FwcpRLAowDTWVplEsCjANK
+dW6USwKMA0p1bJRLAowDQWd1lEsCjANTZXCUSwKMA09rdJRLAowDTm92lEsCjANEZXOUSwJ1jAVt
+ZXRhc5R9lIwEbWVudZRLA3N1YmF1Lg==
+</properties>
+		<properties node_id="2" format="pickle">gASVrAEAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZl
+ZFdpZGdldEdlb21ldHJ5lE6MCXNlbGVjdGlvbpROjApzaG93X2Vycm9ylImMCXNob3dfbWVhbpSI
+jA1zaG93X3Byb2ZpbGVzlImMCnNob3dfcmFuZ2WUiYwPdmlzdWFsX3NldHRpbmdzlH2UjAtfX3Zl
+cnNpb25fX5RLAYwQY29udGV4dF9zZXR0aW5nc5RdlIwVb3Jhbmdld2lkZ2V0LnNldHRpbmdzlIwH
+Q29udGV4dJSTlCmBlH2UKIwGdmFsdWVzlH2UKIwJZ3JvdXBfdmFylIwIa2F0ZWdvcmmUS2WGlGgL
+SwF1jAphdHRyaWJ1dGVzlH2UKIwIa2F0ZWdvcmmUSwGMA0phbpRLAowDRmVilEsCjANNYXKUSwKM
+A0FwcpRLAowDTWVplEsCjANKdW6USwKMA0p1bJRLAowDQWd1lEsCjANTZXCUSwKMA09rdJRLAowD
+Tm92lEsCjANEZXOUSwJ1jAVtZXRhc5R9lIwEbWVudZRLA3N1YmF1Lg==
+</properties>
+	</node_properties>
+	<session_state>
+		<window_groups />
+	</session_state>
+</scheme>
