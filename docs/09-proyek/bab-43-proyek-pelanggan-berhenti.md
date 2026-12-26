@@ -251,4 +251,4 @@ Untuk mencocokkan hasil, simpan berkas workflow berikut di folder yang sama deng
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-43-proyek-pelanggan-berhenti.ows){ .md-button .md-button--primary download="bab-43-proyek-pelanggan-berhenti.ows" }
 
-**Bab berikutnya:** Bab 44, Proyek 6: Analisis Sentimen (sedang disiapkan).
+**Bab berikutnya:** [Bab 44: Proyek 6, Analisis Sentimen](bab-44-proyek-analisis-sentimen.md).

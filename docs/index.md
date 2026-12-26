@@ -49,3 +49,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 41: Proyek 3, Penyakit Jantung](09-proyek/bab-41-proyek-penyakit-jantung.md)
 - [Bab 42: Proyek 4, Segmentasi Pelanggan](09-proyek/bab-42-proyek-segmentasi-pelanggan.md)
 - [Bab 43: Proyek 5, Pelanggan Berhenti](09-proyek/bab-43-proyek-pelanggan-berhenti.md)
+- [Bab 44: Proyek 6, Analisis Sentimen](09-proyek/bab-44-proyek-analisis-sentimen.md)
