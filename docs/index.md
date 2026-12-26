@@ -35,3 +35,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 27: k-Means dan Evaluasi Klaster](06-unsupervised-learning/bab-27-k-means.md)
 - [Bab 28: Metode Clustering Lain](06-unsupervised-learning/bab-28-clustering-lain.md)
 - [Bab 29: Reduksi Dimensi](06-unsupervised-learning/bab-29-reduksi-dimensi.md)
+- [Bab 30: Ensemble dan Neural Network](07-teknik-lanjutan/bab-30-ensemble-neural-network.md)

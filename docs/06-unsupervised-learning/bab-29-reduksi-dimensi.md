@@ -186,4 +186,4 @@ Untuk mencocokkan hasil, buka berkas workflow berikut di Orange lewat **File > O
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-29-reduksi-dimensi.ows){ .md-button .md-button--primary download="bab-29-reduksi-dimensi.ows" }
 
-**Bab berikutnya:** Bab 30, Ensemble dan Neural Network (sedang disiapkan).
+**Bab berikutnya:** [Bab 30: Ensemble dan Neural Network](../07-teknik-lanjutan/bab-30-ensemble-neural-network.md).
