@@ -176,4 +176,4 @@ Untuk mencocokkan hasil, simpan berkas workflow berikut di folder yang sama deng
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-28-clustering-lain.ows){ .md-button .md-button--primary download="bab-28-clustering-lain.ows" }
 
-**Bab berikutnya:** Bab 29, Reduksi Dimensi (sedang disiapkan).
+**Bab berikutnya:** [Bab 29: Reduksi Dimensi](bab-29-reduksi-dimensi.md).

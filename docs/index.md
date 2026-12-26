@@ -34,3 +34,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 26: Jarak dan Hierarchical Clustering](06-unsupervised-learning/bab-26-hierarchical-clustering.md)
 - [Bab 27: k-Means dan Evaluasi Klaster](06-unsupervised-learning/bab-27-k-means.md)
 - [Bab 28: Metode Clustering Lain](06-unsupervised-learning/bab-28-clustering-lain.md)
+- [Bab 29: Reduksi Dimensi](06-unsupervised-learning/bab-29-reduksi-dimensi.md)
