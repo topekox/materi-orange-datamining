@@ -201,4 +201,4 @@ Untuk mencocokkan hasil, pasang add-on **Image Analytics** terlebih dahulu, lalu
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-35-image-analytics.ows){ .md-button .md-button--primary download="bab-35-image-analytics.ows" }
 
-**Bab berikutnya:** Bab 36, Time Series (sedang disiapkan).
+**Bab berikutnya:** [Bab 36: Time Series](bab-36-time-series.md).
