@@ -170,4 +170,4 @@ Untuk mencocokkan hasil, buka berkas workflow berikut di Orange lewat **File > O
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-22-klasifikasi-lanjutan.ows){ .md-button .md-button--primary download="bab-22-klasifikasi-lanjutan.ows" }
 
-**Bab berikutnya:** Bab 23, Regresi (sedang disiapkan).
+**Bab berikutnya:** [Bab 23: Regresi](bab-23-regresi.md).
