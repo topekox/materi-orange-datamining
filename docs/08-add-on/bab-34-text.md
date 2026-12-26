@@ -1,6 +1,6 @@
 # Bab 34: Text
 
-**Tingkat:** Mahir · **Prasyarat:** [Bab 24](../05-supervised-learning/bab-24-evaluasi.md) dan [Bab 33](bab-33-addon-dan-explain.md) · **Add-on:** Text 1.18.1 · **Versi yang dipakai:** Orange 3.41.0 di macOS
+**Tingkat:** Mahir · **Prasyarat:** [Bab 24](../05-supervised-learning/bab-24-evaluasi-model.md) dan [Bab 33](bab-33-addon-dan-explain.md) · **Add-on:** Text 1.18.1 · **Versi yang dipakai:** Orange 3.41.0 di macOS
 
 Ulasan pelanggan, berita, dan pesan adalah data juga, tetapi bentuknya kalimat, bukan tabel angka. Model tidak bisa langsung membacanya. Di bab ini, Anda mengubah teks menjadi angka, lalu memakainya untuk menebak jenis dongeng dan menemukan topik.
 
@@ -201,4 +201,4 @@ Untuk mencocokkan hasil, pasang add-on **Text** terlebih dahulu, lalu buka berka
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-34-text.ows){ .md-button .md-button--primary download="bab-34-text.ows" }
 
-**Bab berikutnya:** Bab 35, Image Analytics (sedang disiapkan).
+**Bab berikutnya:** [Bab 35: Image Analytics](bab-35-image-analytics.md).
