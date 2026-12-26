@@ -168,4 +168,4 @@ Unduh berkas ini, lalu buka di Orange lewat **File > Open** untuk mencocokkan ha
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-14-data-multidimensi.ows){ .md-button .md-button--primary download="bab-14-data-multidimensi.ows" }
 
-**Bab berikutnya:** Bab 15, Eksplorasi Interaktif (sedang disiapkan).
+**Bab berikutnya:** [Bab 15: Eksplorasi Interaktif](bab-15-eksplorasi-interaktif.md).

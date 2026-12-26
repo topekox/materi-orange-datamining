@@ -20,3 +20,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 12: Hubungan Numerik](03-visualisasi/bab-12-hubungan-numerik.md)
 - [Bab 13: Hubungan Kategorikal](03-visualisasi/bab-13-hubungan-kategorikal.md)
 - [Bab 14: Data Multidimensi](03-visualisasi/bab-14-data-multidimensi.md)
+- [Bab 15: Eksplorasi Interaktif](03-visualisasi/bab-15-eksplorasi-interaktif.md)
