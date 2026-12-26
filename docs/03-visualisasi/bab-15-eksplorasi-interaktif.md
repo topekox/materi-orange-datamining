@@ -181,4 +181,4 @@ Bagian 3 selesai. Unduh berkas ini, lalu buka di Orange lewat **File > Open** un
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-15-eksplorasi-interaktif.ows){ .md-button .md-button--primary download="bab-15-eksplorasi-interaktif.ows" }
 
-**Bab berikutnya:** Bab 16, Pembersihan (sedang disiapkan).
+**Bab berikutnya:** [Bab 16: Pembersihan Data](../04-persiapan-data/bab-16-pembersihan.md).
