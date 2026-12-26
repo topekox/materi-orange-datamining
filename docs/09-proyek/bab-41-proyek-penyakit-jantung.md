@@ -240,4 +240,4 @@ Untuk mencocokkan hasil, unduh berkas workflow berikut, lalu buka di Orange lewa
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-41-proyek-penyakit-jantung.ows){ .md-button .md-button--primary download="bab-41-proyek-penyakit-jantung.ows" }
 
-**Bab berikutnya:** Bab 42, Proyek 4: Segmentasi Pelanggan (sedang disiapkan).
+**Bab berikutnya:** [Bab 42: Proyek 4, Segmentasi Pelanggan](bab-42-proyek-segmentasi-pelanggan.md).

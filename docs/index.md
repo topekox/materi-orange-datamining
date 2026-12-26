@@ -47,3 +47,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 39: Proyek 1, Titanic](09-proyek/bab-39-proyek-titanic.md)
 - [Bab 40: Proyek 2, Harga Rumah](09-proyek/bab-40-proyek-harga-rumah.md)
 - [Bab 41: Proyek 3, Penyakit Jantung](09-proyek/bab-41-proyek-penyakit-jantung.md)
+- [Bab 42: Proyek 4, Segmentasi Pelanggan](09-proyek/bab-42-proyek-segmentasi-pelanggan.md)
