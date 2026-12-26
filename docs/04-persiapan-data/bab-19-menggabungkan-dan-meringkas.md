@@ -220,4 +220,4 @@ Dengan ini Bagian 4 selesai. Simpan berkas workflow di folder yang sama dengan k
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-19-menggabungkan.ows){ .md-button .md-button--primary download="bab-19-menggabungkan.ows" }
 
-**Bab berikutnya:** Bab 20, Konsep Pemodelan (sedang disiapkan).
+**Bab berikutnya:** [Bab 20: Konsep Pemodelan](../05-supervised-learning/bab-20-konsep-pemodelan.md).
