@@ -191,4 +191,4 @@ Untuk mencocokkan hasil, buka berkas workflow berikut di Orange lewat **File > O
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-26-hierarchical-clustering.ows){ .md-button .md-button--primary download="bab-26-hierarchical-clustering.ows" }
 
-**Bab berikutnya:** Bab 27, k-Means dan Evaluasi Klaster (sedang disiapkan).
+**Bab berikutnya:** [Bab 27: k-Means dan Evaluasi Klaster](bab-27-k-means.md).

@@ -5,3 +5,4 @@
 ## Bab yang tersedia
 
 - [Bab 26: Jarak dan Hierarchical Clustering](bab-26-hierarchical-clustering.md): mengukur kemiripan, dendrogram, dan memeriksa klaster.
+- [Bab 27: k-Means dan Evaluasi Klaster](bab-27-k-means.md): memilih jumlah klaster, silhouette, dan memberi arti pada klaster.

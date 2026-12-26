@@ -32,3 +32,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 24: Evaluasi Model](05-supervised-learning/bab-24-evaluasi-model.md)
 - [Bab 25: Prediksi Data Baru](05-supervised-learning/bab-25-prediksi-data-baru.md)
 - [Bab 26: Jarak dan Hierarchical Clustering](06-unsupervised-learning/bab-26-hierarchical-clustering.md)
+- [Bab 27: k-Means dan Evaluasi Klaster](06-unsupervised-learning/bab-27-k-means.md)
