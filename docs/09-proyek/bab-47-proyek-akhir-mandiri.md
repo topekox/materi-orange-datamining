@@ -222,4 +222,4 @@ Kerjakan dulu, lalu klik **Lihat jawaban** untuk mencocokkan.
 
 Selamat, Anda sudah menyelesaikan semua bab. Langkah terbaik berikutnya adalah mengerjakan satu proyek kecil dengan data dari pekerjaan atau minat Anda sendiri.
 
-**Berikutnya:** Lampiran (sedang disiapkan).
+**Berikutnya:** [Lampiran A: Referensi Widget](../10-lampiran/lampiran-a-referensi-widget.md).

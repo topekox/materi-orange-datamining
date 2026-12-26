@@ -96,4 +96,4 @@ The site is deployed from the `gh-pages` branch. To publish an update, run step 
 
 ## License
 
-Released under the [MIT License](LICENSE). The vendored Mermaid library in `docs/assets/vendor/mermaid/` is also MIT-licensed and keeps its own `LICENSE` file.
+Released under the [MIT License](LICENSE). The vendored Mermaid library in `docs/assets/vendor/mermaid/` is also MIT-licensed and keeps its own `LICENSE` file. Third-party datasets in `docs/assets/datasets/` keep their own licenses, listed in `docs/10-lampiran/lampiran-e-dataset-sumber-dan-lisensi.md`.

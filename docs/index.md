@@ -53,3 +53,8 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 45: Proyek 7, Keranjang Belanja](09-proyek/bab-45-proyek-keranjang-belanja.md)
 - [Bab 46: Proyek 8, Klasifikasi Gambar](09-proyek/bab-46-proyek-klasifikasi-gambar.md)
 - [Bab 47: Proyek Akhir Mandiri](09-proyek/bab-47-proyek-akhir-mandiri.md)
+- [Lampiran A: Referensi Widget](10-lampiran/lampiran-a-referensi-widget.md)
+- [Lampiran B: Memilih Algoritma dan Metrik](10-lampiran/lampiran-b-memilih-algoritma-dan-metrik.md)
+- [Lampiran C: Glosarium](10-lampiran/lampiran-c-glosarium.md)
+- [Lampiran D: Masalah Umum dan Solusi](10-lampiran/lampiran-d-masalah-umum-dan-solusi.md)
+- [Lampiran E: Dataset, Sumber, dan Lisensi](10-lampiran/lampiran-e-dataset-sumber-dan-lisensi.md)
