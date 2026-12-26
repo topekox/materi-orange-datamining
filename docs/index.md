@@ -51,3 +51,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 43: Proyek 5, Pelanggan Berhenti](09-proyek/bab-43-proyek-pelanggan-berhenti.md)
 - [Bab 44: Proyek 6, Analisis Sentimen](09-proyek/bab-44-proyek-analisis-sentimen.md)
 - [Bab 45: Proyek 7, Keranjang Belanja](09-proyek/bab-45-proyek-keranjang-belanja.md)
+- [Bab 46: Proyek 8, Klasifikasi Gambar](09-proyek/bab-46-proyek-klasifikasi-gambar.md)

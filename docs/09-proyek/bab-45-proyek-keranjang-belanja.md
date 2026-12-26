@@ -266,4 +266,4 @@ Untuk mencocokkan hasil, pasang add-on **Associate**, simpan berkas workflow ber
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-45-proyek-keranjang-belanja.ows){ .md-button .md-button--primary download="bab-45-proyek-keranjang-belanja.ows" }
 
-**Bab berikutnya:** Bab 46, Proyek 8: Klasifikasi Gambar (sedang disiapkan).
+**Bab berikutnya:** [Bab 46: Proyek 8, Klasifikasi Gambar](bab-46-proyek-klasifikasi-gambar.md).
