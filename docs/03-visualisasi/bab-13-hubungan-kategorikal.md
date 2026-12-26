@@ -196,4 +196,4 @@ Unduh berkas ini, lalu buka di Orange lewat **File > Open** untuk mencocokkan ha
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-13-hubungan-kategorikal.ows){ .md-button .md-button--primary download="bab-13-hubungan-kategorikal.ows" }
 
-**Bab berikutnya:** Bab 14, Data Multidimensi (sedang disiapkan).
+**Bab berikutnya:** [Bab 14: Data Multidimensi](bab-14-data-multidimensi.md).
