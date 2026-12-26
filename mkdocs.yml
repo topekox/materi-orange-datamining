@@ -79,6 +79,7 @@ nav:
   - "Bagian 5: Supervised Learning":
       - 05-supervised-learning/index.md
       - "Bab 20: Konsep Pemodelan": 05-supervised-learning/bab-20-konsep-pemodelan.md
+      - "Bab 21: Klasifikasi Dasar": 05-supervised-learning/bab-21-klasifikasi-dasar.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

@@ -188,4 +188,4 @@ Untuk mencocokkan hasil, buka berkas workflow berikut di Orange lewat **File > O
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-20-konsep-pemodelan.ows){ .md-button .md-button--primary download="bab-20-konsep-pemodelan.ows" }
 
-**Bab berikutnya:** Bab 21, Klasifikasi Dasar (sedang disiapkan).
+**Bab berikutnya:** [Bab 21: Klasifikasi Dasar](bab-21-klasifikasi-dasar.md).
