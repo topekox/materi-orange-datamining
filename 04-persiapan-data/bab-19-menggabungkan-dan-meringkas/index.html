@@ -1,0 +1,1964 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Belajar Orange Data Mining">
+      
+      
+      
+        <link rel="canonical" href="https://topekox.github.io/materi-orange-datamining/04-persiapan-data/bab-19-menggabungkan-dan-meringkas/">
+      
+      
+        <link rel="prev" href="../bab-18-rekayasa-fitur/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Bab 19: Menggabungkan dan Meringkas - Belajar Orange Data Mining</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#bab-19-menggabungkan-dan-meringkas" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-header__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Belajar Orange Data Mining
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Bab 19: Menggabungkan dan Meringkas
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: system (click for light)"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Theme: system (click for light)" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: light (click for dark)"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Theme: light (click for dark)" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: dark (click for system)"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Theme: dark (click for system)" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-nav__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Belajar Orange Data Mining
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../01-pengenalan/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 1: Pengenalan
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 1: Pengenalan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-01-pengenalan-data-mining/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 1: Pengenalan Data Mining
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-02-instalasi-dan-antarmuka/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 2: Instalasi dan Antarmuka
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-03-workflow-pertama/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 3: Workflow Pertama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-04-mengelola-workflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 4: Mengelola Workflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../02-data/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 2: Data
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 2: Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-05-memuat-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 5: Memuat Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-06-tipe-dan-peran-variabel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 6: Tipe dan Peran Variabel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-07-memeriksa-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 7: Memeriksa Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-08-memilih-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 8: Memilih Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-09-menyimpan-hasil/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 9: Menyimpan Hasil
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../03-visualisasi/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 3: Visualisasi
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 3: Visualisasi
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-visualisasi/bab-10-distribusi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 10: Distribusi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-visualisasi/bab-11-perbandingan-dan-tren/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 11: Perbandingan dan Tren
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-visualisasi/bab-12-hubungan-numerik/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 12: Hubungan Numerik
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-visualisasi/bab-13-hubungan-kategorikal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 13: Hubungan Kategorikal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-visualisasi/bab-14-data-multidimensi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 14: Data Multidimensi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-visualisasi/bab-15-eksplorasi-interaktif/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 15: Eksplorasi Interaktif
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 4: Persiapan Data
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 4: Persiapan Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-16-pembersihan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 16: Pembersihan Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-17-transformasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 17: Transformasi Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-18-rekayasa-fitur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 18: Rekayasa Fitur
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 19: Menggabungkan dan Meringkas
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 19: Menggabungkan dan Meringkas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-menumpuk-dengan-concatenate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Menumpuk dengan Concatenate
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-menempelkan-harga-dengan-merge-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Menempelkan harga dengan Merge Data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-meringkas-dengan-group-by" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Meringkas dengan Group by
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-format-panjang-dengan-melt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Format panjang dengan Melt
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-kembali-lebar-dengan-pivot-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E. Kembali lebar dengan Pivot Table
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#f-membalik-tabel-dengan-transpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        F. Membalik tabel dengan Transpose
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-menumpuk-dengan-concatenate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Menumpuk dengan Concatenate
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-menempelkan-harga-dengan-merge-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Menempelkan harga dengan Merge Data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-meringkas-dengan-group-by" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Meringkas dengan Group by
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-format-panjang-dengan-melt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Format panjang dengan Melt
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-kembali-lebar-dengan-pivot-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E. Kembali lebar dengan Pivot Table
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#f-membalik-tabel-dengan-transpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        F. Membalik tabel dengan Transpose
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Bagian 4: Persiapan Data
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="bab-19-menggabungkan-dan-meringkas">Bab 19: Menggabungkan dan Meringkas<a class="headerlink" href="#bab-19-menggabungkan-dan-meringkas" title="Permanent link">&para;</a></h1>
+<p><strong>Tingkat:</strong> Menengah · <strong>Prasyarat:</strong> <a href="../bab-18-rekayasa-fitur/">Bab 18</a> · <strong>Add-on:</strong> tidak ada · <strong>Versi yang dipakai:</strong> Orange 3.41.0 di macOS</p>
+<p>Data sering tersebar di beberapa berkas, atau bentuknya tidak cocok dengan pertanyaan Anda. Di bab ini Anda menumpuk dan menggabungkan tabel, meringkasnya, lalu mengubah bentuknya.</p>
+<h2 id="tujuan-belajar">Tujuan belajar<a class="headerlink" href="#tujuan-belajar" title="Permanent link">&para;</a></h2>
+<p>Setelah menyelesaikan bab ini, Anda dapat:</p>
+<ul>
+<li>menumpuk tabel yang kolomnya sama</li>
+<li>menempelkan kolom dari tabel lain berdasarkan kunci</li>
+<li>meringkas data per kelompok</li>
+<li>mengubah format lebar ke panjang, dan sebaliknya</li>
+<li>menukar baris dengan kolom</li>
+</ul>
+<h2 id="konsep-singkat">Konsep singkat<a class="headerlink" href="#konsep-singkat" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Operasi</th>
+<th>Arti</th>
+<th>Widget</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menumpuk</td>
+<td>Menambah <strong>baris</strong></td>
+<td><strong>Concatenate</strong></td>
+</tr>
+<tr>
+<td>Menggabungkan</td>
+<td>Menambah <strong>kolom</strong> dari tabel lain</td>
+<td><strong>Merge Data</strong></td>
+</tr>
+<tr>
+<td>Meringkas</td>
+<td>Satu baris per kelompok</td>
+<td><strong>Group by</strong>, <strong>Pivot Table</strong></td>
+</tr>
+<tr>
+<td>Melebur</td>
+<td>Banyak kolom menjadi satu kolom panjang</td>
+<td><strong>Melt</strong></td>
+</tr>
+<tr>
+<td>Membalik</td>
+<td>Baris menjadi kolom</td>
+<td><strong>Transpose</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Kunci</strong> adalah kolom yang dipakai untuk mencocokkan baris dari dua tabel, misalnya nama menu. <strong>Format lebar</strong> menyimpan satu bulan per kolom, sedangkan <strong>format panjang</strong> menyimpan satu angka per baris.</p>
+<h2 id="dataset">Dataset<a class="headerlink" href="#dataset" title="Permanent link">&para;</a></h2>
+<p>Bab ini memakai data simulasi yang dibuat untuk materi ini:</p>
+<table>
+<thead>
+<tr>
+<th>Berkas</th>
+<th>Isi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>penjualan-kedai.csv</code></td>
+<td>Porsi terjual 12 menu per bulan (dari <a href="../../03-visualisasi/bab-11-perbandingan-dan-tren/">Bab 11</a>)</td>
+</tr>
+<tr>
+<td><code>menu-baru.csv</code></td>
+<td>4 menu tambahan dengan kolom yang sama</td>
+</tr>
+<tr>
+<td><code>harga-menu.csv</code></td>
+<td>Harga 15 menu. Harga <code>Kentang</code> sengaja tidak ada</td>
+</tr>
+</tbody>
+</table>
+<p><a class="md-button" download="penjualan-kedai.csv" href="../../assets/datasets/penjualan-kedai.csv"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> penjualan-kedai.csv</a>
+<a class="md-button" download="menu-baru.csv" href="../../assets/datasets/menu-baru.csv"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> menu-baru.csv</a>
+<a class="md-button" download="harga-menu.csv" href="../../assets/datasets/harga-menu.csv"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> harga-menu.csv</a></p>
+<h2 id="langkah-praktik">Langkah praktik<a class="headerlink" href="#langkah-praktik" title="Permanent link">&para;</a></h2>
+<h3 id="a-menumpuk-dengan-concatenate">A. Menumpuk dengan Concatenate<a class="headerlink" href="#a-menumpuk-dengan-concatenate" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Tambahkan tiga widget <strong>File</strong> bernama <code>Data Kedai</code>, <code>Menu Baru</code>, dan <code>Harga Menu</code>. Buka berkas yang sesuai dengan tombol <strong>...</strong>.</p>
+</li>
+<li>
+<p>Hubungkan <code>Data Kedai</code> dan <code>Menu Baru</code> ke <strong>Concatenate</strong>, lalu buka jendelanya.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-19/01-concatenate.png"><img alt="Concatenate: dua tabel masuk, 12 dan 4 baris, keluar 16 baris" src="../../assets/images/bab-19/01-concatenate.png" /></a>
+  <figcaption>Gambar 19.1. Menumpuk dua tabel</figcaption>
+</figure></p>
+<p>Di bagian bawah, <code>12 4</code> adalah jumlah baris yang masuk dan <code>16</code> adalah hasilnya. Kedua tabel punya kolom yang sama, sehingga barisnya tinggal ditumpuk.</p>
+</li>
+</ol>
+<h3 id="b-menempelkan-harga-dengan-merge-data">B. Menempelkan harga dengan Merge Data<a class="headerlink" href="#b-menempelkan-harga-dengan-merge-data" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Hubungkan <strong>Concatenate</strong> ke <strong>Merge Data</strong>, lalu hubungkan <code>Harga Menu</code> ke <strong>Merge Data</strong>. Buka jendelanya.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-19/02-merge.png"><img alt="Merge Data: Append columns from Extra data dengan menu cocok dengan menu" src="../../assets/images/bab-19/02-merge.png" /></a>
+  <figcaption>Gambar 19.2. Mencocokkan baris lewat kolom menu</figcaption>
+</figure></p>
+<p>Tabel pertama masuk sebagai <strong>Data</strong> dan tabel harga sebagai <strong>Extra Data</strong>. Di <strong>Row matching</strong>, pastikan <code>menu</code> cocok dengan <code>menu</code>.</p>
+</li>
+<li>
+<p>Hubungkan <strong>Merge Data</strong> ke <strong>Data Table</strong> bernama <code>Menu dan Harga</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-19/03-menu-harga.png"><img alt="Data Table: 16 menu dengan penjualan bulanan dan harga; harga Kentang kosong bertanda tanya" src="../../assets/images/bab-19/03-menu-harga.png" /></a>
+  <figcaption>Gambar 19.3. Harga sudah menempel pada setiap menu</figcaption>
+</figure></p>
+<p>Semua 16 menu tetap ada. <code>Kentang</code> tidak punya harga, jadi selnya berisi <code>?</code> (kosong). Tanda <code>&lt;</code> di tepi kiri membuka kembali panel informasi, yang di gambar ini disembunyikan.</p>
+</li>
+</ol>
+<h3 id="c-meringkas-dengan-group-by">C. Meringkas dengan Group by<a class="headerlink" href="#c-meringkas-dengan-group-by" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Hubungkan <strong>Merge Data</strong> ke <strong>Group by</strong>. Di daftar <strong>Group by</strong> sebelah kiri, klik <code>kategori</code>.</p>
+</li>
+<li>
+<p>Di tabel kanan, klik baris <code>kategori</code> lalu hapus centang <strong>Mode</strong>. Lakukan hal yang sama pada <code>menu</code>: hapus centang <strong>Concatenate</strong>.</p>
+</li>
+<li>
+<p>Klik baris <code>Jan</code>, tahan <strong>Shift</strong>, lalu klik baris <code>Des</code>. Centang <strong>Sum</strong> dan hapus centang <strong>Mean</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-19/04-group-by.png"><img alt="Group by dikelompokkan menurut kategori dengan Sum untuk setiap bulan" src="../../assets/images/bab-19/04-group-by.png" /></a>
+  <figcaption>Gambar 19.4. Memilih ringkasan untuk setiap kolom</figcaption>
+</figure></p>
+<p>Baris <code>harga</code> dibiarkan memakai <strong>Mean</strong>.</p>
+</li>
+<li>
+<p>Hubungkan <strong>Group by</strong> ke <strong>Data Table</strong> bernama <code>Per Kategori</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-19/05-per-kategori.png"><img alt="Data Table berisi tiga kategori dengan jumlah porsi per bulan dan rata-rata harga" src="../../assets/images/bab-19/05-per-kategori.png" /></a>
+  <figcaption>Gambar 19.5. Total porsi per kategori</figcaption>
+</figure></p>
+<p>Minuman dingin memuncak pada Agustus (2.053 porsi), sedangkan minuman hangat justru paling rendah pada bulan itu (673). Rata-rata harga minuman dingin paling tinggi, yaitu 14.000.</p>
+</li>
+</ol>
+<h3 id="d-format-panjang-dengan-melt">D. Format panjang dengan Melt<a class="headerlink" href="#d-format-panjang-dengan-melt" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Hubungkan <code>Data Kedai</code> ke <strong>Melt</strong>. Pastikan <strong>Unique Row Identifier</strong> adalah <code>menu</code>. Di <strong>Item</strong> ketik <code>bulan</code>, dan di <strong>Value</strong> ketik <code>porsi</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-19/06-melt.png"><img alt="Melt: menu sebagai pengenal, nama fitur baru bulan dan porsi" src="../../assets/images/bab-19/06-melt.png" /></a>
+  <figcaption>Gambar 19.6. Mengatur Melt</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Hubungkan <strong>Melt</strong> ke <strong>Data Table</strong> bernama <code>Format Panjang</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-19/07-format-panjang.png"><img alt="Data Table format panjang berisi 144 baris dengan kolom porsi, menu, dan bulan" src="../../assets/images/bab-19/07-format-panjang.png" /></a>
+  <figcaption>Gambar 19.7. Format panjang: satu angka per baris</figcaption>
+</figure></p>
+<p>Kini ada 144 baris: 12 menu × 12 bulan. Kolom <code>kategori</code> tidak ikut karena <strong>Ignore non-numeric features</strong> tercentang.</p>
+</li>
+</ol>
+<h3 id="e-kembali-lebar-dengan-pivot-table">E. Kembali lebar dengan Pivot Table<a class="headerlink" href="#e-kembali-lebar-dengan-pivot-table" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Hubungkan <strong>Melt</strong> ke <strong>Pivot Table</strong>. Pilih <code>menu</code> di <strong>Rows</strong>, <code>bulan</code> di <strong>Columns</strong>, dan <code>porsi</code> di <strong>Values</strong>. Di <strong>Aggregations</strong>, centang <strong>Sum</strong> dan hapus centang <strong>Count</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-19/08-pivot.png"><img alt="Pivot Table: menu sebagai baris, bulan sebagai kolom, dan Sum dari porsi" src="../../assets/images/bab-19/08-pivot.png" /></a>
+  <figcaption>Gambar 19.8. Kembali ke format lebar, lengkap dengan total</figcaption>
+</figure></p>
+<p>Angkanya sama dengan data awal. <strong>Pivot Table</strong> juga menambahkan <strong>Total</strong>: Es Kopi terlaris dengan 5.123 porsi setahun.</p>
+</li>
+</ol>
+<h3 id="f-membalik-tabel-dengan-transpose">F. Membalik tabel dengan Transpose<a class="headerlink" href="#f-membalik-tabel-dengan-transpose" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Hubungkan <code>Data Kedai</code> ke <strong>Select Columns</strong>. Pindahkan <code>kategori</code> ke <strong>Ignored</strong> dengan tombol <code>&lt;</code>, atau seret.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-19/09-select-columns.png"><img alt="Select Columns: kategori dipindahkan ke Ignored" src="../../assets/images/bab-19/09-select-columns.png" /></a>
+  <figcaption>Gambar 19.9. Membuang kolom kategori</figcaption>
+</figure></p>
+<p><strong>Transpose</strong> hanya bisa membalik angka dengan baik. Tanpa langkah ini, kategori akan diubah menjadi kode angka.</p>
+</li>
+<li>
+<p>Hubungkan <strong>Select Columns</strong> ke <strong>Transpose</strong>. Pilih <strong>From column</strong> dan pastikan isinya <code>menu</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-19/10-transpose.png"><img alt="Transpose dengan nama kolom diambil dari menu" src="../../assets/images/bab-19/10-transpose.png" /></a>
+  <figcaption>Gambar 19.10. Mengatur Transpose</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Hubungkan <strong>Transpose</strong> ke <strong>Data Table</strong> bernama <code>Per Bulan</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-19/11-per-bulan.png"><img alt="Data Table setelah dibalik: baris berisi bulan dan kolom berisi menu" src="../../assets/images/bab-19/11-per-bulan.png" /></a>
+  <figcaption>Gambar 19.11. Baris dan kolom sudah bertukar</figcaption>
+</figure></p>
+<p>Sekarang setiap baris adalah satu bulan dan setiap kolom adalah satu menu.</p>
+</li>
+</ol>
+<p>Workflow Anda sekarang seperti ini:</p>
+<figure>
+  <a href="../../assets/images/bab-19/12-kanvas-akhir.png"><img alt="Kanvas akhir berisi alur Melt dan Pivot Table, Select Columns dan Transpose, serta Concatenate, Merge Data, dan Group by" src="../../assets/images/bab-19/12-kanvas-akhir.png" /></a>
+<br />
+<figcaption>Gambar 19.12. Workflow akhir</figcaption>
+</figure>
+<h2 id="membaca-hasil">Membaca hasil<a class="headerlink" href="#membaca-hasil" title="Permanent link">&para;</a></h2>
+<p><strong>Perhatikan jumlah baris.</strong> Cara tercepat memeriksa hasil penggabungan adalah membandingkan jumlah baris sebelum dan sesudahnya. Jika berkurang, ada kunci yang tidak cocok. Jika bertambah, mungkin ada kunci ganda.</p>
+<p><strong>Tiga pilihan di Merge Data</strong></p>
+<table>
+<thead>
+<tr>
+<th>Pilihan</th>
+<th>Hasil</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Append columns from Extra data</strong></td>
+<td>Semua baris <strong>Data</strong> dipertahankan</td>
+</tr>
+<tr>
+<td><strong>Find matching pairs of rows</strong></td>
+<td>Hanya baris yang ada di kedua tabel</td>
+</tr>
+<tr>
+<td><strong>Concatenate tables</strong></td>
+<td>Semua baris dari kedua tabel</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Group by atau Pivot Table?</strong> <strong>Group by</strong> menghasilkan tabel dengan banyak pilihan ringkasan untuk tiap kolom. <strong>Pivot Table</strong> menyusun dua kolom kategori menjadi baris dan kolom, seperti tabel pivot di spreadsheet.</p>
+<h2 id="kesalahan-umum">Kesalahan umum<a class="headerlink" href="#kesalahan-umum" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Gejala</th>
+<th>Penyebab</th>
+<th>Solusi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Harga kosong di banyak baris</td>
+<td>Penulisan kunci berbeda, misalnya <code>Es teh</code> dan <code>Es Teh</code></td>
+<td>Samakan penulisannya, misalnya dengan <strong>Edit Domain</strong></td>
+</tr>
+<tr>
+<td>Muncul kolom <code>menu (1)</code> dan <code>menu (2)</code></td>
+<td>Di satu berkas <code>menu</code> terbaca kategori, di berkas lain teks</td>
+<td>Samakan tipenya di <strong>File</strong></td>
+</tr>
+<tr>
+<td>Kolom ringkasan terlalu banyak</td>
+<td><strong>Group by</strong> meringkas semua kolom</td>
+<td>Hapus centang pada kolom yang tidak perlu</td>
+</tr>
+<tr>
+<td><strong>Pivot Table</strong> kosong</td>
+<td><strong>Columns</strong> belum dipilih</td>
+<td>Pilih kolom di <strong>Columns</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="latihan">Latihan<a class="headerlink" href="#latihan" title="Permanent link">&para;</a></h2>
+<p>Kerjakan dulu, lalu klik <strong>Lihat jawaban</strong> untuk mencocokkan. Kembalikan pengaturannya setelah setiap soal.</p>
+<ol>
+<li>
+<p>Di <strong>Merge Data</strong>, pilih <strong>Find matching pairs of rows</strong>. Berapa baris di <code>Menu dan Harga</code>, dan menu mana yang hilang?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>15 baris. <code>Kentang</code> hilang karena tidak ada di tabel harga.</p>
+</details>
+</li>
+<li>
+<p>Menurut <strong>Total</strong> di <strong>Pivot Table</strong>, bulan apa yang penjualannya paling tinggi?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>September, 3.150 porsi.</p>
+</details>
+</li>
+<li>
+<p>Hubungkan <strong>Concatenate</strong> ke <strong>Melt</strong> yang baru. Berapa baris hasilnya?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>192 baris, yaitu 16 menu × 12 bulan.</p>
+</details>
+</li>
+<li>
+<p>Toko Anda punya tabel transaksi dan tabel pelanggan. Widget apa yang dipakai untuk menambahkan kota pelanggan ke setiap transaksi, dan apa kuncinya?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p><strong>Merge Data</strong>, dengan transaksi sebagai <strong>Data</strong>, pelanggan sebagai <strong>Extra Data</strong>, dan kode pelanggan sebagai kunci.</p>
+</details>
+</li>
+</ol>
+<h2 id="ringkasan">Ringkasan<a class="headerlink" href="#ringkasan" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Concatenate</strong> menambah baris, <strong>Merge Data</strong> menambah kolom.</li>
+<li><strong>Group by</strong> dan <strong>Pivot Table</strong> meringkas data.</li>
+<li><strong>Melt</strong> mengubah format lebar menjadi panjang, dan <strong>Pivot Table</strong> bisa membaliknya.</li>
+<li><strong>Transpose</strong> menukar baris dengan kolom.</li>
+</ul>
+<p>Dengan ini Bagian 4 selesai. Simpan berkas workflow di folder yang sama dengan ketiga berkas CSV, lalu buka di Orange lewat <strong>File &gt; Open</strong> untuk mencocokkan hasil Anda.</p>
+<p><a class="md-button md-button--primary" download="bab-19-menggabungkan.ows" href="../../assets/workflows/bab-19-menggabungkan.ows"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Unduh contoh workflow (.ows)</a></p>
+<p><strong>Bab berikutnya:</strong> Bab 20, Konsep Pemodelan (sedang disiapkan).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../bab-18-rekayasa-fitur/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Bab 18: Rekayasa Fitur">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Bab 18: Rekayasa Fitur
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.indexes", "navigation.path", "navigation.footer", "navigation.top", "navigation.tracking", "toc.follow", "search.highlight", "search.suggest", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/vendor/mermaid/mermaid.min.js"></script>
+      
+        <script src="../../javascripts/mermaid-config.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
