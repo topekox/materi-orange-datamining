@@ -10,3 +10,4 @@ Setiap bab di bagian ini membutuhkan add-on. Cara memasangnya dijelaskan di Bab 
 - [Bab 34: Text](bab-34-text.md): membersihkan teks, word cloud, klasifikasi dokumen, dan topik.
 - [Bab 35: Image Analytics](bab-35-image-analytics.md): embedding, klaster, dan klasifikasi gambar.
 - [Bab 36: Time Series](bab-36-time-series.md): tren, pola musiman, dan peramalan.
+- [Bab 37: Associate](bab-37-associate.md): itemset, aturan asosiasi, dan lift.

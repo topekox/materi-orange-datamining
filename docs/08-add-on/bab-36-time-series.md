@@ -218,4 +218,4 @@ Untuk mencocokkan hasil, pasang add-on **Time Series**, simpan berkas workflow b
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-36-time-series.ows){ .md-button .md-button--primary download="bab-36-time-series.ows" }
 
-**Bab berikutnya:** Bab 37, Associate (sedang disiapkan).
+**Bab berikutnya:** [Bab 37: Associate](bab-37-associate.md).
