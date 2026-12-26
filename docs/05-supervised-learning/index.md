@@ -9,3 +9,4 @@
 - [Bab 22: Klasifikasi Lanjutan](bab-22-klasifikasi-lanjutan.md): regresi logistik, nomogram, aturan CN2, dan SVM.
 - [Bab 23: Regresi](bab-23-regresi.md): regresi linear, regularisasi, Curve Fit, PLS, dan SGD.
 - [Bab 24: Evaluasi Model](bab-24-evaluasi-model.md): cara menguji, confusion matrix, kurva ROC, dan pembanding.
+- [Bab 25: Prediksi Data Baru](bab-25-prediksi-data-baru.md): memprediksi, menyimpan, dan memuat model.

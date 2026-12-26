@@ -1,0 +1,9 @@
+pasien,age,gender,chest pain,rest SBP,cholesterol,fasting blood sugar > 120,rest ECG,max HR,exerc ind ang,ST by exercise,slope peak exc ST,major vessels colored,thal
+P01,41,female,atypical ang,120,204,0,normal,172,0,0.2,upsloping,0,normal
+P02,63,male,asymptomatic,145,282,0,left vent hypertrophy,125,1,2.4,flat,2,reversable defect
+P03,55,male,non-anginal,130,240,1,normal,155,0,0.8,upsloping,0,normal
+P04,58,male,asymptomatic,138,234,0,left vent hypertrophy,142,0,1.0,flat,0,reversable defect
+P05,67,female,asymptomatic,150,268,0,normal,130,1,1.8,flat,3,reversable defect
+P06,48,male,typical ang,118,219,0,normal,168,0,0.0,upsloping,0,fixed defect
+P07,60,female,non-anginal,128,303,0,left vent hypertrophy,150,0,1.2,flat,1,normal
+P08,52,male,asymptomatic,125,212,0,normal,160,0,0.6,upsloping,1,normal

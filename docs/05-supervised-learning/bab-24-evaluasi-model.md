@@ -204,4 +204,4 @@ Untuk mencocokkan hasil, buka berkas workflow berikut di Orange lewat **File > O
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-24-evaluasi-model.ows){ .md-button .md-button--primary download="bab-24-evaluasi-model.ows" }
 
-**Bab berikutnya:** Bab 25, Prediksi Data Baru (sedang disiapkan).
+**Bab berikutnya:** [Bab 25: Prediksi Data Baru](bab-25-prediksi-data-baru.md).
