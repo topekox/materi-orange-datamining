@@ -44,3 +44,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 36: Time Series](08-add-on/bab-36-time-series.md)
 - [Bab 37: Associate](08-add-on/bab-37-associate.md)
 - [Bab 38: Geo dan Network](08-add-on/bab-38-geo-dan-network.md)
+- [Bab 39: Proyek 1, Titanic](09-proyek/bab-39-proyek-titanic.md)

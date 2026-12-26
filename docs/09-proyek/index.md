@@ -1,0 +1,9 @@
+# Bagian 9: Implementasi Proyek
+
+Di bagian ini, Anda memakai semua yang sudah dipelajari untuk mengerjakan proyek utuh: merumuskan masalah, menyiapkan data, membuat model, mengujinya, lalu menulis laporan.
+
+Setiap proyek mengikuti enam tahap CRISP-DM yang dijelaskan di [Bab 1](../01-pengenalan/bab-01-pengenalan-data-mining.md#alur-kerja-crisp-dm).
+
+## Bab yang tersedia
+
+- [Bab 39: Proyek 1, Titanic](bab-39-proyek-titanic.md): memprediksi penumpang yang selamat.

@@ -221,4 +221,4 @@ Untuk mencocokkan hasil, pasang add-on **Geo** dan **Network** terlebih dahulu, 
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-38-geo-dan-network.ows){ .md-button .md-button--primary download="bab-38-geo-dan-network.ows" }
 
-**Bab berikutnya:** Bab 39, Proyek 1: Titanic (sedang disiapkan).
+**Bab berikutnya:** [Bab 39: Proyek 1, Titanic](../09-proyek/bab-39-proyek-titanic.md).
