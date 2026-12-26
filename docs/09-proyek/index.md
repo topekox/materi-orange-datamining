@@ -10,3 +10,4 @@ Setiap proyek mengikuti enam tahap CRISP-DM yang dijelaskan di [Bab 1](../01-pen
 - [Bab 40: Proyek 2, Harga Rumah](bab-40-proyek-harga-rumah.md): memprediksi harga rumah.
 - [Bab 41: Proyek 3, Penyakit Jantung](bab-41-proyek-penyakit-jantung.md): menemukan orang sakit dengan mengatur ambang.
 - [Bab 42: Proyek 4, Segmentasi Pelanggan](bab-42-proyek-segmentasi-pelanggan.md): mengelompokkan pelanggan menurut kebiasaan belanja.
+- [Bab 43: Proyek 5, Pelanggan Berhenti](bab-43-proyek-pelanggan-berhenti.md): memilih siapa yang dihubungi dulu dengan mengurutkan risiko.

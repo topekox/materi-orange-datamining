@@ -266,4 +266,4 @@ Untuk mencocokkan hasil, simpan berkas workflow berikut di folder yang sama deng
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-42-proyek-segmentasi-pelanggan.ows){ .md-button .md-button--primary download="bab-42-proyek-segmentasi-pelanggan.ows" }
 
-**Bab berikutnya:** Bab 43, Proyek 5: Pelanggan Berhenti (sedang disiapkan).
+**Bab berikutnya:** [Bab 43: Proyek 5, Pelanggan Berhenti](bab-43-proyek-pelanggan-berhenti.md).
