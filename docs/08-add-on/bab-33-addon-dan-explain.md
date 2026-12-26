@@ -195,4 +195,4 @@ Jika add-on belum terpasang, Orange menampilkan pesan ini. Klik **Install add-on
   <figcaption>Gambar 33.9. Pesan saat add-on belum terpasang</figcaption>
 </figure>
 
-**Bab berikutnya:** Bab 34, Text (sedang disiapkan).
+**Bab berikutnya:** [Bab 34: Text](bab-34-text.md).

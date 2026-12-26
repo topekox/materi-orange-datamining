@@ -98,6 +98,7 @@ nav:
   - "Bagian 8: Add-on":
       - 08-add-on/index.md
       - "Bab 33: Memasang Add-on dan Explain": 08-add-on/bab-33-addon-dan-explain.md
+      - "Bab 34: Text": 08-add-on/bab-34-text.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
