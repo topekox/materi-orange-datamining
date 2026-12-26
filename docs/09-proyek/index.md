@@ -12,3 +12,4 @@ Setiap proyek mengikuti enam tahap CRISP-DM yang dijelaskan di [Bab 1](../01-pen
 - [Bab 42: Proyek 4, Segmentasi Pelanggan](bab-42-proyek-segmentasi-pelanggan.md): mengelompokkan pelanggan menurut kebiasaan belanja.
 - [Bab 43: Proyek 5, Pelanggan Berhenti](bab-43-proyek-pelanggan-berhenti.md): memilih siapa yang dihubungi dulu dengan mengurutkan risiko.
 - [Bab 44: Proyek 6, Analisis Sentimen](bab-44-proyek-analisis-sentimen.md): menemukan keluhan di ulasan berbahasa Indonesia.
+- [Bab 45: Proyek 7, Keranjang Belanja](bab-45-proyek-keranjang-belanja.md): menemukan barang yang sering dibeli bersama dari transaksi mentah.

@@ -290,4 +290,4 @@ Untuk mencocokkan hasil, pasang add-on **Text**, simpan berkas workflow berikut 
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-44-proyek-analisis-sentimen.ows){ .md-button .md-button--primary download="bab-44-proyek-analisis-sentimen.ows" }
 
-**Bab berikutnya:** Bab 45, Proyek 7: Keranjang Belanja (sedang disiapkan).
+**Bab berikutnya:** [Bab 45: Proyek 7, Keranjang Belanja](bab-45-proyek-keranjang-belanja.md).
