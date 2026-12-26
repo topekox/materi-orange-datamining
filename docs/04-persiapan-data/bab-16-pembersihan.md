@@ -205,4 +205,4 @@ Unduh berkas ini, lalu buka di Orange lewat **File > Open** untuk mencocokkan ha
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-16-pembersihan.ows){ .md-button .md-button--primary download="bab-16-pembersihan.ows" }
 
-**Bab berikutnya:** Bab 17, Transformasi (sedang disiapkan).
+**Bab berikutnya:** [Bab 17: Transformasi Data](bab-17-transformasi.md).

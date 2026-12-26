@@ -22,3 +22,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 14: Data Multidimensi](03-visualisasi/bab-14-data-multidimensi.md)
 - [Bab 15: Eksplorasi Interaktif](03-visualisasi/bab-15-eksplorasi-interaktif.md)
 - [Bab 16: Pembersihan Data](04-persiapan-data/bab-16-pembersihan.md)
+- [Bab 17: Transformasi Data](04-persiapan-data/bab-17-transformasi.md)

@@ -5,5 +5,6 @@ Bagian ini membahas cara menyiapkan data sebelum dipakai membuat model: membersi
 ## Bab yang tersedia
 
 - [Bab 16: Pembersihan Data](bab-16-pembersihan.md): mengisi nilai kosong, mencari pencilan, mengganti nama, dan membuang kategori yang tidak terpakai.
+- [Bab 17: Transformasi Data](bab-17-transformasi.md): mengelompokkan angka, mengubah kategori menjadi angka, dan menyamakan skala.
 
-Bab 17 sampai 19 sedang disiapkan.
+Bab 18 dan 19 sedang disiapkan.

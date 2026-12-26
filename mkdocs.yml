@@ -73,6 +73,7 @@ nav:
   - "Bagian 4: Persiapan Data":
       - 04-persiapan-data/index.md
       - "Bab 16: Pembersihan Data": 04-persiapan-data/bab-16-pembersihan.md
+      - "Bab 17: Transformasi Data": 04-persiapan-data/bab-17-transformasi.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
