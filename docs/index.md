@@ -46,3 +46,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 38: Geo dan Network](08-add-on/bab-38-geo-dan-network.md)
 - [Bab 39: Proyek 1, Titanic](09-proyek/bab-39-proyek-titanic.md)
 - [Bab 40: Proyek 2, Harga Rumah](09-proyek/bab-40-proyek-harga-rumah.md)
+- [Bab 41: Proyek 3, Penyakit Jantung](09-proyek/bab-41-proyek-penyakit-jantung.md)

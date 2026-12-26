@@ -239,4 +239,4 @@ Untuk mencocokkan hasil, unduh berkas workflow berikut, lalu buka di Orange lewa
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-40-proyek-harga-rumah.ows){ .md-button .md-button--primary download="bab-40-proyek-harga-rumah.ows" }
 
-**Bab berikutnya:** Bab 41, Proyek 3: Penyakit Jantung (sedang disiapkan).
+**Bab berikutnya:** [Bab 41: Proyek 3, Penyakit Jantung](bab-41-proyek-penyakit-jantung.md).
