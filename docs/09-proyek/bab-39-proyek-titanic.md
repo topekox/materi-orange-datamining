@@ -240,4 +240,4 @@ Untuk mencocokkan hasil, unduh berkas workflow berikut, lalu buka di Orange lewa
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-39-proyek-titanic.ows){ .md-button .md-button--primary download="bab-39-proyek-titanic.ows" }
 
-**Bab berikutnya:** Bab 40, Proyek 2: Harga Rumah (sedang disiapkan).
+**Bab berikutnya:** [Bab 40: Proyek 2, Harga Rumah](bab-40-proyek-harga-rumah.md).

@@ -7,3 +7,4 @@ Setiap proyek mengikuti enam tahap CRISP-DM yang dijelaskan di [Bab 1](../01-pen
 ## Bab yang tersedia
 
 - [Bab 39: Proyek 1, Titanic](bab-39-proyek-titanic.md): memprediksi penumpang yang selamat.
+- [Bab 40: Proyek 2, Harga Rumah](bab-40-proyek-harga-rumah.md): memprediksi harga rumah.

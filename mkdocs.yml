@@ -106,6 +106,7 @@ nav:
   - "Bagian 9: Implementasi Proyek":
       - 09-proyek/index.md
       - "Bab 39: Proyek 1, Titanic": 09-proyek/bab-39-proyek-titanic.md
+      - "Bab 40: Proyek 2, Harga Rumah": 09-proyek/bab-40-proyek-harga-rumah.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
