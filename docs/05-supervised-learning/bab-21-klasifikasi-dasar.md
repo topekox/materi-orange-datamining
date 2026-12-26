@@ -170,4 +170,4 @@ Untuk mencocokkan hasil, buka berkas workflow berikut di Orange lewat **File > O
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-21-klasifikasi-dasar.ows){ .md-button .md-button--primary download="bab-21-klasifikasi-dasar.ows" }
 
-**Bab berikutnya:** Bab 22, Klasifikasi Lanjutan (sedang disiapkan).
+**Bab berikutnya:** [Bab 22: Klasifikasi Lanjutan](bab-22-klasifikasi-lanjutan.md).

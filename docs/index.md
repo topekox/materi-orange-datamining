@@ -27,3 +27,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 19: Menggabungkan dan Meringkas](04-persiapan-data/bab-19-menggabungkan-dan-meringkas.md)
 - [Bab 20: Konsep Pemodelan](05-supervised-learning/bab-20-konsep-pemodelan.md)
 - [Bab 21: Klasifikasi Dasar](05-supervised-learning/bab-21-klasifikasi-dasar.md)
+- [Bab 22: Klasifikasi Lanjutan](05-supervised-learning/bab-22-klasifikasi-lanjutan.md)
