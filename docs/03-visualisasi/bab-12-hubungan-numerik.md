@@ -189,4 +189,4 @@ Unduh berkas ini, lalu buka di Orange lewat **File > Open** untuk mencocokkan ha
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-12-hubungan-numerik.ows){ .md-button .md-button--primary download="bab-12-hubungan-numerik.ows" }
 
-**Bab berikutnya:** Bab 13, Hubungan Kategorikal (sedang disiapkan).
+**Bab berikutnya:** [Bab 13: Hubungan Kategorikal](bab-13-hubungan-kategorikal.md).
