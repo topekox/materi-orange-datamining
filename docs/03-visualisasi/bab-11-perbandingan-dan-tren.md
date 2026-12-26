@@ -32,7 +32,7 @@ Es Kopi   Minuman dingin    293   304   372   ...
 Es Teh    Minuman dingin    235   260   303   ...
 ```
 
-Bentuk ini disebut **format lebar**. Data yang bulannya ditulis ke bawah dalam satu kolom perlu diubah dulu. Caranya dibahas di Bab 19.
+Bentuk ini disebut **format lebar**. Data yang bulannya ditulis ke bawah dalam satu kolom perlu diubah dulu. Caranya dibahas di [Bab 19](../04-persiapan-data/bab-19-menggabungkan-dan-meringkas.md).
 
 ## Dataset
 

@@ -176,4 +176,4 @@ Unduh berkas ini, lalu buka di Orange lewat **File > Open** untuk mencocokkan ha
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-18-rekayasa-fitur.ows){ .md-button .md-button--primary download="bab-18-rekayasa-fitur.ows" }
 
-**Bab berikutnya:** Bab 19, Menggabungkan dan Meringkas (sedang disiapkan).
+**Bab berikutnya:** [Bab 19: Menggabungkan dan Meringkas](bab-19-menggabungkan-dan-meringkas.md).
