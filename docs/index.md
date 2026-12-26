@@ -23,3 +23,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 15: Eksplorasi Interaktif](03-visualisasi/bab-15-eksplorasi-interaktif.md)
 - [Bab 16: Pembersihan Data](04-persiapan-data/bab-16-pembersihan.md)
 - [Bab 17: Transformasi Data](04-persiapan-data/bab-17-transformasi.md)
+- [Bab 18: Rekayasa Fitur](04-persiapan-data/bab-18-rekayasa-fitur.md)

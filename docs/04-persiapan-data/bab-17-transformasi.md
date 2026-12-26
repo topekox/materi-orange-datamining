@@ -172,4 +172,4 @@ Unduh berkas ini, lalu buka di Orange lewat **File > Open** untuk mencocokkan ha
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-17-transformasi.ows){ .md-button .md-button--primary download="bab-17-transformasi.ows" }
 
-**Bab berikutnya:** Bab 18, Rekayasa Fitur (sedang disiapkan).
+**Bab berikutnya:** [Bab 18: Rekayasa Fitur](bab-18-rekayasa-fitur.md).
