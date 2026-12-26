@@ -84,6 +84,9 @@ nav:
       - "Bab 23: Regresi": 05-supervised-learning/bab-23-regresi.md
       - "Bab 24: Evaluasi Model": 05-supervised-learning/bab-24-evaluasi-model.md
       - "Bab 25: Prediksi Data Baru": 05-supervised-learning/bab-25-prediksi-data-baru.md
+  - "Bagian 6: Unsupervised Learning":
+      - 06-unsupervised-learning/index.md
+      - "Bab 26: Jarak dan Hierarchical Clustering": 06-unsupervised-learning/bab-26-hierarchical-clustering.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

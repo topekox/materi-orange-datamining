@@ -212,4 +212,4 @@ Untuk mencocokkan hasil, simpan berkas workflow berikut di folder yang sama deng
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-25-prediksi-data-baru.ows){ .md-button .md-button--primary download="bab-25-prediksi-data-baru.ows" }
 
-**Bab berikutnya:** Bab 26, Jarak dan Hierarchical Clustering (sedang disiapkan).
+**Bab berikutnya:** [Bab 26: Jarak dan Hierarchical Clustering](../06-unsupervised-learning/bab-26-hierarchical-clustering.md).
