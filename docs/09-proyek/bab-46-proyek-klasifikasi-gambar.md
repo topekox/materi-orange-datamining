@@ -251,4 +251,4 @@ Untuk mencocokkan hasil, pasang add-on **Image Analytics**, simpan berkas workfl
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-46-proyek-klasifikasi-gambar.ows){ .md-button .md-button--primary download="bab-46-proyek-klasifikasi-gambar.ows" }
 
-**Bab berikutnya:** Bab 47, Proyek Akhir Mandiri (sedang disiapkan).
+**Bab berikutnya:** [Bab 47: Proyek Akhir Mandiri](bab-47-proyek-akhir-mandiri.md).
