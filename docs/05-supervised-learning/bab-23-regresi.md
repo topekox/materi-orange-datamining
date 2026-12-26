@@ -49,14 +49,14 @@ Data ini berasal dari tahun 1970-an, dan kolom `B` dihitung dari proporsi pendud
 1. Tambahkan **File** bernama `Housing` dan pilih `housing`. Hubungkan ke **Linear Regression**. Biarkan **No regularization** terpilih.
 
     <figure markdown="span">
-      [![Jendela Linear Regression dengan No regularization](../assets/images/bab-23/01-linear.png)](../assets/images/bab-23/01-linear.png)
+      ![Jendela Linear Regression dengan No regularization](../assets/images/bab-23/01-linear.png)
       <figcaption>Gambar 23.1. Pengaturan Linear Regression</figcaption>
     </figure>
 
 2. Hubungkan **Linear Regression** ke **Data Table** bernama `Koefisien`. Jika jendela **Edit Links** muncul, pastikan **Coefficients** tersambung ke **Data**, lalu klik **OK**.
 
     <figure markdown="span">
-      [![Data Table berisi intercept dan 13 koefisien Linear Regression](../assets/images/bab-23/02-koefisien.png)](../assets/images/bab-23/02-koefisien.png)
+      ![Data Table berisi intercept dan 13 koefisien Linear Regression](../assets/images/bab-23/02-koefisien.png)
       <figcaption>Gambar 23.2. Koefisien setiap fitur</figcaption>
     </figure>
 
@@ -65,7 +65,7 @@ Data ini berasal dari tahun 1970-an, dan kolom `B` dihitung dari proporsi pendud
 3. Hubungkan `Housing` dan **Linear Regression** ke **Test and Score**.
 
     <figure markdown="span">
-      [![Test and Score: Linear Regression RMSE 4,847, MAE 3,388, R2 0,722](../assets/images/bab-23/03-skor-linear.png)](../assets/images/bab-23/03-skor-linear.png)
+      ![Test and Score: Linear Regression RMSE 4,847, MAE 3,388, R2 0,722](../assets/images/bab-23/03-skor-linear.png)
       <figcaption>Gambar 23.3. Nilai pengujian regresi</figcaption>
     </figure>
 
@@ -76,14 +76,14 @@ Data ini berasal dari tahun 1970-an, dan kolom `B` dihitung dari proporsi pendud
 1. Tambahkan **Linear Regression** kedua bernama `Lasso` dan hubungkan `Housing` ke widget ini. Pilih **Lasso regression (L1)**, lalu geser **Regularization strength** sampai **Alpha: 1**.
 
     <figure markdown="span">
-      [![Jendela Lasso: Lasso regression (L1) dengan Alpha 1](../assets/images/bab-23/04-lasso.png)](../assets/images/bab-23/04-lasso.png)
+      ![Jendela Lasso: Lasso regression (L1) dengan Alpha 1](../assets/images/bab-23/04-lasso.png)
       <figcaption>Gambar 23.4. Mengaktifkan regularisasi Lasso</figcaption>
     </figure>
 
 2. Hubungkan `Lasso` ke **Data Table** bernama `Koefisien Lasso`.
 
     <figure markdown="span">
-      [![Data Table koefisien Lasso; INDUS, CHAS, dan NOX bernilai nol](../assets/images/bab-23/05-koefisien-lasso.png)](../assets/images/bab-23/05-koefisien-lasso.png)
+      ![Data Table koefisien Lasso; INDUS, CHAS, dan NOX bernilai nol](../assets/images/bab-23/05-koefisien-lasso.png)
       <figcaption>Gambar 23.5. Tiga koefisien menjadi nol</figcaption>
     </figure>
 
@@ -100,7 +100,7 @@ Hubungan `LSTAT` dengan harga berbentuk lengkung: harga turun cepat di awal, lal
     ```
 
     <figure markdown="span">
-      [![Jendela Curve Fit dengan parameter p1, p2, p3 dan rumus eksponensial LSTAT](../assets/images/bab-23/06-curve-fit.png)](../assets/images/bab-23/06-curve-fit.png)
+      ![Jendela Curve Fit dengan parameter p1, p2, p3 dan rumus eksponensial LSTAT](../assets/images/bab-23/06-curve-fit.png)
       <figcaption>Gambar 23.6. Mencocokkan kurva</figcaption>
     </figure>
 
@@ -111,14 +111,14 @@ Hubungan `LSTAT` dengan harga berbentuk lengkung: harga turun cepat di awal, lal
 1. Tambahkan **PLS**. Biarkan **Components** bernilai 2.
 
     <figure markdown="span">
-      [![Jendela PLS dengan 2 komponen](../assets/images/bab-23/07-pls.png)](../assets/images/bab-23/07-pls.png)
+      ![Jendela PLS dengan 2 komponen](../assets/images/bab-23/07-pls.png)
       <figcaption>Gambar 23.7. Pengaturan PLS</figcaption>
     </figure>
 
 2. Tambahkan **Stochastic Gradient Descent** dan ubah judulnya menjadi `SGD`. Centang **Fixed seed for random shuffling** dengan nilai 0.
 
     <figure markdown="span">
-      [![Jendela Stochastic Gradient Descent dengan Fixed seed for random shuffling tercentang](../assets/images/bab-23/08-sgd.png)](../assets/images/bab-23/08-sgd.png)
+      ![Jendela Stochastic Gradient Descent dengan Fixed seed for random shuffling tercentang](../assets/images/bab-23/08-sgd.png)
       <figcaption>Gambar 23.8. Pengaturan SGD</figcaption>
     </figure>
 
@@ -127,14 +127,14 @@ Hubungan `LSTAT` dengan harga berbentuk lengkung: harga turun cepat di awal, lal
 3. Hubungkan `Lasso`, **Curve Fit**, **PLS**, dan `SGD` ke **Test and Score**. Jika **Edit Links** muncul, pastikan **Learner** tersambung ke **Learner**.
 
     <figure markdown="span">
-      [![Test and Score membandingkan Linear Regression, Lasso, Curve Fit, PLS, dan SGD](../assets/images/bab-23/09-skor-semua.png)](../assets/images/bab-23/09-skor-semua.png)
+      ![Test and Score membandingkan Linear Regression, Lasso, Curve Fit, PLS, dan SGD](../assets/images/bab-23/09-skor-semua.png)
       <figcaption>Gambar 23.9. Perbandingan lima model</figcaption>
     </figure>
 
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-23/10-kanvas-akhir.png)](../assets/images/bab-23/10-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-23/10-kanvas-akhir.png)
   <figcaption>Gambar 23.10. Workflow akhir</figcaption>
 </figure>
 

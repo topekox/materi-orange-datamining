@@ -49,7 +49,7 @@ Titik pusat ini disebut ***centroid***.
 1. Tambahkan **File** bernama `Iris` dan pilih `iris`. Hubungkan ke **k-Means**. Hapus centang **Normalize columns**, lalu pilih **From** `2` **to** `8`.
 
     <figure markdown="span">
-      [![k-Means mencoba 2 sampai 8 klaster; nilai tertinggi 0,681 untuk 2 klaster](../assets/images/bab-27/01-jumlah-klaster.png)](../assets/images/bab-27/01-jumlah-klaster.png)
+      ![k-Means mencoba 2 sampai 8 klaster; nilai tertinggi 0,681 untuk 2 klaster](../assets/images/bab-27/01-jumlah-klaster.png)
       <figcaption>Gambar 27.1. Nilai silhouette untuk 2 sampai 8 klaster</figcaption>
     </figure>
 
@@ -60,7 +60,7 @@ Titik pusat ini disebut ***centroid***.
 2. Klik baris `3` untuk memakai tiga klaster.
 
     <figure markdown="span">
-      [![k-Means dengan baris 3 terpilih, nilai 0,553](../assets/images/bab-27/02-pilih-tiga.png)](../assets/images/bab-27/02-pilih-tiga.png)
+      ![k-Means dengan baris 3 terpilih, nilai 0,553](../assets/images/bab-27/02-pilih-tiga.png)
       <figcaption>Gambar 27.2. Memilih tiga klaster</figcaption>
     </figure>
 
@@ -71,7 +71,7 @@ Titik pusat ini disebut ***centroid***.
 1. Hubungkan **k-Means** ke **Scatter Plot**. Pilih `petal length` untuk **Axis x**, `petal width` untuk **Axis y**, dan `Cluster` untuk **Color**.
 
     <figure markdown="span">
-      [![Scatter Plot petal length dan petal width dengan tiga warna klaster](../assets/images/bab-27/03-scatter-plot.png)](../assets/images/bab-27/03-scatter-plot.png)
+      ![Scatter Plot petal length dan petal width dengan tiga warna klaster](../assets/images/bab-27/03-scatter-plot.png)
       <figcaption>Gambar 27.3. Tiga klaster pada Scatter Plot</figcaption>
     </figure>
 
@@ -82,7 +82,7 @@ Titik pusat ini disebut ***centroid***.
 1. Hubungkan **k-Means** ke **Silhouette Plot**. Di **Grouping**, pilih `Cluster`. Geser **Bar width** ke `1` agar semua bunga terlihat.
 
     <figure markdown="span">
-      [![Silhouette Plot: C1 0,417, C2 0,798, C3 0,451](../assets/images/bab-27/04-silhouette-plot.png)](../assets/images/bab-27/04-silhouette-plot.png)
+      ![Silhouette Plot: C1 0,417, C2 0,798, C3 0,451](../assets/images/bab-27/04-silhouette-plot.png)
       <figcaption>Gambar 27.4. Silhouette setiap bunga</figcaption>
     </figure>
 
@@ -93,14 +93,14 @@ Titik pusat ini disebut ***centroid***.
 1. Hubungkan **k-Means** ke **Data Table** bernama `Pusat Klaster`. Klik dua kali garisnya, klik **Clear All**, lalu tarik garis dari **Centroids** ke **Data**.
 
     <figure markdown="span">
-      [![Edit Links: Centroids terhubung ke Data](../assets/images/bab-27/05-edit-links.png)](../assets/images/bab-27/05-edit-links.png)
+      ![Edit Links: Centroids terhubung ke Data](../assets/images/bab-27/05-edit-links.png)
       <figcaption>Gambar 27.5. Mengirim pusat klaster ke tabel</figcaption>
     </figure>
 
 2. Buka `Pusat Klaster`.
 
     <figure markdown="span">
-      [![Data Table berisi tiga pusat klaster](../assets/images/bab-27/06-pusat-klaster.png)](../assets/images/bab-27/06-pusat-klaster.png)
+      ![Data Table berisi tiga pusat klaster](../assets/images/bab-27/06-pusat-klaster.png)
       <figcaption>Gambar 27.6. Rata-rata setiap klaster</figcaption>
     </figure>
 
@@ -109,7 +109,7 @@ Titik pusat ini disebut ***centroid***.
 3. Hubungkan **k-Means** ke **Box Plot**. Pilih `petal length` di **Variable** dan `Cluster` di **Subgroups**.
 
     <figure markdown="span">
-      [![Box Plot petal length: C2 1,464, C1 4,394, C3 5,742](../assets/images/bab-27/07-box-plot.png)](../assets/images/bab-27/07-box-plot.png)
+      ![Box Plot petal length: C2 1,464, C1 4,394, C3 5,742](../assets/images/bab-27/07-box-plot.png)
       <figcaption>Gambar 27.7. Panjang petal di setiap klaster</figcaption>
     </figure>
 
@@ -120,14 +120,14 @@ Titik pusat ini disebut ***centroid***.
 1. Hubungkan **k-Means** ke **Pivot Table**. Pilih `Cluster` di **Rows**, `iris` di **Columns**, dan **(None)** di **Values**. Centang **Count**.
 
     <figure markdown="span">
-      [![Pivot Table: C1 48 versicolor dan 14 virginica, C2 50 setosa, C3 2 versicolor dan 36 virginica](../assets/images/bab-27/08-pivot.png)](../assets/images/bab-27/08-pivot.png)
+      ![Pivot Table: C1 48 versicolor dan 14 virginica, C2 50 setosa, C3 2 versicolor dan 36 virginica](../assets/images/bab-27/08-pivot.png)
       <figcaption>Gambar 27.8. Klaster dibandingkan dengan spesies</figcaption>
     </figure>
 
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-27/09-kanvas-akhir.png)](../assets/images/bab-27/09-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-27/09-kanvas-akhir.png)
   <figcaption>Gambar 27.9. Workflow akhir</figcaption>
 </figure>
 

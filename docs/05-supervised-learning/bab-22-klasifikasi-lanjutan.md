@@ -40,7 +40,7 @@ Keduanya bawaan Orange:
 1. Tambahkan **File** bernama `Titanic` dan pilih `titanic`. Hubungkan ke **Logistic Regression**. Biarkan pengaturannya.
 
     <figure markdown="span">
-      [![Jendela Logistic Regression: Ridge (L2) dengan C=1](../assets/images/bab-22/01-logistic.png)](../assets/images/bab-22/01-logistic.png)
+      ![Jendela Logistic Regression: Ridge (L2) dengan C=1](../assets/images/bab-22/01-logistic.png)
       <figcaption>Gambar 22.1. Pengaturan Logistic Regression</figcaption>
     </figure>
 
@@ -49,7 +49,7 @@ Keduanya bawaan Orange:
 2. Hubungkan **Logistic Regression** ke **Nomogram**. Di **Target class**, pilih `yes` (selamat).
 
     <figure markdown="span">
-      [![Nomogram dengan kelas target yes: sex, status, dan age beserta skala peluang](../assets/images/bab-22/02-nomogram.png)](../assets/images/bab-22/02-nomogram.png)
+      ![Nomogram dengan kelas target yes: sex, status, dan age beserta skala peluang](../assets/images/bab-22/02-nomogram.png)
       <figcaption>Gambar 22.2. Pengaruh setiap fitur terhadap keselamatan</figcaption>
     </figure>
 
@@ -58,7 +58,7 @@ Keduanya bawaan Orange:
 3. Seret titik biru `sex` ke `female` dan titik `status` ke `first`. Lihat titik abu-abu di **Probabilities (%)**: peluang selamat naik menjadi sekitar 88%.
 
     <figure markdown="span">
-      [![Nomogram dengan titik sex di female dan status di first; titik peluang mendekati 90 persen](../assets/images/bab-22/03-nomogram-geser.png)](../assets/images/bab-22/03-nomogram-geser.png)
+      ![Nomogram dengan titik sex di female dan status di first; titik peluang mendekati 90 persen](../assets/images/bab-22/03-nomogram-geser.png)
       <figcaption>Gambar 22.3. Peluang perempuan dewasa kelas satu</figcaption>
     </figure>
 
@@ -67,14 +67,14 @@ Keduanya bawaan Orange:
 1. Hubungkan `Titanic` ke **CN2 Rule Induction**. Biarkan pengaturannya.
 
     <figure markdown="span">
-      [![Jendela CN2 Rule Induction dengan Rule ordering Ordered](../assets/images/bab-22/04-cn2.png)](../assets/images/bab-22/04-cn2.png)
+      ![Jendela CN2 Rule Induction dengan Rule ordering Ordered](../assets/images/bab-22/04-cn2.png)
       <figcaption>Gambar 22.4. Pengaturan CN2 Rule Induction</figcaption>
     </figure>
 
 2. Hubungkan **CN2 Rule Induction** ke **CN2 Rule Viewer**. Centang **Compact view**, lalu lebarkan kolom jika perlu.
 
     <figure markdown="span">
-      [![CN2 Rule Viewer berisi 15 aturan bernomor 0 sampai 14](../assets/images/bab-22/05-rule-viewer.png)](../assets/images/bab-22/05-rule-viewer.png)
+      ![CN2 Rule Viewer berisi 15 aturan bernomor 0 sampai 14](../assets/images/bab-22/05-rule-viewer.png)
       <figcaption>Gambar 22.5. Daftar aturan yang dihasilkan</figcaption>
     </figure>
 
@@ -88,7 +88,7 @@ Keduanya bawaan Orange:
 1. Tambahkan **SVM** dan buka jendelanya. Biarkan pengaturannya.
 
     <figure markdown="span">
-      [![Jendela SVM: Cost 1, kernel RBF, dan Iteration limit 100](../assets/images/bab-22/06-svm.png)](../assets/images/bab-22/06-svm.png)
+      ![Jendela SVM: Cost 1, kernel RBF, dan Iteration limit 100](../assets/images/bab-22/06-svm.png)
       <figcaption>Gambar 22.6. Pengaturan SVM</figcaption>
     </figure>
 
@@ -97,7 +97,7 @@ Keduanya bawaan Orange:
 2. Tambahkan **File** bernama `Jantung` dengan dataset `heart_disease` dan hubungkan ke **Test and Score**. Hubungkan juga **Logistic Regression**, **CN2 Rule Induction**, dan **SVM** ke **Test and Score**.
 
     <figure markdown="span">
-      [![Test and Score: CA Logistic Regression 0,848, CN2 0,657, SVM 0,818](../assets/images/bab-22/07-skor.png)](../assets/images/bab-22/07-skor.png)
+      ![Test and Score: CA Logistic Regression 0,848, CN2 0,657, SVM 0,818](../assets/images/bab-22/07-skor.png)
       <figcaption>Gambar 22.7. Perbandingan pada data jantung</figcaption>
     </figure>
 
@@ -106,7 +106,7 @@ Keduanya bawaan Orange:
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-22/08-kanvas-akhir.png)](../assets/images/bab-22/08-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-22/08-kanvas-akhir.png)
   <figcaption>Gambar 22.8. Workflow akhir</figcaption>
 </figure>
 

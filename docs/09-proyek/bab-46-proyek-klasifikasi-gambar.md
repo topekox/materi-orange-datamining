@@ -51,7 +51,7 @@ Sumber: Thung, G., dan Yang, M. *TrashNet*. [github.com/garythung/trashnet](http
 2. Tambahkan widget **Import Images** dan beri nama `Foto Latih`. Klik tombol folder, lalu pilih folder `latih` di dalam `foto-sampah`.
 
     <figure markdown="span">
-      [![Import Images dengan 300 foto dalam 5 kategori](../assets/images/bab-46/01-foto-latih.png)](../assets/images/bab-46/01-foto-latih.png)
+      ![Import Images dengan 300 foto dalam 5 kategori](../assets/images/bab-46/01-foto-latih.png)
       <figcaption>Gambar 46.1. Memuat foto latihan</figcaption>
     </figure>
 
@@ -60,7 +60,7 @@ Sumber: Thung, G., dan Yang, M. *TrashNet*. [github.com/garythung/trashnet](http
 3. Hubungkan `Foto Latih` ke **Image Viewer** dan beri nama `Lihat Foto`. Gulir ke bawah untuk melihat bahan lain.
 
     <figure markdown="span">
-      [![Image Viewer menampilkan foto kaca](../assets/images/bab-46/02-lihat-foto.png)](../assets/images/bab-46/02-lihat-foto.png)
+      ![Image Viewer menampilkan foto kaca](../assets/images/bab-46/02-lihat-foto.png)
       <figcaption>Gambar 46.2. Memeriksa foto</figcaption>
     </figure>
 
@@ -71,7 +71,7 @@ Sumber: Thung, G., dan Yang, M. *TrashNet*. [github.com/garythung/trashnet](http
 1. Hubungkan `Foto Latih` ke **Image Embedding** dan beri nama `SqueezeNet`. Pilih **SqueezeNet** di **Embedder**.
 
     <figure markdown="span">
-      [![Image Embedding dengan embedder SqueezeNet](../assets/images/bab-46/03-squeezenet.png)](../assets/images/bab-46/03-squeezenet.png)
+      ![Image Embedding dengan embedder SqueezeNet](../assets/images/bab-46/03-squeezenet.png)
       <figcaption>Gambar 46.3. Embedder pertama</figcaption>
     </figure>
 
@@ -82,14 +82,14 @@ Sumber: Thung, G., dan Yang, M. *TrashNet*. [github.com/garythung/trashnet](http
 3. Tambahkan **Logistic Regression**. Hubungkan `SqueezeNet` dan **Logistic Regression** ke **Test and Score**, lalu beri nama `Skor SqueezeNet`. Atur **Number of folds** ke 5.
 
     <figure markdown="span">
-      [![Test and Score untuk SqueezeNet dengan CA 0,710](../assets/images/bab-46/04-skor-squeezenet.png)](../assets/images/bab-46/04-skor-squeezenet.png)
+      ![Test and Score untuk SqueezeNet dengan CA 0,710](../assets/images/bab-46/04-skor-squeezenet.png)
       <figcaption>Gambar 46.4. Skor dengan SqueezeNet</figcaption>
     </figure>
 
 4. Ulangi untuk `InceptionNeXt`, lalu beri nama `Skor InceptionNeXt`.
 
     <figure markdown="span">
-      [![Test and Score untuk InceptionNeXt Atto dengan CA 0,767](../assets/images/bab-46/05-skor-inceptionnext.png)](../assets/images/bab-46/05-skor-inceptionnext.png)
+      ![Test and Score untuk InceptionNeXt Atto dengan CA 0,767](../assets/images/bab-46/05-skor-inceptionnext.png)
       <figcaption>Gambar 46.5. Skor dengan InceptionNeXt Atto</figcaption>
     </figure>
 
@@ -109,7 +109,7 @@ Sumber: Thung, G., dan Yang, M. *TrashNet*. [github.com/garythung/trashnet](http
 4. Hubungkan **Logistic Regression** dan `Embedding Baru` ke **Predictions**, lalu beri nama `Uji Foto Baru`.
 
     <figure markdown="span">
-      [![Predictions untuk 100 foto baru dengan CA 0,850](../assets/images/bab-46/06-uji-foto-baru.png)](../assets/images/bab-46/06-uji-foto-baru.png)
+      ![Predictions untuk 100 foto baru dengan CA 0,850](../assets/images/bab-46/06-uji-foto-baru.png)
       <figcaption>Gambar 46.6. Menebak foto baru</figcaption>
     </figure>
 
@@ -120,7 +120,7 @@ Sumber: Thung, G., dan Yang, M. *TrashNet*. [github.com/garythung/trashnet](http
 1. Hubungkan `Uji Foto Baru` ke **Confusion Matrix**, lalu klik **Select Misclassified**.
 
     <figure markdown="span">
-      [![Confusion Matrix 100 foto baru, 15 salah](../assets/images/bab-46/07-confusion-matrix.png)](../assets/images/bab-46/07-confusion-matrix.png)
+      ![Confusion Matrix 100 foto baru, 15 salah](../assets/images/bab-46/07-confusion-matrix.png)
       <figcaption>Gambar 46.7. Bahan yang tertukar</figcaption>
     </figure>
 
@@ -129,7 +129,7 @@ Sumber: Thung, G., dan Yang, M. *TrashNet*. [github.com/garythung/trashnet](http
 2. Hubungkan **Confusion Matrix** ke **Image Viewer** dan beri nama `Salah Tebak`.
 
     <figure markdown="span">
-      [![Image Viewer berisi 15 foto yang salah ditebak](../assets/images/bab-46/08-salah-tebak.png)](../assets/images/bab-46/08-salah-tebak.png)
+      ![Image Viewer berisi 15 foto yang salah ditebak](../assets/images/bab-46/08-salah-tebak.png)
       <figcaption>Gambar 46.8. Foto yang salah ditebak</figcaption>
     </figure>
 
@@ -150,7 +150,7 @@ Sumber: Thung, G., dan Yang, M. *TrashNet*. [github.com/garythung/trashnet](http
     ```
 
     <figure markdown="span">
-      [![Formula berisi Hasil dan Keputusan](../assets/images/bab-46/09-keputusan.png)](../assets/images/bab-46/09-keputusan.png)
+      ![Formula berisi Hasil dan Keputusan](../assets/images/bab-46/09-keputusan.png)
       <figcaption>Gambar 46.9. Aturan keputusan</figcaption>
     </figure>
 
@@ -159,7 +159,7 @@ Sumber: Thung, G., dan Yang, M. *TrashNet*. [github.com/garythung/trashnet](http
 3. Hubungkan `Keputusan` ke **Pivot Table** dan beri nama `Ringkasan`. Pilih `Keputusan` di **Rows** dan `Hasil` di **Columns**.
 
     <figure markdown="span">
-      [![Pivot Table keputusan dan hasil](../assets/images/bab-46/10-ringkasan.png)](../assets/images/bab-46/10-ringkasan.png)
+      ![Pivot Table keputusan dan hasil](../assets/images/bab-46/10-ringkasan.png)
       <figcaption>Gambar 46.10. Hasil aturan keputusan</figcaption>
     </figure>
 
@@ -168,7 +168,7 @@ Sumber: Thung, G., dan Yang, M. *TrashNet*. [github.com/garythung/trashnet](http
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir proyek](../assets/images/bab-46/11-kanvas-akhir.png)](../assets/images/bab-46/11-kanvas-akhir.png)
+  ![Kanvas akhir proyek](../assets/images/bab-46/11-kanvas-akhir.png)
   <figcaption>Gambar 46.11. Workflow akhir</figcaption>
 </figure>
 

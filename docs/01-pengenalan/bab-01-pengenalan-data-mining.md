@@ -134,7 +134,7 @@ Biasanya data mining dikerjakan dengan menulis kode. Di **Orange**, setiap langk
 Sebagian besar data di materi ini berbentuk tabel. Berikut data pasien jantung (**Heart Disease**) yang tersedia di Orange:
 
 <figure markdown="span">
-  [![Tabel data pasien jantung berisi kolom diameter narrowing, age, gender, chest pain, rest SBP, dan cholesterol](../assets/images/bab-01/01-data-table-jantung.png)](../assets/images/bab-01/01-data-table-jantung.png)
+  ![Tabel data pasien jantung berisi kolom diameter narrowing, age, gender, chest pain, rest SBP, dan cholesterol](../assets/images/bab-01/01-data-table-jantung.png)
   <figcaption>Gambar 1.1. Data 303 pasien di widget Data Table</figcaption>
 </figure>
 
@@ -190,7 +190,7 @@ Workflow berikut berisi tiga jenis masalah yang paling sering ditemui. Jika Oran
 1. Unduh [workflow contoh Bab 1](../assets/workflows/bab-01-tiga-jenis-masalah.ows){ download="bab-01-tiga-jenis-masalah.ows" }, lalu buka lewat **File > Open** di Orange.
 
     <figure markdown="span">
-      [![Workflow berisi tiga jalur: Regresi Harga Rumah, Klasifikasi Pohon, dan Clustering Kelompok](../assets/images/bab-01/02-workflow-contoh.png)](../assets/images/bab-01/02-workflow-contoh.png)
+      ![Workflow berisi tiga jalur: Regresi Harga Rumah, Klasifikasi Pohon, dan Clustering Kelompok](../assets/images/bab-01/02-workflow-contoh.png)
       <figcaption>Gambar 1.2. Tiga jenis masalah dalam satu workflow</figcaption>
     </figure>
 
@@ -199,7 +199,7 @@ Workflow berikut berisi tiga jenis masalah yang paling sering ditemui. Jika Oran
 2. **Regresi.** Klik dua kali **Regresi: Harga Rumah**. Setiap titik adalah satu wilayah di Boston.
 
     <figure markdown="span">
-      [![Scatter Plot jumlah kamar terhadap harga rumah dengan garis regresi naik dan r = 0.70](../assets/images/bab-01/03-regresi-harga-rumah.png)](../assets/images/bab-01/03-regresi-harga-rumah.png)
+      ![Scatter Plot jumlah kamar terhadap harga rumah dengan garis regresi naik dan r = 0.70](../assets/images/bab-01/03-regresi-harga-rumah.png)
       <figcaption>Gambar 1.3. Regresi: memperkirakan harga dari rata-rata jumlah kamar</figcaption>
     </figure>
 
@@ -212,7 +212,7 @@ Workflow berikut berisi tiga jenis masalah yang paling sering ditemui. Jika Oran
 3. **Klasifikasi.** Klik dua kali **Klasifikasi: Pohon**. Model ini menebak spesies bunga iris dari ukuran mahkotanya.
 
     <figure markdown="span">
-      [![Pohon keputusan dengan percabangan petal length dan petal width menuju tiga spesies iris](../assets/images/bab-01/04-klasifikasi-pohon.png)](../assets/images/bab-01/04-klasifikasi-pohon.png)
+      ![Pohon keputusan dengan percabangan petal length dan petal width menuju tiga spesies iris](../assets/images/bab-01/04-klasifikasi-pohon.png)
       <figcaption>Gambar 1.4. Klasifikasi: menebak spesies dengan pohon keputusan</figcaption>
     </figure>
 
@@ -226,7 +226,7 @@ Workflow berikut berisi tiga jenis masalah yang paling sering ditemui. Jika Oran
 4. **Clustering.** Klik dua kali **Clustering: Kelompok**. Kali ini komputer **tidak diberi tahu** spesiesnya. Metode **k-Means** hanya diminta membagi bunga menjadi tiga kelompok berdasarkan keempat ukurannya.
 
     <figure markdown="span">
-      [![Scatter Plot bunga iris yang diwarnai menurut klaster C1, C2, dan C3](../assets/images/bab-01/05-clustering-kmeans.png)](../assets/images/bab-01/05-clustering-kmeans.png)
+      ![Scatter Plot bunga iris yang diwarnai menurut klaster C1, C2, dan C3](../assets/images/bab-01/05-clustering-kmeans.png)
       <figcaption>Gambar 1.5. Clustering: tiga kelompok yang ditemukan tanpa melihat spesies</figcaption>
     </figure>
 

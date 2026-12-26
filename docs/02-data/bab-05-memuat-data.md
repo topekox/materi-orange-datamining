@@ -65,7 +65,7 @@ Arti kolomnya:
 1. Tambahkan widget **File**, lalu klik dua kali untuk membukanya. Dataset Iris biasanya sudah terpilih.
 
     <figure markdown="span">
-      [![Jendela File memuat dataset Iris dengan lima kolom](../assets/images/bab-05/01-file-iris.png)](../assets/images/bab-05/01-file-iris.png)
+      ![Jendela File memuat dataset Iris dengan lima kolom](../assets/images/bab-05/01-file-iris.png)
       <figcaption>Gambar 5.1. Widget File dengan dataset Iris</figcaption>
     </figure>
 
@@ -87,7 +87,7 @@ Arti kolomnya:
 1. Masih di widget **File**, pilih **URL**. Ketik `https://datasets.biolab.si/core/iris.tab`, lalu tekan ++enter++.
 
     <figure markdown="span">
-      [![Widget File dengan pilihan URL aktif dan alamat iris.tab](../assets/images/bab-05/02-file-url.png)](../assets/images/bab-05/02-file-url.png)
+      ![Widget File dengan pilihan URL aktif dan alamat iris.tab](../assets/images/bab-05/02-file-url.png)
       <figcaption>Gambar 5.2. Memuat Iris dari alamat web</figcaption>
     </figure>
 
@@ -98,7 +98,7 @@ Arti kolomnya:
 1. Pilih **File**, klik **...**, lalu buka `penjualan-toko.csv`.
 
     <figure markdown="span">
-      [![Widget File memuat penjualan-toko.csv; berat_kg bertipe text dan kode_produk bertipe numeric](../assets/images/bab-05/03-csv-di-widget-file.png)](../assets/images/bab-05/03-csv-di-widget-file.png)
+      ![Widget File memuat penjualan-toko.csv; berat_kg bertipe text dan kode_produk bertipe numeric](../assets/images/bab-05/03-csv-di-widget-file.png)
       <figcaption>Gambar 5.3. CSV penjualan di File: berat_kg menjadi text, kode_produk menjadi numeric</figcaption>
     </figure>
 
@@ -114,7 +114,7 @@ Arti kolomnya:
 3. Coba juga mengubah peran kolom. Klik dua kali **feature** pada baris `kategori`, pilih **target**, lalu klik **Apply**.
 
     <figure markdown="span">
-      [![Baris kategori tercetak tebal dengan peran target dan tombol Apply aktif](../assets/images/bab-05/04-mengubah-peran.png)](../assets/images/bab-05/04-mengubah-peran.png)
+      ![Baris kategori tercetak tebal dengan peran target dan tombol Apply aktif](../assets/images/bab-05/04-mengubah-peran.png)
       <figcaption>Gambar 5.4. Mengubah peran kategori menjadi target</figcaption>
     </figure>
 
@@ -127,7 +127,7 @@ Arti kolomnya:
 1. Tambahkan widget **CSV File Import** dan buka jendelanya. Klik **...**, lalu pilih `penjualan-toko.csv`. Dialog **Import Options** terbuka.
 
     <figure markdown="span">
-      [![Dialog Import Options dengan pemisah Comma dan pratinjau dua kolom yang berantakan](../assets/images/bab-05/05-opsi-impor-awal.png)](../assets/images/bab-05/05-opsi-impor-awal.png)
+      ![Dialog Import Options dengan pemisah Comma dan pratinjau dua kolom yang berantakan](../assets/images/bab-05/05-opsi-impor-awal.png)
       <figcaption>Gambar 5.5. Pengaturan awal, kolom masih menyatu</figcaption>
     </figure>
 
@@ -140,7 +140,7 @@ Arti kolomnya:
 4. Klik kepala kolom **2** (`kode_produk`) di pratinjau, lalu ubah **Column type** menjadi **Text**. Ikon **S** muncul di kepala kolomnya.
 
     <figure markdown="span">
-      [![Dialog Import Options dengan pemisah Semicolon, desimal koma, dan kolom kode_produk bertipe Text](../assets/images/bab-05/06-opsi-impor-siap.png)](../assets/images/bab-05/06-opsi-impor-siap.png)
+      ![Dialog Import Options dengan pemisah Semicolon, desimal koma, dan kolom kode_produk bertipe Text](../assets/images/bab-05/06-opsi-impor-siap.png)
       <figcaption>Gambar 5.6. Pengaturan yang benar, delapan kolom terpisah</figcaption>
     </figure>
 
@@ -149,14 +149,14 @@ Arti kolomnya:
 5. Pastikan baris pertama berwarna abu-abu, artinya dipakai sebagai nama kolom. Klik **OK**.
 
     <figure markdown="span">
-      [![Widget CSV File Import menampilkan 12 rows, 6 features, 2 metas](../assets/images/bab-05/07-hasil-impor.png)](../assets/images/bab-05/07-hasil-impor.png)
+      ![Widget CSV File Import menampilkan 12 rows, 6 features, 2 metas](../assets/images/bab-05/07-hasil-impor.png)
       <figcaption>Gambar 5.7. Berkas berhasil diimpor</figcaption>
     </figure>
 
 6. Hubungkan **CSV File Import** ke **Data Table**, lalu buka tabelnya.
 
     <figure markdown="span">
-      [![Data Table berisi 12 baris penjualan dengan kode 00101 dan berat 0.9](../assets/images/bab-05/08-tabel-penjualan.png)](../assets/images/bab-05/08-tabel-penjualan.png)
+      ![Data Table berisi 12 baris penjualan dengan kode 00101 dan berat 0.9](../assets/images/bab-05/08-tabel-penjualan.png)
       <figcaption>Gambar 5.8. Kode dan berat terbaca dengan benar</figcaption>
     </figure>
 
@@ -169,7 +169,7 @@ Untuk memperbaiki pengaturan, klik **Import Options...** di widget. Berkas tidak
 1. Tambahkan widget **Datasets** dan buka jendelanya. Tunggu sampai daftarnya muncul. Daftar ini diambil dari internet, sehingga isinya bisa berubah.
 
     <figure markdown="span">
-      [![Daftar dataset daring beserta ukuran, jumlah baris, dan targetnya](../assets/images/bab-05/09-daftar-datasets.png)](../assets/images/bab-05/09-daftar-datasets.png)
+      ![Daftar dataset daring beserta ukuran, jumlah baris, dan targetnya](../assets/images/bab-05/09-daftar-datasets.png)
       <figcaption>Gambar 5.9. Daftar dataset di widget Datasets</figcaption>
     </figure>
 
@@ -178,14 +178,14 @@ Untuk memperbaiki pengaturan, klik **Import Options...** di widget. Berkas tidak
 3. Klik dua kali baris itu, atau tekan ++enter++, untuk mengunduhnya. Bulatan hijau di kiri menandakan dataset sudah tersimpan di komputer.
 
     <figure markdown="span">
-      [![Dataset Advertising dengan bulatan hijau dan deskripsinya](../assets/images/bab-05/10-dataset-terunduh.png)](../assets/images/bab-05/10-dataset-terunduh.png)
+      ![Dataset Advertising dengan bulatan hijau dan deskripsinya](../assets/images/bab-05/10-dataset-terunduh.png)
       <figcaption>Gambar 5.10. Advertising sudah terunduh</figcaption>
     </figure>
 
 4. Hubungkan **Datasets** ke **Data Table** baru, lalu buka tabelnya.
 
     <figure markdown="span">
-      [![Data Table berisi 200 baris data Advertising dengan target sales](../assets/images/bab-05/11-tabel-advertising.png)](../assets/images/bab-05/11-tabel-advertising.png)
+      ![Data Table berisi 200 baris data Advertising dengan target sales](../assets/images/bab-05/11-tabel-advertising.png)
       <figcaption>Gambar 5.11. Isi dataset Advertising</figcaption>
     </figure>
 
@@ -197,7 +197,7 @@ Untuk memperbaiki pengaturan, klik **Import Options...** di widget. Berkas tidak
 **SQL Table** mengambil data langsung dari server **PostgreSQL** atau **SQL Server**. Bagian ini hanya pengenalan. Anda boleh melewatinya jika tidak memakai basis data.
 
 <figure markdown="span">
-  [![Widget SQL Table dengan pesan Please install a backend to use this widget](../assets/images/bab-05/12-sql-table.png)](../assets/images/bab-05/12-sql-table.png)
+  ![Widget SQL Table dengan pesan Please install a backend to use this widget](../assets/images/bab-05/12-sql-table.png)
   <figcaption>Gambar 5.12. SQL Table sebelum modul basis data dipasang</figcaption>
 </figure>
 
@@ -220,7 +220,7 @@ Setelah modul terpasang, isiannya adalah:
 Workflow akhirnya terdiri dari tiga sumber data, masing-masing dengan tabelnya. Di sini **File** sudah dikembalikan ke `iris.tab`, dan tabelnya diberi nama supaya mudah dibedakan.
 
 <figure markdown="span">
-  [![Kanvas berisi File, CSV File Import, dan Datasets yang masing-masing terhubung ke Data Table](../assets/images/bab-05/13-kanvas-akhir.png)](../assets/images/bab-05/13-kanvas-akhir.png)
+  ![Kanvas berisi File, CSV File Import, dan Datasets yang masing-masing terhubung ke Data Table](../assets/images/bab-05/13-kanvas-akhir.png)
   <figcaption>Gambar 5.13. Workflow akhir dengan tiga sumber data</figcaption>
 </figure>
 

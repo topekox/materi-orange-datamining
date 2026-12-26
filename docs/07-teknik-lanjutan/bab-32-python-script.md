@@ -37,7 +37,7 @@ Bab ini memakai `heart_disease`, dataset bawaan Orange: 303 pasien dengan 13 fit
 1. Tambahkan **File** bernama `Jantung` dan pilih `heart_disease`. Tambahkan **Python Script** bernama `Lihat Data`, lalu buka.
 
     <figure markdown="span">
-      [![Widget Python Script dengan Library, Editor, dan Console](../assets/images/bab-32/01-python-script.png)](../assets/images/bab-32/01-python-script.png)
+      ![Widget Python Script dengan Library, Editor, dan Console](../assets/images/bab-32/01-python-script.png)
       <figcaption>Gambar 32.1. Bagian-bagian widget Python Script</figcaption>
     </figure>
 
@@ -57,7 +57,7 @@ Bab ini memakai `heart_disease`, dataset bawaan Orange: 303 pasien dengan 13 fit
     ```
 
     <figure markdown="span">
-      [![Skrip Lihat Data menampilkan 303 baris dan empat nama kolom](../assets/images/bab-32/02-lihat-data.png)](../assets/images/bab-32/02-lihat-data.png)
+      ![Skrip Lihat Data menampilkan 303 baris dan empat nama kolom](../assets/images/bab-32/02-lihat-data.png)
       <figcaption>Gambar 32.2. Mengenal data lewat skrip</figcaption>
     </figure>
 
@@ -79,7 +79,7 @@ Bab ini memakai `heart_disease`, dataset bawaan Orange: 303 pasien dengan 13 fit
     ```
 
     <figure markdown="span">
-      [![Skrip Pilih Baris: 91 dari 303 pasien berusia 60 ke atas](../assets/images/bab-32/03-pilih-baris.png)](../assets/images/bab-32/03-pilih-baris.png)
+      ![Skrip Pilih Baris: 91 dari 303 pasien berusia 60 ke atas](../assets/images/bab-32/03-pilih-baris.png)
       <figcaption>Gambar 32.3. Memilih baris dengan syarat</figcaption>
     </figure>
 
@@ -88,7 +88,7 @@ Bab ini memakai `heart_disease`, dataset bawaan Orange: 303 pasien dengan 13 fit
 2. Hubungkan `Pilih Baris` ke **Data Table**.
 
     <figure markdown="span">
-      [![Data Table berisi 91 pasien](../assets/images/bab-32/04-data-table.png)](../assets/images/bab-32/04-data-table.png)
+      ![Data Table berisi 91 pasien](../assets/images/bab-32/04-data-table.png)
       <figcaption>Gambar 32.4. Hasil skrip di Data Table</figcaption>
     </figure>
 
@@ -113,7 +113,7 @@ Detak jantung maksimum menurun seiring usia. Rumus perkiraan yang umum dipakai a
     ```
 
     <figure markdown="span">
-      [![Skrip Tambah Kolom dengan rata-rata 90,3](../assets/images/bab-32/05-tambah-kolom.png)](../assets/images/bab-32/05-tambah-kolom.png)
+      ![Skrip Tambah Kolom dengan rata-rata 90,3](../assets/images/bab-32/05-tambah-kolom.png)
       <figcaption>Gambar 32.5. Membuat kolom baru</figcaption>
     </figure>
 
@@ -122,7 +122,7 @@ Detak jantung maksimum menurun seiring usia. Rumus perkiraan yang umum dipakai a
 2. Hubungkan `Tambah Kolom` ke **Box Plot**. Pilih `persen HR` di **Variable** dan `diameter narrowing` di **Subgroups**.
 
     <figure markdown="span">
-      [![Box Plot persen HR: rata-rata 85,4 untuk kelas 1 dan 94,6 untuk kelas 0](../assets/images/bab-32/06-box-plot.png)](../assets/images/bab-32/06-box-plot.png)
+      ![Box Plot persen HR: rata-rata 85,4 untuk kelas 1 dan 94,6 untuk kelas 0](../assets/images/bab-32/06-box-plot.png)
       <figcaption>Gambar 32.6. Kolom baru menurut diagnosis</figcaption>
     </figure>
 
@@ -148,7 +148,7 @@ Detak jantung maksimum menurun seiring usia. Rumus perkiraan yang umum dipakai a
     ```
 
     <figure markdown="span">
-      [![Skrip Cari k dengan AUC tertinggi 0,703 pada k = 21](../assets/images/bab-32/07-cari-k.png)](../assets/images/bab-32/07-cari-k.png)
+      ![Skrip Cari k dengan AUC tertinggi 0,703 pada k = 21](../assets/images/bab-32/07-cari-k.png)
       <figcaption>Gambar 32.7. Mencoba beberapa nilai k</figcaption>
     </figure>
 
@@ -157,14 +157,14 @@ Detak jantung maksimum menurun seiring usia. Rumus perkiraan yang umum dipakai a
 2. Hubungkan `Jantung` dan `Cari k` ke **Test and Score**. Garis dari `Cari k` awalnya menghubungkan **Data** ke **Test Data**, jadi perlu diganti. Klik dua kali garis itu, klik **Clear All**, tarik garis dari **Learner** ke **Learner**, lalu klik **OK**.
 
     <figure markdown="span">
-      [![Edit Links: Learner terhubung ke Learner](../assets/images/bab-32/08-edit-links.png)](../assets/images/bab-32/08-edit-links.png)
+      ![Edit Links: Learner terhubung ke Learner](../assets/images/bab-32/08-edit-links.png)
       <figcaption>Gambar 32.8. Menghubungkan Learner ke Learner</figcaption>
     </figure>
 
 3. Buka **Test and Score**.
 
     <figure markdown="span">
-      [![Test and Score menilai knn dengan AUC 0,703](../assets/images/bab-32/09-test-and-score.png)](../assets/images/bab-32/09-test-and-score.png)
+      ![Test and Score menilai knn dengan AUC 0,703](../assets/images/bab-32/09-test-and-score.png)
       <figcaption>Gambar 32.9. Model dari skrip dinilai di Orange</figcaption>
     </figure>
 
@@ -173,7 +173,7 @@ Detak jantung maksimum menurun seiring usia. Rumus perkiraan yang umum dipakai a
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-32/10-kanvas-akhir.png)](../assets/images/bab-32/10-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-32/10-kanvas-akhir.png)
   <figcaption>Gambar 32.10. Workflow akhir</figcaption>
 </figure>
 

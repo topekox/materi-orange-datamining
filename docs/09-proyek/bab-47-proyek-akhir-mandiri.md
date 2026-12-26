@@ -80,7 +80,7 @@ Kerangka ini cocok untuk klasifikasi. Isinya langkah yang selalu muncul di proye
 1. Unduh kerangka di atas, lalu buka di Orange lewat **File > Open**. Kerangka ini memakai data `heart_disease` sebagai contoh, jadi semua widget langsung terisi.
 
     <figure markdown="span">
-      [![Kanvas kerangka proyek dalam empat tahap, dari Data sampai Baca Kesalahan](../assets/images/bab-47/01-kerangka.png)](../assets/images/bab-47/01-kerangka.png)
+      ![Kanvas kerangka proyek dalam empat tahap, dari Data sampai Baca Kesalahan](../assets/images/bab-47/01-kerangka.png)
       <figcaption>Gambar 47.1. Kerangka workflow proyek akhir</figcaption>
     </figure>
 

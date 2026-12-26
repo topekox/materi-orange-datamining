@@ -49,7 +49,7 @@ Bab ini memakai data simulasi yang dibuat untuk materi ini:
 2. Hubungkan `Data Kedai` dan `Menu Baru` ke **Concatenate**, lalu buka jendelanya.
 
     <figure markdown="span">
-      [![Concatenate: dua tabel masuk, 12 dan 4 baris, keluar 16 baris](../assets/images/bab-19/01-concatenate.png)](../assets/images/bab-19/01-concatenate.png)
+      ![Concatenate: dua tabel masuk, 12 dan 4 baris, keluar 16 baris](../assets/images/bab-19/01-concatenate.png)
       <figcaption>Gambar 19.1. Menumpuk dua tabel</figcaption>
     </figure>
 
@@ -60,7 +60,7 @@ Bab ini memakai data simulasi yang dibuat untuk materi ini:
 1. Hubungkan **Concatenate** ke **Merge Data**, lalu hubungkan `Harga Menu` ke **Merge Data**. Buka jendelanya.
 
     <figure markdown="span">
-      [![Merge Data: Append columns from Extra data dengan menu cocok dengan menu](../assets/images/bab-19/02-merge.png)](../assets/images/bab-19/02-merge.png)
+      ![Merge Data: Append columns from Extra data dengan menu cocok dengan menu](../assets/images/bab-19/02-merge.png)
       <figcaption>Gambar 19.2. Mencocokkan baris lewat kolom menu</figcaption>
     </figure>
 
@@ -69,7 +69,7 @@ Bab ini memakai data simulasi yang dibuat untuk materi ini:
 2. Hubungkan **Merge Data** ke **Data Table** bernama `Menu dan Harga`.
 
     <figure markdown="span">
-      [![Data Table: 16 menu dengan penjualan bulanan dan harga; harga Kentang kosong bertanda tanya](../assets/images/bab-19/03-menu-harga.png)](../assets/images/bab-19/03-menu-harga.png)
+      ![Data Table: 16 menu dengan penjualan bulanan dan harga; harga Kentang kosong bertanda tanya](../assets/images/bab-19/03-menu-harga.png)
       <figcaption>Gambar 19.3. Harga sudah menempel pada setiap menu</figcaption>
     </figure>
 
@@ -84,7 +84,7 @@ Bab ini memakai data simulasi yang dibuat untuk materi ini:
 3. Klik baris `Jan`, tahan **Shift**, lalu klik baris `Des`. Centang **Sum** dan hapus centang **Mean**.
 
     <figure markdown="span">
-      [![Group by dikelompokkan menurut kategori dengan Sum untuk setiap bulan](../assets/images/bab-19/04-group-by.png)](../assets/images/bab-19/04-group-by.png)
+      ![Group by dikelompokkan menurut kategori dengan Sum untuk setiap bulan](../assets/images/bab-19/04-group-by.png)
       <figcaption>Gambar 19.4. Memilih ringkasan untuk setiap kolom</figcaption>
     </figure>
 
@@ -93,7 +93,7 @@ Bab ini memakai data simulasi yang dibuat untuk materi ini:
 4. Hubungkan **Group by** ke **Data Table** bernama `Per Kategori`.
 
     <figure markdown="span">
-      [![Data Table berisi tiga kategori dengan jumlah porsi per bulan dan rata-rata harga](../assets/images/bab-19/05-per-kategori.png)](../assets/images/bab-19/05-per-kategori.png)
+      ![Data Table berisi tiga kategori dengan jumlah porsi per bulan dan rata-rata harga](../assets/images/bab-19/05-per-kategori.png)
       <figcaption>Gambar 19.5. Total porsi per kategori</figcaption>
     </figure>
 
@@ -104,14 +104,14 @@ Bab ini memakai data simulasi yang dibuat untuk materi ini:
 1. Hubungkan `Data Kedai` ke **Melt**. Pastikan **Unique Row Identifier** adalah `menu`. Di **Item** ketik `bulan`, dan di **Value** ketik `porsi`.
 
     <figure markdown="span">
-      [![Melt: menu sebagai pengenal, nama fitur baru bulan dan porsi](../assets/images/bab-19/06-melt.png)](../assets/images/bab-19/06-melt.png)
+      ![Melt: menu sebagai pengenal, nama fitur baru bulan dan porsi](../assets/images/bab-19/06-melt.png)
       <figcaption>Gambar 19.6. Mengatur Melt</figcaption>
     </figure>
 
 2. Hubungkan **Melt** ke **Data Table** bernama `Format Panjang`.
 
     <figure markdown="span">
-      [![Data Table format panjang berisi 144 baris dengan kolom porsi, menu, dan bulan](../assets/images/bab-19/07-format-panjang.png)](../assets/images/bab-19/07-format-panjang.png)
+      ![Data Table format panjang berisi 144 baris dengan kolom porsi, menu, dan bulan](../assets/images/bab-19/07-format-panjang.png)
       <figcaption>Gambar 19.7. Format panjang: satu angka per baris</figcaption>
     </figure>
 
@@ -122,7 +122,7 @@ Bab ini memakai data simulasi yang dibuat untuk materi ini:
 1. Hubungkan **Melt** ke **Pivot Table**. Pilih `menu` di **Rows**, `bulan` di **Columns**, dan `porsi` di **Values**. Di **Aggregations**, centang **Sum** dan hapus centang **Count**.
 
     <figure markdown="span">
-      [![Pivot Table: menu sebagai baris, bulan sebagai kolom, dan Sum dari porsi](../assets/images/bab-19/08-pivot.png)](../assets/images/bab-19/08-pivot.png)
+      ![Pivot Table: menu sebagai baris, bulan sebagai kolom, dan Sum dari porsi](../assets/images/bab-19/08-pivot.png)
       <figcaption>Gambar 19.8. Kembali ke format lebar, lengkap dengan total</figcaption>
     </figure>
 
@@ -133,7 +133,7 @@ Bab ini memakai data simulasi yang dibuat untuk materi ini:
 1. Hubungkan `Data Kedai` ke **Select Columns**. Pindahkan `kategori` ke **Ignored** dengan tombol `<`, atau seret.
 
     <figure markdown="span">
-      [![Select Columns: kategori dipindahkan ke Ignored](../assets/images/bab-19/09-select-columns.png)](../assets/images/bab-19/09-select-columns.png)
+      ![Select Columns: kategori dipindahkan ke Ignored](../assets/images/bab-19/09-select-columns.png)
       <figcaption>Gambar 19.9. Membuang kolom kategori</figcaption>
     </figure>
 
@@ -142,14 +142,14 @@ Bab ini memakai data simulasi yang dibuat untuk materi ini:
 2. Hubungkan **Select Columns** ke **Transpose**. Pilih **From column** dan pastikan isinya `menu`.
 
     <figure markdown="span">
-      [![Transpose dengan nama kolom diambil dari menu](../assets/images/bab-19/10-transpose.png)](../assets/images/bab-19/10-transpose.png)
+      ![Transpose dengan nama kolom diambil dari menu](../assets/images/bab-19/10-transpose.png)
       <figcaption>Gambar 19.10. Mengatur Transpose</figcaption>
     </figure>
 
 3. Hubungkan **Transpose** ke **Data Table** bernama `Per Bulan`.
 
     <figure markdown="span">
-      [![Data Table setelah dibalik: baris berisi bulan dan kolom berisi menu](../assets/images/bab-19/11-per-bulan.png)](../assets/images/bab-19/11-per-bulan.png)
+      ![Data Table setelah dibalik: baris berisi bulan dan kolom berisi menu](../assets/images/bab-19/11-per-bulan.png)
       <figcaption>Gambar 19.11. Baris dan kolom sudah bertukar</figcaption>
     </figure>
 
@@ -158,7 +158,7 @@ Bab ini memakai data simulasi yang dibuat untuk materi ini:
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir berisi alur Melt dan Pivot Table, Select Columns dan Transpose, serta Concatenate, Merge Data, dan Group by](../assets/images/bab-19/12-kanvas-akhir.png)](../assets/images/bab-19/12-kanvas-akhir.png)
+  ![Kanvas akhir berisi alur Melt dan Pivot Table, Select Columns dan Transpose, serta Concatenate, Merge Data, dan Group by](../assets/images/bab-19/12-kanvas-akhir.png)
   <figcaption>Gambar 19.12. Workflow akhir</figcaption>
 </figure>
 

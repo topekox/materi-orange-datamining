@@ -53,7 +53,7 @@ Bab ini memakai **Penjualan kedai**, data simulasi yang dibuat untuk materi ini.
 1. Tambahkan widget **File** dan ganti namanya menjadi `Data Kedai`. Klik **...**, lalu buka `penjualan-kedai.csv`.
 
     <figure markdown="span">
-      [![Widget File memuat penjualan-kedai.csv: 12 instances, kategori bertipe categorical, dan bulan bertipe numeric](../assets/images/bab-11/01-widget-file.png)](../assets/images/bab-11/01-widget-file.png)
+      ![Widget File memuat penjualan-kedai.csv: 12 instances, kategori bertipe categorical, dan bulan bertipe numeric](../assets/images/bab-11/01-widget-file.png)
       <figcaption>Gambar 11.1. Data penjualan kedai di widget File</figcaption>
     </figure>
 
@@ -64,7 +64,7 @@ Bab ini memakai **Penjualan kedai**, data simulasi yang dibuat untuk materi ini.
 1. Hubungkan **Data Kedai** ke **Bar Plot** dan buka jendelanya. Pilih `Agu` di **Values** dan `menu` di **Annotations**.
 
     <figure markdown="span">
-      [![Bar Plot penjualan Agustus untuk 12 menu; Es Kopi tertinggi dan Jahe terendah](../assets/images/bab-11/02-bar-agustus.png)](../assets/images/bab-11/02-bar-agustus.png)
+      ![Bar Plot penjualan Agustus untuk 12 menu; Es Kopi tertinggi dan Jahe terendah](../assets/images/bab-11/02-bar-agustus.png)
       <figcaption>Gambar 11.2. Penjualan setiap menu pada bulan Agustus</figcaption>
     </figure>
 
@@ -73,7 +73,7 @@ Bab ini memakai **Penjualan kedai**, data simulasi yang dibuat untuk materi ini.
 2. Ubah **Color** menjadi `kategori`.
 
     <figure markdown="span">
-      [![Bar Plot penjualan Agustus dengan warna menurut kategori; minuman dingin berwarna merah](../assets/images/bab-11/03-bar-kategori.png)](../assets/images/bab-11/03-bar-kategori.png)
+      ![Bar Plot penjualan Agustus dengan warna menurut kategori; minuman dingin berwarna merah](../assets/images/bab-11/03-bar-kategori.png)
       <figcaption>Gambar 11.3. Batang diwarnai menurut kategori</figcaption>
     </figure>
 
@@ -87,7 +87,7 @@ Bab ini memakai **Penjualan kedai**, data simulasi yang dibuat untuk materi ini.
 1. Hubungkan **Data Kedai** ke **Line Plot** dan buka jendelanya.
 
     <figure markdown="span">
-      [![Line Plot dengan Range dan Mean: garis rata-rata cukup datar di tengah area abu-abu yang lebar](../assets/images/bab-11/04-line-awal.png)](../assets/images/bab-11/04-line-awal.png)
+      ![Line Plot dengan Range dan Mean: garis rata-rata cukup datar di tengah area abu-abu yang lebar](../assets/images/bab-11/04-line-awal.png)
       <figcaption>Gambar 11.4. Rata-rata dan rentang semua menu</figcaption>
     </figure>
 
@@ -96,7 +96,7 @@ Bab ini memakai **Penjualan kedai**, data simulasi yang dibuat untuk materi ini.
 2. Hapus centang **Range** dan **Mean**, lalu centang **Lines**. Seret kursor memotong garis paling atas di bulan Agustus.
 
     <figure markdown="span">
-      [![Line Plot dengan Lines; garis Es Kopi terpilih dan tampak lebih tebal, puncaknya pada bulan Agustus](../assets/images/bab-11/05-line-pilih.png)](../assets/images/bab-11/05-line-pilih.png)
+      ![Line Plot dengan Lines; garis Es Kopi terpilih dan tampak lebih tebal, puncaknya pada bulan Agustus](../assets/images/bab-11/05-line-pilih.png)
       <figcaption>Gambar 11.5. Satu garis untuk setiap menu, dengan Es Kopi terpilih</figcaption>
     </figure>
 
@@ -105,7 +105,7 @@ Bab ini memakai **Penjualan kedai**, data simulasi yang dibuat untuk materi ini.
 3. Hapus centang **Lines**, centang **Mean**, lalu pilih `kategori` di **Group by**.
 
     <figure markdown="span">
-      [![Line Plot rata-rata per kategori: minuman dingin memuncak di Agustus, minuman hangat turun di tengah tahun, makanan naik perlahan](../assets/images/bab-11/06-line-kategori.png)](../assets/images/bab-11/06-line-kategori.png)
+      ![Line Plot rata-rata per kategori: minuman dingin memuncak di Agustus, minuman hangat turun di tengah tahun, makanan naik perlahan](../assets/images/bab-11/06-line-kategori.png)
       <figcaption>Gambar 11.6. Tren rata-rata setiap kategori</figcaption>
     </figure>
 
@@ -118,7 +118,7 @@ Bab ini memakai **Penjualan kedai**, data simulasi yang dibuat untuk materi ini.
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas: Data Kedai terhubung ke Bar Plot dan Line Plot](../assets/images/bab-11/07-kanvas-akhir.png)](../assets/images/bab-11/07-kanvas-akhir.png)
+  ![Kanvas: Data Kedai terhubung ke Bar Plot dan Line Plot](../assets/images/bab-11/07-kanvas-akhir.png)
   <figcaption>Gambar 11.7. Workflow akhir</figcaption>
 </figure>
 

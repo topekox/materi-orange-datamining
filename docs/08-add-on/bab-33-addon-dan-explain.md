@@ -48,7 +48,7 @@ Anda membutuhkan koneksi internet.
 1. Pilih menu **Options > Add-ons...**. Tunggu daftarnya muncul, lalu centang **Explain**. Kolom **Action** berubah menjadi **Install**.
 
     <figure markdown="span">
-      [![Dialog Installer dengan add-on Explain tercentang dan Action Install](../assets/images/bab-33/01-dialog-add-ons.png)](../assets/images/bab-33/01-dialog-add-ons.png)
+      ![Dialog Installer dengan add-on Explain tercentang dan Action Install](../assets/images/bab-33/01-dialog-add-ons.png)
       <figcaption>Gambar 33.1. Memilih add-on Explain</figcaption>
     </figure>
 
@@ -59,7 +59,7 @@ Anda membutuhkan koneksi internet.
 3. Periksa toolbox. Sekarang ada kategori **Explain** berisi lima widget.
 
     <figure markdown="span">
-      [![Kategori Explain di toolbox berisi lima widget](../assets/images/bab-33/02-kategori-explain.png)](../assets/images/bab-33/02-kategori-explain.png)
+      ![Kategori Explain di toolbox berisi lima widget](../assets/images/bab-33/02-kategori-explain.png)
       <figcaption>Gambar 33.2. Kategori baru di toolbox</figcaption>
     </figure>
 
@@ -72,7 +72,7 @@ Anda membutuhkan koneksi internet.
 2. Hubungkan `Jantung` dan **Random Forest** ke **Feature Importance**. Isi **Top features** dengan `7`.
 
     <figure markdown="span">
-      [![Feature Importance: thal, major vessels colored, dan chest pain paling penting](../assets/images/bab-33/03-feature-importance.png)](../assets/images/bab-33/03-feature-importance.png)
+      ![Feature Importance: thal, major vessels colored, dan chest pain paling penting](../assets/images/bab-33/03-feature-importance.png)
       <figcaption>Gambar 33.3. Fitur yang paling diandalkan model</figcaption>
     </figure>
 
@@ -83,7 +83,7 @@ Anda membutuhkan koneksi internet.
 1. Hubungkan `Jantung` dan **Random Forest** ke **Explain Model**. Pilih `1` di **Target class** dan isi **Top features** dengan `7`.
 
     <figure markdown="span">
-      [![Explain Model: sebaran nilai SHAP tujuh fitur teratas untuk kelas 1](../assets/images/bab-33/04-explain-model.png)](../assets/images/bab-33/04-explain-model.png)
+      ![Explain Model: sebaran nilai SHAP tujuh fitur teratas untuk kelas 1](../assets/images/bab-33/04-explain-model.png)
       <figcaption>Gambar 33.4. Arah pengaruh setiap fitur</figcaption>
     </figure>
 
@@ -99,7 +99,7 @@ Anda membutuhkan koneksi internet.
 1. Hubungkan `Jantung` dan **Random Forest** ke **ICE**. Pilih `1` di **Target class** dan `age` di **Feature**.
 
     <figure markdown="span">
-      [![ICE untuk age: rata-rata peluang naik di sekitar usia 55 sampai 60](../assets/images/bab-33/05-ice.png)](../assets/images/bab-33/05-ice.png)
+      ![ICE untuk age: rata-rata peluang naik di sekitar usia 55 sampai 60](../assets/images/bab-33/05-ice.png)
       <figcaption>Gambar 33.5. Pengaruh usia pada tebakan</figcaption>
     </figure>
 
@@ -110,14 +110,14 @@ Anda membutuhkan koneksi internet.
 1. Hubungkan `Jantung` ke **Data Table** bernama `Pilih Pasien`. Klik baris ke-2: laki-laki 67 tahun yang memang mengalami penyempitan.
 
     <figure markdown="span">
-      [![Data Table dengan pasien baris kedua terpilih](../assets/images/bab-33/06-pilih-pasien.png)](../assets/images/bab-33/06-pilih-pasien.png)
+      ![Data Table dengan pasien baris kedua terpilih](../assets/images/bab-33/06-pilih-pasien.png)
       <figcaption>Gambar 33.6. Memilih satu pasien</figcaption>
     </figure>
 
 2. Hubungkan **Random Forest**, `Jantung`, dan `Pilih Pasien` ke **Explain Prediction**. `Jantung` harus masuk ke **Background Data** dan `Pilih Pasien` ke **Data**. Pilih `1` di **Target class**.
 
     <figure markdown="span">
-      [![Explain Prediction: tebakan 0,96 dari nilai dasar 0,49](../assets/images/bab-33/07-explain-prediction.png)](../assets/images/bab-33/07-explain-prediction.png)
+      ![Explain Prediction: tebakan 0,96 dari nilai dasar 0,49](../assets/images/bab-33/07-explain-prediction.png)
       <figcaption>Gambar 33.7. Alasan di balik satu tebakan</figcaption>
     </figure>
 
@@ -130,7 +130,7 @@ Anda membutuhkan koneksi internet.
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-33/08-kanvas-akhir.png)](../assets/images/bab-33/08-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-33/08-kanvas-akhir.png)
   <figcaption>Gambar 33.8. Workflow akhir</figcaption>
 </figure>
 
@@ -191,7 +191,7 @@ Untuk mencocokkan hasil, buka berkas workflow berikut di Orange lewat **File > O
 Jika add-on belum terpasang, Orange menampilkan pesan ini. Klik **Install add-ons** untuk memasangnya, lalu buka ulang Orange dan berkasnya.
 
 <figure markdown="span">
-  [![Pesan bahwa workflow membutuhkan paket Orange3-Explain](../assets/images/bab-33/09-tanpa-add-on.png)](../assets/images/bab-33/09-tanpa-add-on.png)
+  ![Pesan bahwa workflow membutuhkan paket Orange3-Explain](../assets/images/bab-33/09-tanpa-add-on.png)
   <figcaption>Gambar 33.9. Pesan saat add-on belum terpasang</figcaption>
 </figure>
 

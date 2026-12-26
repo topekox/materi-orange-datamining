@@ -45,14 +45,14 @@ Ada dua jenis peta di bab ini. **Geo Map** menggambar satu titik untuk setiap ba
 2. Tambahkan widget **Datasets** dan beri nama `Iklim Asia`. Cari `Temperature and Precipitation in Asia`, lalu klik dua kali barisnya.
 
     <figure markdown="span">
-      [![Widget Datasets dengan data iklim Asia terpilih](../assets/images/bab-38/01-iklim-asia.png)](../assets/images/bab-38/01-iklim-asia.png)
+      ![Widget Datasets dengan data iklim Asia terpilih](../assets/images/bab-38/01-iklim-asia.png)
       <figcaption>Gambar 38.1. Memilih data kota</figcaption>
     </figure>
 
 3. Hubungkan `Iklim Asia` ke **Geo Map**. Pilih `T-Jan` di **Color**.
 
     <figure markdown="span">
-      [![Geo Map: suhu Januari di 36 kota, biru dingin dan kuning panas](../assets/images/bab-38/02-geo-map.png)](../assets/images/bab-38/02-geo-map.png)
+      ![Geo Map: suhu Januari di 36 kota, biru dingin dan kuning panas](../assets/images/bab-38/02-geo-map.png)
       <figcaption>Gambar 38.2. Suhu bulan Januari di kota-kota Asia</figcaption>
     </figure>
 
@@ -65,7 +65,7 @@ Ada dua jenis peta di bab ini. **Geo Map** menggambar satu titik untuk setiap ba
 1. Tambahkan **Datasets** kedua dan beri nama `Negara`. Cari `HDI`, lalu klik dua kali baris **HDI**.
 
     <figure markdown="span">
-      [![Widget Datasets dengan HDI terpilih](../assets/images/bab-38/03-hdi.png)](../assets/images/bab-38/03-hdi.png)
+      ![Widget Datasets dengan HDI terpilih](../assets/images/bab-38/03-hdi.png)
       <figcaption>Gambar 38.3. Memilih data negara</figcaption>
     </figure>
 
@@ -74,7 +74,7 @@ Ada dua jenis peta di bab ini. **Geo Map** menggambar satu titik untuk setiap ba
 2. Hubungkan `Negara` ke **Geo Coordinates**. Pilih `Country` di **Region identifier** dan **Country name** di **Region type**.
 
     <figure markdown="span">
-      [![Geo Coordinates mengenali kolom Country sebagai nama negara](../assets/images/bab-38/04-geo-coordinates.png)](../assets/images/bab-38/04-geo-coordinates.png)
+      ![Geo Coordinates mengenali kolom Country sebagai nama negara](../assets/images/bab-38/04-geo-coordinates.png)
       <figcaption>Gambar 38.4. Mencari koordinat dari nama negara</figcaption>
     </figure>
 
@@ -83,7 +83,7 @@ Ada dua jenis peta di bab ini. **Geo Map** menggambar satu titik untuk setiap ba
 3. Hubungkan **Geo Coordinates** ke **Choropleth Map**. Pilih `HDI` di **Values** dan **Mean** di **Show**.
 
     <figure markdown="span">
-      [![Choropleth Map yang diwarnai menurut HDI](../assets/images/bab-38/05-choropleth.png)](../assets/images/bab-38/05-choropleth.png)
+      ![Choropleth Map yang diwarnai menurut HDI](../assets/images/bab-38/05-choropleth.png)
       <figcaption>Gambar 38.5. HDI per negara</figcaption>
     </figure>
 
@@ -94,7 +94,7 @@ Ada dua jenis peta di bab ini. **Geo Map** menggambar satu titik untuk setiap ba
 1. Tambahkan **Network File**. Di daftar **Load network from file**, pilih **Browse documentation networks...**, lalu buka `davis.net`.
 
     <figure markdown="span">
-      [![Network File memuat davis.net: 32 simpul dan 93 garis](../assets/images/bab-38/06-network-file.png)](../assets/images/bab-38/06-network-file.png)
+      ![Network File memuat davis.net: 32 simpul dan 93 garis](../assets/images/bab-38/06-network-file.png)
       <figcaption>Gambar 38.6. Memuat jaringan contoh</figcaption>
     </figure>
 
@@ -103,7 +103,7 @@ Ada dua jenis peta di bab ini. **Geo Map** menggambar satu titik untuk setiap ba
 2. Hubungkan **Network File** ke **Network Explorer**. Pilih `role` di **Color** dan `name` di **Label**.
 
     <figure markdown="span">
-      [![Network Explorer: orang berwarna merah dan acara berwarna biru](../assets/images/bab-38/07-network-explorer.png)](../assets/images/bab-38/07-network-explorer.png)
+      ![Network Explorer: orang berwarna merah dan acara berwarna biru](../assets/images/bab-38/07-network-explorer.png)
       <figcaption>Gambar 38.7. Siapa menghadiri acara apa</figcaption>
     </figure>
 
@@ -114,7 +114,7 @@ Ada dua jenis peta di bab ini. **Geo Map** menggambar satu titik untuk setiap ba
 1. Hubungkan **Network File** ke **Network Analysis**. Di tab **Graph-level indices**, centang **Density**.
 
     <figure markdown="span">
-      [![Network Analysis tab Graph-level indices](../assets/images/bab-38/08-network-analysis.png)](../assets/images/bab-38/08-network-analysis.png)
+      ![Network Analysis tab Graph-level indices](../assets/images/bab-38/08-network-analysis.png)
       <figcaption>Gambar 38.8. Ukuran seluruh jaringan</figcaption>
     </figure>
 
@@ -123,7 +123,7 @@ Ada dua jenis peta di bab ini. **Geo Map** menggambar satu titik untuk setiap ba
 2. Buka tab **Node-level indices**, lalu centang **Degree**.
 
     <figure markdown="span">
-      [![Network Analysis tab Node-level indices dengan Degree tercentang](../assets/images/bab-38/09-node-level.png)](../assets/images/bab-38/09-node-level.png)
+      ![Network Analysis tab Node-level indices dengan Degree tercentang](../assets/images/bab-38/09-node-level.png)
       <figcaption>Gambar 38.9. Ukuran setiap simpul</figcaption>
     </figure>
 
@@ -132,7 +132,7 @@ Ada dua jenis peta di bab ini. **Geo Map** menggambar satu titik untuk setiap ba
 3. Hubungkan **Network Analysis** ke **Data Table** dan beri nama `Derajat`. Klik judul kolom **Degree** sampai urutannya dari besar ke kecil.
 
     <figure markdown="span">
-      [![Data Table terurut menurut Degree: E8 tertinggi dengan 14](../assets/images/bab-38/10-derajat.png)](../assets/images/bab-38/10-derajat.png)
+      ![Data Table terurut menurut Degree: E8 tertinggi dengan 14](../assets/images/bab-38/10-derajat.png)
       <figcaption>Gambar 38.10. Simpul dengan hubungan terbanyak</figcaption>
     </figure>
 
@@ -141,21 +141,21 @@ Ada dua jenis peta di bab ini. **Geo Map** menggambar satu titik untuk setiap ba
 4. Hubungkan **Network Analysis** ke **Network Clustering**. Centang **Replicable clustering** supaya hasilnya selalu sama.
 
     <figure markdown="span">
-      [![Network Clustering dengan Replicable clustering tercentang](../assets/images/bab-38/11-network-clustering.png)](../assets/images/bab-38/11-network-clustering.png)
+      ![Network Clustering dengan Replicable clustering tercentang](../assets/images/bab-38/11-network-clustering.png)
       <figcaption>Gambar 38.11. Mencari kelompok</figcaption>
     </figure>
 
 5. Hubungkan **Network Clustering** ke **Network Explorer** baru dan beri nama `Kelompok`. Pilih `Cluster` di **Color**, `name` di **Label**, dan `Degree` di **Size**.
 
     <figure markdown="span">
-      [![Network Explorer berwarna menurut klaster dan berukuran menurut Degree](../assets/images/bab-38/12-kelompok.png)](../assets/images/bab-38/12-kelompok.png)
+      ![Network Explorer berwarna menurut klaster dan berukuran menurut Degree](../assets/images/bab-38/12-kelompok.png)
       <figcaption>Gambar 38.12. Dua kelompok pertemanan</figcaption>
     </figure>
 
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-38/13-kanvas-akhir.png)](../assets/images/bab-38/13-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-38/13-kanvas-akhir.png)
   <figcaption>Gambar 38.13. Workflow akhir</figcaption>
 </figure>
 

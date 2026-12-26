@@ -57,14 +57,14 @@ Bagian C dan D memakai **Iris**, yang sudah Anda kenal sejak Bab 3.
 1. Tambahkan widget **File** dan ganti namanya menjadi `Data Rumah`. Pilih `housing.tab`.
 
     <figure markdown="span">
-      [![Widget File memuat housing.tab: 506 instances, 13 features, dan target numerik MEDV](../assets/images/bab-12/01-widget-file.png)](../assets/images/bab-12/01-widget-file.png)
+      ![Widget File memuat housing.tab: 506 instances, 13 features, dan target numerik MEDV](../assets/images/bab-12/01-widget-file.png)
       <figcaption>Gambar 12.1. Dataset Housing di widget File</figcaption>
     </figure>
 
 2. Hubungkan **Data Rumah** ke **Correlations** dan buka jendelanya. Pastikan pilihan di bawah **Pearson correlation** adalah `MEDV`.
 
     <figure markdown="span">
-      [![Correlations untuk MEDV: LSTAT -0.738 di urutan pertama dan RM +0.695 di urutan kedua](../assets/images/bab-12/02-korelasi.png)](../assets/images/bab-12/02-korelasi.png)
+      ![Correlations untuk MEDV: LSTAT -0.738 di urutan pertama dan RM +0.695 di urutan kedua](../assets/images/bab-12/02-korelasi.png)
       <figcaption>Gambar 12.2. Kolom yang paling berkorelasi dengan MEDV</figcaption>
     </figure>
 
@@ -81,7 +81,7 @@ Bagian C dan D memakai **Iris**, yang sudah Anda kenal sejak Bab 3.
 3. Pilih baris `LSTAT : MEDV` di **Correlations**. Di **Scatter Plot**, ubah **Color** menjadi **(Same color)**, lalu gulir panel kiri ke bawah dan centang **Show regression line**.
 
     <figure markdown="span">
-      [![Scatter Plot LSTAT dan MEDV dengan garis regresi menurun, r = -0.74](../assets/images/bab-12/03-scatter-lstat.png)](../assets/images/bab-12/03-scatter-lstat.png)
+      ![Scatter Plot LSTAT dan MEDV dengan garis regresi menurun, r = -0.74](../assets/images/bab-12/03-scatter-lstat.png)
       <figcaption>Gambar 12.3. Harga rumah turun saat LSTAT naik</figcaption>
     </figure>
 
@@ -90,7 +90,7 @@ Bagian C dan D memakai **Iris**, yang sudah Anda kenal sejak Bab 3.
 4. Pilih baris `MEDV : RM` di **Correlations**.
 
     <figure markdown="span">
-      [![Scatter Plot MEDV dan RM dengan garis regresi menaik, r = 0.70](../assets/images/bab-12/04-scatter-rm.png)](../assets/images/bab-12/04-scatter-rm.png)
+      ![Scatter Plot MEDV dan RM dengan garis regresi menaik, r = 0.70](../assets/images/bab-12/04-scatter-rm.png)
       <figcaption>Gambar 12.4. Rumah dengan lebih banyak kamar cenderung lebih mahal</figcaption>
     </figure>
 
@@ -101,7 +101,7 @@ Bagian C dan D memakai **Iris**, yang sudah Anda kenal sejak Bab 3.
 1. Tambahkan **File** kedua bernama `Data Iris` dan pilih `iris.tab`. Hubungkan ke **Scatter Plot** baru bernama `Scatter Plot Iris`. Pilih `petal length` di **Axis x**, `sepal width` di **Axis y**, dan **(Same color)** di **Color**. Centang **Show regression line**.
 
     <figure markdown="span">
-      [![Scatter Plot petal length dan sepal width tanpa warna, dengan garis regresi menurun, r = -0.42](../assets/images/bab-12/05-iris-gabungan.png)](../assets/images/bab-12/05-iris-gabungan.png)
+      ![Scatter Plot petal length dan sepal width tanpa warna, dengan garis regresi menurun, r = -0.42](../assets/images/bab-12/05-iris-gabungan.png)
       <figcaption>Gambar 12.5. Semua bunga digabung: hubungannya tampak negatif</figcaption>
     </figure>
 
@@ -110,7 +110,7 @@ Bagian C dan D memakai **Iris**, yang sudah Anda kenal sejak Bab 3.
 2. Ubah **Color** menjadi `iris`.
 
     <figure markdown="span">
-      [![Scatter Plot yang sama diwarnai menurut spesies; garis setiap spesies menaik](../assets/images/bab-12/06-iris-spesies.png)](../assets/images/bab-12/06-iris-spesies.png)
+      ![Scatter Plot yang sama diwarnai menurut spesies; garis setiap spesies menaik](../assets/images/bab-12/06-iris-spesies.png)
       <figcaption>Gambar 12.6. Dipisah per spesies: hubungannya positif</figcaption>
     </figure>
 
@@ -121,7 +121,7 @@ Bagian C dan D memakai **Iris**, yang sudah Anda kenal sejak Bab 3.
 1. Hubungkan **Data Iris** ke **Heat Map**. Di **Split By**, ubah **Rows** menjadi `iris`.
 
     <figure markdown="span">
-      [![Heat Map Iris dengan baris dibagi menurut spesies; petal length dan petal width paling gelap pada setosa](../assets/images/bab-12/07-heat-map.png)](../assets/images/bab-12/07-heat-map.png)
+      ![Heat Map Iris dengan baris dibagi menurut spesies; petal length dan petal width paling gelap pada setosa](../assets/images/bab-12/07-heat-map.png)
       <figcaption>Gambar 12.7. Heat Map Iris yang dibagi menurut spesies</figcaption>
     </figure>
 
@@ -130,7 +130,7 @@ Bagian C dan D memakai **Iris**, yang sudah Anda kenal sejak Bab 3.
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas: Data Rumah ke Correlations dan Scatter Plot, Data Iris ke Scatter Plot Iris dan Heat Map](../assets/images/bab-12/08-kanvas-akhir.png)](../assets/images/bab-12/08-kanvas-akhir.png)
+  ![Kanvas: Data Rumah ke Correlations dan Scatter Plot, Data Iris ke Scatter Plot Iris dan Heat Map](../assets/images/bab-12/08-kanvas-akhir.png)
   <figcaption>Gambar 12.8. Workflow akhir</figcaption>
 </figure>
 

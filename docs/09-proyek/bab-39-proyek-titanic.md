@@ -52,7 +52,7 @@ Sebelum membuka Orange, tulis tiga hal ini:
 1. Tambahkan widget **File** dan beri nama `Titanic`. Pilih `titanic.tab`.
 
     <figure markdown="span">
-      [![Widget File dengan titanic.tab: 2201 baris dan 3 feature](../assets/images/bab-39/01-file.png)](../assets/images/bab-39/01-file.png)
+      ![Widget File dengan titanic.tab: 2201 baris dan 3 feature](../assets/images/bab-39/01-file.png)
       <figcaption>Gambar 39.1. Data Titanic</figcaption>
     </figure>
 
@@ -61,7 +61,7 @@ Sebelum membuka Orange, tulis tiga hal ini:
 2. Hubungkan `Titanic` ke **Distributions** dan pilih `survived`.
 
     <figure markdown="span">
-      [![Distributions kolom survived: batang no sekitar dua kali batang yes](../assets/images/bab-39/02-distributions.png)](../assets/images/bab-39/02-distributions.png)
+      ![Distributions kolom survived: batang no sekitar dua kali batang yes](../assets/images/bab-39/02-distributions.png)
       <figcaption>Gambar 39.2. Jumlah yang selamat dan tidak</figcaption>
     </figure>
 
@@ -70,7 +70,7 @@ Sebelum membuka Orange, tulis tiga hal ini:
 3. Hubungkan `Titanic` ke **Mosaic Display**. Pilih `sex` dan `status` di dua kotak teratas, dan `survived` di **Interior Coloring**. Hapus centang **Compare with total**.
 
     <figure markdown="span">
-      [![Mosaic Display menurut sex dan status, merah berarti selamat](../assets/images/bab-39/03-mosaic.png)](../assets/images/bab-39/03-mosaic.png)
+      ![Mosaic Display menurut sex dan status, merah berarti selamat](../assets/images/bab-39/03-mosaic.png)
       <figcaption>Gambar 39.3. Siapa yang lebih banyak selamat</figcaption>
     </figure>
 
@@ -81,7 +81,7 @@ Sebelum membuka Orange, tulis tiga hal ini:
 1. Hubungkan `Titanic` ke **Data Sampler**. Atur **Fixed proportion of data** ke 70%. Centang **Replicable (deterministic) sampling** dan **Stratify sample (when possible)**, lalu klik **Sample Data**.
 
     <figure markdown="span">
-      [![Data Sampler: 70 persen, menghasilkan 1541 dan 660 baris](../assets/images/bab-39/04-data-sampler.png)](../assets/images/bab-39/04-data-sampler.png)
+      ![Data Sampler: 70 persen, menghasilkan 1541 dan 660 baris](../assets/images/bab-39/04-data-sampler.png)
       <figcaption>Gambar 39.4. Memisahkan data uji akhir</figcaption>
     </figure>
 
@@ -96,7 +96,7 @@ Sebelum membuka Orange, tulis tiga hal ini:
 2. Hubungkan **Data Sampler** dan keempat model ke **Test and Score**. Atur **Number of folds** ke 5, dan pilih `yes` di **Evaluation results for target**.
 
     <figure markdown="span">
-      [![Test and Score membandingkan empat model untuk kelas yes](../assets/images/bab-39/05-test-and-score.png)](../assets/images/bab-39/05-test-and-score.png)
+      ![Test and Score membandingkan empat model untuk kelas yes](../assets/images/bab-39/05-test-and-score.png)
       <figcaption>Gambar 39.5. Membandingkan model</figcaption>
     </figure>
 
@@ -118,7 +118,7 @@ Sebelum membuka Orange, tulis tiga hal ini:
 3. Buka `Uji Akhir` dan pilih `yes` di **Target class**.
 
     <figure markdown="span">
-      [![Predictions pada 660 orang: CA 0,788 dan recall 0,512](../assets/images/bab-39/06-uji-akhir.png)](../assets/images/bab-39/06-uji-akhir.png)
+      ![Predictions pada 660 orang: CA 0,788 dan recall 0,512](../assets/images/bab-39/06-uji-akhir.png)
       <figcaption>Gambar 39.6. Nilai pada data yang belum pernah dilihat</figcaption>
     </figure>
 
@@ -127,7 +127,7 @@ Sebelum membuka Orange, tulis tiga hal ini:
 4. Hubungkan `Uji Akhir` ke **Confusion Matrix**.
 
     <figure markdown="span">
-      [![Confusion Matrix: 411 dan 109 benar, 36 dan 104 salah](../assets/images/bab-39/07-confusion-matrix.png)](../assets/images/bab-39/07-confusion-matrix.png)
+      ![Confusion Matrix: 411 dan 109 benar, 36 dan 104 salah](../assets/images/bab-39/07-confusion-matrix.png)
       <figcaption>Gambar 39.7. Jenis kesalahan model</figcaption>
     </figure>
 
@@ -136,7 +136,7 @@ Sebelum membuka Orange, tulis tiga hal ini:
 5. Hubungkan **Logistic Regression** ke **Nomogram** dan pilih `yes` di **Target class**.
 
     <figure markdown="span">
-      [![Nomogram: sex punya garis terpanjang, lalu status, lalu age](../assets/images/bab-39/08-nomogram.png)](../assets/images/bab-39/08-nomogram.png)
+      ![Nomogram: sex punya garis terpanjang, lalu status, lalu age](../assets/images/bab-39/08-nomogram.png)
       <figcaption>Gambar 39.8. Kolom yang paling berpengaruh</figcaption>
     </figure>
 
@@ -147,7 +147,7 @@ Sebelum membuka Orange, tulis tiga hal ini:
 1. Hubungkan `Titanic` ke **Create Instance** dan beri nama `Penumpang Baru`. Pilih `first`, `adult`, dan `female`. Hapus centang **Append this instance to input data**.
 
     <figure markdown="span">
-      [![Create Instance berisi first, adult, female](../assets/images/bab-39/09-penumpang-baru.png)](../assets/images/bab-39/09-penumpang-baru.png)
+      ![Create Instance berisi first, adult, female](../assets/images/bab-39/09-penumpang-baru.png)
       <figcaption>Gambar 39.9. Membuat satu penumpang</figcaption>
     </figure>
 
@@ -156,7 +156,7 @@ Sebelum membuka Orange, tulis tiga hal ini:
 2. Tambahkan **Predictions** lain dan beri nama `Prediksi`. Hubungkan **Logistic Regression** dan `Penumpang Baru` ke sana. Hapus centang **Show classification errors** dan centang di bawah tabel, karena jawaban sebenarnya tidak ada.
 
     <figure markdown="span">
-      [![Predictions: peluang selamat 0,87](../assets/images/bab-39/10-prediksi.png)](../assets/images/bab-39/10-prediksi.png)
+      ![Predictions: peluang selamat 0,87](../assets/images/bab-39/10-prediksi.png)
       <figcaption>Gambar 39.10. Prediksi untuk penumpang baru</figcaption>
     </figure>
 
@@ -165,7 +165,7 @@ Sebelum membuka Orange, tulis tiga hal ini:
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir proyek](../assets/images/bab-39/11-kanvas-akhir.png)](../assets/images/bab-39/11-kanvas-akhir.png)
+  ![Kanvas akhir proyek](../assets/images/bab-39/11-kanvas-akhir.png)
   <figcaption>Gambar 39.11. Workflow akhir</figcaption>
 </figure>
 

@@ -62,7 +62,7 @@ Sumber: Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. [doi.
 2. Tambahkan widget **File** dan beri nama `Transaksi`. Buka `transaksi-toko.csv`. Ubah **Type** `Faktur` dan `Barang` menjadi **categorical** dan **Role** keduanya menjadi **feature**, lalu klik **Apply**.
 
     <figure markdown="span">
-      [![Widget File dengan Faktur dan Barang sebagai categorical](../assets/images/bab-45/01-file.png)](../assets/images/bab-45/01-file.png)
+      ![Widget File dengan Faktur dan Barang sebagai categorical](../assets/images/bab-45/01-file.png)
       <figcaption>Gambar 45.1. Data transaksi toko</figcaption>
     </figure>
 
@@ -71,7 +71,7 @@ Sumber: Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. [doi.
 3. Hubungkan `Transaksi` ke **Data Table** dan beri nama `Isi Transaksi`.
 
     <figure markdown="span">
-      [![Data Table: satu baris untuk satu barang di satu faktur](../assets/images/bab-45/02-isi-transaksi.png)](../assets/images/bab-45/02-isi-transaksi.png)
+      ![Data Table: satu baris untuk satu barang di satu faktur](../assets/images/bab-45/02-isi-transaksi.png)
       <figcaption>Gambar 45.2. Data mentah: satu baris, satu barang</figcaption>
     </figure>
 
@@ -82,7 +82,7 @@ Sumber: Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. [doi.
 1. Hubungkan `Transaksi` ke **Select Rows** dan beri nama `Penjualan`. Buat dua syarat: `Jumlah` **is greater than** `0`, dan `Barang` **is not** `POSTAGE`.
 
     <figure markdown="span">
-      [![Select Rows dengan Jumlah lebih dari 0 dan Barang bukan POSTAGE](../assets/images/bab-45/03-penjualan.png)](../assets/images/bab-45/03-penjualan.png)
+      ![Select Rows dengan Jumlah lebih dari 0 dan Barang bukan POSTAGE](../assets/images/bab-45/03-penjualan.png)
       <figcaption>Gambar 45.3. Menyisakan penjualan sungguhan</figcaption>
     </figure>
 
@@ -91,7 +91,7 @@ Sumber: Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. [doi.
 2. Hubungkan `Penjualan` ke **Group by** dan beri nama `Hitung Barang`. Pilih `Barang` di **Group by**. Klik `Jumlah`, lalu sisakan **Count defined** saja. Kosongkan hitungan untuk kolom lain.
 
     <figure markdown="span">
-      [![Group by Barang dengan Count defined pada Jumlah](../assets/images/bab-45/04-hitung-barang.png)](../assets/images/bab-45/04-hitung-barang.png)
+      ![Group by Barang dengan Count defined pada Jumlah](../assets/images/bab-45/04-hitung-barang.png)
       <figcaption>Gambar 45.4. Menghitung seberapa sering tiap barang dibeli</figcaption>
     </figure>
 
@@ -100,7 +100,7 @@ Sumber: Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. [doi.
 3. Tambahkan **Merge Data**. Hubungkan `Penjualan` lebih dulu, lalu `Hitung Barang`. Pada **Row matching**, pilih `Barang` di kedua sisi.
 
     <figure markdown="span">
-      [![Merge Data mencocokkan Barang dengan Barang](../assets/images/bab-45/05-merge-data.png)](../assets/images/bab-45/05-merge-data.png)
+      ![Merge Data mencocokkan Barang dengan Barang](../assets/images/bab-45/05-merge-data.png)
       <figcaption>Gambar 45.5. Menempelkan hitungan ke transaksi</figcaption>
     </figure>
 
@@ -109,7 +109,7 @@ Sumber: Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. [doi.
 4. Hubungkan **Merge Data** ke **Select Rows** dan beri nama `Barang Laris`. Buat syarat `Jumlah - Count defined` **is at least** `20`.
 
     <figure markdown="span">
-      [![Select Rows dengan Jumlah - Count defined minimal 20](../assets/images/bab-45/06-barang-laris.png)](../assets/images/bab-45/06-barang-laris.png)
+      ![Select Rows dengan Jumlah - Count defined minimal 20](../assets/images/bab-45/06-barang-laris.png)
       <figcaption>Gambar 45.6. Menyisakan barang laris</figcaption>
     </figure>
 
@@ -120,7 +120,7 @@ Sumber: Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. [doi.
 1. Hubungkan `Barang Laris` ke **Pivot Table** dan beri nama `Keranjang`. Pilih `Faktur` di **Rows**, `Barang` di **Columns**, dan `Jumlah` di **Values**. Di **Aggregations**, sisakan **Max** saja.
 
     <figure markdown="span">
-      [![Pivot Table: Faktur di baris dan Barang di kolom](../assets/images/bab-45/07-keranjang.png)](../assets/images/bab-45/07-keranjang.png)
+      ![Pivot Table: Faktur di baris dan Barang di kolom](../assets/images/bab-45/07-keranjang.png)
       <figcaption>Gambar 45.7. Satu baris menjadi satu keranjang</figcaption>
     </figure>
 
@@ -132,7 +132,7 @@ Sumber: Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. [doi.
 2. Hubungkan `Keranjang` ke **Select Columns** dan beri nama `Pilih Kolom`. Pindahkan `Aggregate` ke **Ignored** dan `Faktur` ke **Metas**.
 
     <figure markdown="span">
-      [![Select Columns: Aggregate diabaikan dan Faktur menjadi meta](../assets/images/bab-45/08-pilih-kolom.png)](../assets/images/bab-45/08-pilih-kolom.png)
+      ![Select Columns: Aggregate diabaikan dan Faktur menjadi meta](../assets/images/bab-45/08-pilih-kolom.png)
       <figcaption>Gambar 45.8. Menyisakan kolom barang</figcaption>
     </figure>
 
@@ -141,7 +141,7 @@ Sumber: Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. [doi.
 3. Hubungkan `Pilih Kolom` ke **Discretize**. Klik **General preset**, pilih **Custom**, lalu ketik `0.5`.
 
     <figure markdown="span">
-      [![Discretize dengan Custom 0.5](../assets/images/bab-45/09-discretize.png)](../assets/images/bab-45/09-discretize.png)
+      ![Discretize dengan Custom 0.5](../assets/images/bab-45/09-discretize.png)
       <figcaption>Gambar 45.9. Mengubah jumlah menjadi dibeli</figcaption>
     </figure>
 
@@ -152,7 +152,7 @@ Sumber: Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. [doi.
 1. Hubungkan **Discretize** ke **Frequent Itemsets**. Atur **Minimal support** ke `7%`, lalu centang kotak di sebelah **Find Itemsets**.
 
     <figure markdown="span">
-      [![Frequent Itemsets dengan 79 kelompok barang](../assets/images/bab-45/10-frequent-itemsets.png)](../assets/images/bab-45/10-frequent-itemsets.png)
+      ![Frequent Itemsets dengan 79 kelompok barang](../assets/images/bab-45/10-frequent-itemsets.png)
       <figcaption>Gambar 45.10. Barang yang sering dibeli bersama</figcaption>
     </figure>
 
@@ -161,7 +161,7 @@ Sumber: Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. [doi.
 2. Hubungkan **Discretize** ke **Association Rules**. Atur **Min. supp.** `7%` dan **Min. conf.** `50%`. Di **Filter by Antecedent** dan **Filter by Consequent**, ubah **max** menjadi `1`. Klik **Find Rules**, lalu klik judul kolom **Lift** sampai angka terbesar ada di atas.
 
     <figure markdown="span">
-      [![Association Rules berisi 30 aturan, diurutkan menurut Lift](../assets/images/bab-45/11-association-rules.png)](../assets/images/bab-45/11-association-rules.png)
+      ![Association Rules berisi 30 aturan, diurutkan menurut Lift](../assets/images/bab-45/11-association-rules.png)
       <figcaption>Gambar 45.11. Aturan satu barang ke satu barang</figcaption>
     </figure>
 
@@ -170,7 +170,7 @@ Sumber: Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. [doi.
 3. Klik aturan `SET/6 RED SPOTTY PAPER PLATES` → `SET/6 RED SPOTTY PAPER CUPS`. Hubungkan **Association Rules** ke **Data Table** dan beri nama `Keranjang Cocok`.
 
     <figure markdown="span">
-      [![Data Table berisi keranjang yang memuat piring dan gelas kertas](../assets/images/bab-45/12-keranjang-cocok.png)](../assets/images/bab-45/12-keranjang-cocok.png)
+      ![Data Table berisi keranjang yang memuat piring dan gelas kertas](../assets/images/bab-45/12-keranjang-cocok.png)
       <figcaption>Gambar 45.12. Keranjang yang cocok dengan satu aturan</figcaption>
     </figure>
 
@@ -179,7 +179,7 @@ Sumber: Chen, D. (2015). *Online Retail*. UCI Machine Learning Repository. [doi.
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir proyek](../assets/images/bab-45/13-kanvas-akhir.png)](../assets/images/bab-45/13-kanvas-akhir.png)
+  ![Kanvas akhir proyek](../assets/images/bab-45/13-kanvas-akhir.png)
   <figcaption>Gambar 45.13. Workflow akhir</figcaption>
 </figure>
 

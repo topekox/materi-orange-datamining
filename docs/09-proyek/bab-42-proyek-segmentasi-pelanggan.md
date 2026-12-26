@@ -53,7 +53,7 @@ Sumber: Cardoso, M. (2013). *Wholesale customers*. UCI Machine Learning Reposito
 1. Tambahkan widget **File** dan beri nama `Pelanggan`. Buka `pelanggan-grosir.csv`. Ubah **Role** `Saluran` dan `Wilayah` menjadi **meta**, lalu klik **Apply**.
 
     <figure markdown="span">
-      [![Widget File dengan 440 pelanggan, Saluran dan Wilayah sebagai meta](../assets/images/bab-42/01-file.png)](../assets/images/bab-42/01-file.png)
+      ![Widget File dengan 440 pelanggan, Saluran dan Wilayah sebagai meta](../assets/images/bab-42/01-file.png)
       <figcaption>Gambar 42.1. Data pelanggan grosir</figcaption>
     </figure>
 
@@ -62,7 +62,7 @@ Sumber: Cardoso, M. (2013). *Wholesale customers*. UCI Machine Learning Reposito
 2. Hubungkan `Pelanggan` ke **Distributions** dan pilih `Segar`.
 
     <figure markdown="span">
-      [![Distributions Segar yang menumpuk di nilai kecil](../assets/images/bab-42/02-distributions.png)](../assets/images/bab-42/02-distributions.png)
+      ![Distributions Segar yang menumpuk di nilai kecil](../assets/images/bab-42/02-distributions.png)
       <figcaption>Gambar 42.2. Belanja barang segar</figcaption>
     </figure>
 
@@ -73,7 +73,7 @@ Sumber: Cardoso, M. (2013). *Wholesale customers*. UCI Machine Learning Reposito
 1. Hubungkan `Pelanggan` ke **k-Means** dan beri nama `Coba Langsung`. Pilih **From** `2` **to** `8`.
 
     <figure markdown="span">
-      [![k-Means pada data asli dengan skor 0,567 untuk 2 klaster](../assets/images/bab-42/03-coba-langsung.png)](../assets/images/bab-42/03-coba-langsung.png)
+      ![k-Means pada data asli dengan skor 0,567 untuk 2 klaster](../assets/images/bab-42/03-coba-langsung.png)
       <figcaption>Gambar 42.3. Skor tanpa persiapan</figcaption>
     </figure>
 
@@ -82,7 +82,7 @@ Sumber: Cardoso, M. (2013). *Wholesale customers*. UCI Machine Learning Reposito
 2. Hubungkan `Coba Langsung` ke **Scatter Plot** dan beri nama `Cek Langsung`. Pilih `Kelontong` di **Axis x**, `Deterjen Kertas` di **Axis y**, dan `Cluster` di **Color**.
 
     <figure markdown="span">
-      [![Scatter Plot Kelontong dan Deterjen Kertas menurut klaster](../assets/images/bab-42/04-cek-langsung.png)](../assets/images/bab-42/04-cek-langsung.png)
+      ![Scatter Plot Kelontong dan Deterjen Kertas menurut klaster](../assets/images/bab-42/04-cek-langsung.png)
       <figcaption>Gambar 42.4. Sebagian besar pelanggan menumpuk di C2</figcaption>
     </figure>
 
@@ -93,14 +93,14 @@ Sumber: Cardoso, M. (2013). *Wholesale customers*. UCI Machine Learning Reposito
 1. Hubungkan `Pelanggan` ke **Aggregate Columns**. Pilih **All**, **Sum** di **Operation**, dan isi **Output variable name** dengan `Total`.
 
     <figure markdown="span">
-      [![Aggregate Columns menjumlahkan semua kolom menjadi Total](../assets/images/bab-42/05-aggregate-columns.png)](../assets/images/bab-42/05-aggregate-columns.png)
+      ![Aggregate Columns menjumlahkan semua kolom menjadi Total](../assets/images/bab-42/05-aggregate-columns.png)
       <figcaption>Gambar 42.5. Menghitung total belanja</figcaption>
     </figure>
 
 2. Hubungkan **Aggregate Columns** ke **Formula**. Klik **New > Numeric** untuk membuat enam kolom porsi, misalnya `% Segar` dengan rumus `100 * Segar / Total`. Terakhir, klik **Send**.
 
     <figure markdown="span">
-      [![Formula dengan enam kolom porsi](../assets/images/bab-42/06-formula.png)](../assets/images/bab-42/06-formula.png)
+      ![Formula dengan enam kolom porsi](../assets/images/bab-42/06-formula.png)
       <figcaption>Gambar 42.6. Menghitung porsi belanja</figcaption>
     </figure>
 
@@ -109,7 +109,7 @@ Sumber: Cardoso, M. (2013). *Wholesale customers*. UCI Machine Learning Reposito
 3. Hubungkan **Formula** ke **Select Columns**. Sisakan enam kolom porsi di **Features**, dan pindahkan kolom lain ke **Metas**.
 
     <figure markdown="span">
-      [![Select Columns dengan enam kolom porsi sebagai Features](../assets/images/bab-42/07-select-columns.png)](../assets/images/bab-42/07-select-columns.png)
+      ![Select Columns dengan enam kolom porsi sebagai Features](../assets/images/bab-42/07-select-columns.png)
       <figcaption>Gambar 42.7. Memilih kolom porsi</figcaption>
     </figure>
 
@@ -118,7 +118,7 @@ Sumber: Cardoso, M. (2013). *Wholesale customers*. UCI Machine Learning Reposito
 1. Hubungkan **Select Columns** ke **k-Means** kedua dan beri nama `Segmen`. Pilih **From** `2` **to** `8` dan hapus centang **Normalize columns**. Lalu klik baris `4`.
 
     <figure markdown="span">
-      [![k-Means pada porsi belanja dengan 4 klaster terpilih](../assets/images/bab-42/08-segmen.png)](../assets/images/bab-42/08-segmen.png)
+      ![k-Means pada porsi belanja dengan 4 klaster terpilih](../assets/images/bab-42/08-segmen.png)
       <figcaption>Gambar 42.8. Memilih empat segmen</figcaption>
     </figure>
 
@@ -131,21 +131,21 @@ Skor tertinggi adalah 0,482 untuk 2 segmen. Mengapa kita memilih 4? Dua segmen t
 1. Hubungkan `Segmen` ke **Group by** dan pilih `Cluster` di kiri. Di tabel kanan, pilih keenam kolom porsi dan centang hanya **Mean**. Untuk `Total`, centang hanya **Median** dan **Count defined**. Kosongkan kolom lain.
 
     <figure markdown="span">
-      [![Group by menurut Cluster dengan Mean untuk kolom porsi](../assets/images/bab-42/09-group-by.png)](../assets/images/bab-42/09-group-by.png)
+      ![Group by menurut Cluster dengan Mean untuk kolom porsi](../assets/images/bab-42/09-group-by.png)
       <figcaption>Gambar 42.9. Meringkas setiap segmen</figcaption>
     </figure>
 
 2. Hubungkan **Group by** ke **Transpose**. Pilih **Generic** dan ketik `Segmen`. Widget ini menukar baris dan kolom supaya tabelnya mudah dibandingkan.
 
     <figure markdown="span">
-      [![Transpose dengan awalan Segmen](../assets/images/bab-42/10-transpose.png)](../assets/images/bab-42/10-transpose.png)
+      ![Transpose dengan awalan Segmen](../assets/images/bab-42/10-transpose.png)
       <figcaption>Gambar 42.10. Menukar baris dan kolom</figcaption>
     </figure>
 
 3. Hubungkan **Transpose** ke **Data Table** dan beri nama `Profil Segmen`.
 
     <figure markdown="span">
-      [![Tabel rata-rata porsi belanja empat segmen](../assets/images/bab-42/11-profil-segmen.png)](../assets/images/bab-42/11-profil-segmen.png)
+      ![Tabel rata-rata porsi belanja empat segmen](../assets/images/bab-42/11-profil-segmen.png)
       <figcaption>Gambar 42.11. Profil setiap segmen</figcaption>
     </figure>
 
@@ -163,14 +163,14 @@ Skor tertinggi adalah 0,482 untuk 2 segmen. Mengapa kita memilih 4? Dua segmen t
 1. Hubungkan `Segmen` ke **Edit Domain** dan beri nama `Nama Segmen`. Pilih `Cluster`, klik dua kali setiap nilai di **Values** untuk mengganti namanya, lalu klik **Apply**.
 
     <figure markdown="span">
-      [![Edit Domain mengganti nama C1 sampai C4](../assets/images/bab-42/12-nama-segmen.png)](../assets/images/bab-42/12-nama-segmen.png)
+      ![Edit Domain mengganti nama C1 sampai C4](../assets/images/bab-42/12-nama-segmen.png)
       <figcaption>Gambar 42.12. Memberi nama segmen</figcaption>
     </figure>
 
 2. Hubungkan `Nama Segmen` ke **Pivot Table**. Pilih `Cluster` di **Rows** dan `Saluran` di **Columns**.
 
     <figure markdown="span">
-      [![Pivot Table segmen dan saluran](../assets/images/bab-42/13-pivot.png)](../assets/images/bab-42/13-pivot.png)
+      ![Pivot Table segmen dan saluran](../assets/images/bab-42/13-pivot.png)
       <figcaption>Gambar 42.13. Segmen dibandingkan dengan jenis usaha</figcaption>
     </figure>
 
@@ -179,7 +179,7 @@ Skor tertinggi adalah 0,482 untuk 2 segmen. Mengapa kita memilih 4? Dua segmen t
 3. Hubungkan `Nama Segmen` ke **Scatter Plot** dan beri nama `Peta Segmen`. Pilih `% Segar` dan `% Kelontong` sebagai sumbu, dan `Cluster` di **Color**.
 
     <figure markdown="span">
-      [![Scatter Plot porsi segar dan kelontong diwarnai menurut segmen](../assets/images/bab-42/14-peta-segmen.png)](../assets/images/bab-42/14-peta-segmen.png)
+      ![Scatter Plot porsi segar dan kelontong diwarnai menurut segmen](../assets/images/bab-42/14-peta-segmen.png)
       <figcaption>Gambar 42.14. Peta empat segmen</figcaption>
     </figure>
 
@@ -188,7 +188,7 @@ Skor tertinggi adalah 0,482 untuk 2 segmen. Mengapa kita memilih 4? Dua segmen t
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir proyek](../assets/images/bab-42/15-kanvas-akhir.png)](../assets/images/bab-42/15-kanvas-akhir.png)
+  ![Kanvas akhir proyek](../assets/images/bab-42/15-kanvas-akhir.png)
   <figcaption>Gambar 42.15. Workflow akhir</figcaption>
 </figure>
 

@@ -42,7 +42,7 @@ Menebak anak atau dewasa hanyalah contoh latihan. Bentuk datanya sama dengan mas
 2. Buka **Parameter Fitter**. Di kotak **Manual**, isi `1, 5, 10, 50, 100`, lalu tekan ++enter++.
 
     <figure markdown="span">
-      [![Parameter Fitter: AUC untuk 1, 5, 10, 50, dan 100 pohon](../assets/images/bab-31/01-parameter-fitter.png)](../assets/images/bab-31/01-parameter-fitter.png)
+      ![Parameter Fitter: AUC untuk 1, 5, 10, 50, dan 100 pohon](../assets/images/bab-31/01-parameter-fitter.png)
       <figcaption>Gambar 31.1. Skor untuk setiap jumlah pohon</figcaption>
     </figure>
 
@@ -58,7 +58,7 @@ Menebak anak atau dewasa hanyalah contoh latihan. Bentuk datanya sama dengan mas
 1. Hubungkan `Jantung` dan **Random Forest** ke **Permutation Plot**.
 
     <figure markdown="span">
-      [![Permutation Plot: skor CV jatuh ke sekitar 0,5 saat jawaban diacak](../assets/images/bab-31/02-permutation-plot.png)](../assets/images/bab-31/02-permutation-plot.png)
+      ![Permutation Plot: skor CV jatuh ke sekitar 0,5 saat jawaban diacak](../assets/images/bab-31/02-permutation-plot.png)
       <figcaption>Gambar 31.2. Skor asli dibandingkan dengan jawaban yang diacak</figcaption>
     </figure>
 
@@ -72,14 +72,14 @@ Menebak anak atau dewasa hanyalah contoh latihan. Bentuk datanya sama dengan mas
 1. Tambahkan **Naive Bayes** dan hubungkan ke **Calibrated Learner**. Pilih **Sigmoid calibration** dan **No threshold optimization**.
 
     <figure markdown="span">
-      [![Calibrated Learner dengan Sigmoid calibration dan No threshold optimization](../assets/images/bab-31/03-calibrated-learner.png)](../assets/images/bab-31/03-calibrated-learner.png)
+      ![Calibrated Learner dengan Sigmoid calibration dan No threshold optimization](../assets/images/bab-31/03-calibrated-learner.png)
       <figcaption>Gambar 31.3. Pengaturan Calibrated Learner</figcaption>
     </figure>
 
 2. Tambahkan **Test and Score** bernama `Skor Jantung`. Hubungkan `Jantung`, **Naive Bayes**, dan **Calibrated Learner** ke sana. Klik panah kecil di kanan judul tabel, lalu centang **LogLoss**.
 
     <figure markdown="span">
-      [![Test and Score: LogLoss turun dari 0,468 menjadi 0,418 setelah kalibrasi](../assets/images/bab-31/04-skor-jantung.png)](../assets/images/bab-31/04-skor-jantung.png)
+      ![Test and Score: LogLoss turun dari 0,468 menjadi 0,418 setelah kalibrasi](../assets/images/bab-31/04-skor-jantung.png)
       <figcaption>Gambar 31.4. LogLoss sebelum dan sesudah kalibrasi</figcaption>
     </figure>
 
@@ -88,7 +88,7 @@ Menebak anak atau dewasa hanyalah contoh latihan. Bentuk datanya sama dengan mas
 3. Hubungkan `Skor Jantung` ke **Calibration Plot**. Pilih `1` di **Target**, lalu pilih kedua model di **Classifier**.
 
     <figure markdown="span">
-      [![Calibration Plot untuk Naive Bayes dan Naive Bayes + Sigmoid](../assets/images/bab-31/05-calibration-plot.png)](../assets/images/bab-31/05-calibration-plot.png)
+      ![Calibration Plot untuk Naive Bayes dan Naive Bayes + Sigmoid](../assets/images/bab-31/05-calibration-plot.png)
       <figcaption>Gambar 31.5. Peluang tebakan dibandingkan dengan kenyataan</figcaption>
     </figure>
 
@@ -101,14 +101,14 @@ Menebak anak atau dewasa hanyalah contoh latihan. Bentuk datanya sama dengan mas
 1. Tambahkan **File** bernama `Penumpang` dan pilih `titanic`. Hubungkan ke **Select Columns**. Pindahkan `survived` ke **Ignored** dan `age` ke **Target**.
 
     <figure markdown="span">
-      [![Select Columns dengan age sebagai target dan survived diabaikan](../assets/images/bab-31/06-select-columns.png)](../assets/images/bab-31/06-select-columns.png)
+      ![Select Columns dengan age sebagai target dan survived diabaikan](../assets/images/bab-31/06-select-columns.png)
       <figcaption>Gambar 31.6. Menjadikan age sebagai target</figcaption>
     </figure>
 
 2. Tambahkan dua **Logistic Regression** bernama `LR Biasa` dan `LR Seimbang`. Di `LR Seimbang`, centang **Balance class distribution**.
 
     <figure markdown="span">
-      [![Logistic Regression dengan Balance class distribution tercentang](../assets/images/bab-31/07-lr-seimbang.png)](../assets/images/bab-31/07-lr-seimbang.png)
+      ![Logistic Regression dengan Balance class distribution tercentang](../assets/images/bab-31/07-lr-seimbang.png)
       <figcaption>Gambar 31.7. Menyeimbangkan kelas</figcaption>
     </figure>
 
@@ -117,7 +117,7 @@ Menebak anak atau dewasa hanyalah contoh latihan. Bentuk datanya sama dengan mas
 3. Hubungkan **Select Columns** dan kedua model ke **Test and Score** bernama `Skor Anak`. Di **Evaluation results for target**, pilih `child`.
 
     <figure markdown="span">
-      [![Skor untuk target child: Recall LR Biasa 0,000 dan LR Seimbang 0,945](../assets/images/bab-31/08-skor-anak.png)](../assets/images/bab-31/08-skor-anak.png)
+      ![Skor untuk target child: Recall LR Biasa 0,000 dan LR Seimbang 0,945](../assets/images/bab-31/08-skor-anak.png)
       <figcaption>Gambar 31.8. Skor untuk kelas child</figcaption>
     </figure>
 
@@ -126,7 +126,7 @@ Menebak anak atau dewasa hanyalah contoh latihan. Bentuk datanya sama dengan mas
 4. Hubungkan `Skor Anak` ke **Confusion Matrix**. Pilih `LR Biasa` di **Learners**.
 
     <figure markdown="span">
-      [![Confusion Matrix LR Biasa: tidak ada anak yang ditemukan](../assets/images/bab-31/09-matriks-biasa.png)](../assets/images/bab-31/09-matriks-biasa.png)
+      ![Confusion Matrix LR Biasa: tidak ada anak yang ditemukan](../assets/images/bab-31/09-matriks-biasa.png)
       <figcaption>Gambar 31.9. Hasil LR Biasa</figcaption>
     </figure>
 
@@ -135,7 +135,7 @@ Menebak anak atau dewasa hanyalah contoh latihan. Bentuk datanya sama dengan mas
 5. Pilih `LR Seimbang`.
 
     <figure markdown="span">
-      [![Confusion Matrix LR Seimbang: 103 dari 109 anak ditemukan](../assets/images/bab-31/10-matriks-seimbang.png)](../assets/images/bab-31/10-matriks-seimbang.png)
+      ![Confusion Matrix LR Seimbang: 103 dari 109 anak ditemukan](../assets/images/bab-31/10-matriks-seimbang.png)
       <figcaption>Gambar 31.10. Hasil LR Seimbang</figcaption>
     </figure>
 
@@ -144,7 +144,7 @@ Menebak anak atau dewasa hanyalah contoh latihan. Bentuk datanya sama dengan mas
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-31/11-kanvas-akhir.png)](../assets/images/bab-31/11-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-31/11-kanvas-akhir.png)
   <figcaption>Gambar 31.11. Workflow akhir</figcaption>
 </figure>
 

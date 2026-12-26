@@ -40,7 +40,7 @@ Beberapa grafik, misalnya **Scatter Plot**, juga punya masukan **Data Subset**. 
 2. Seret kursor untuk membuat kotak di kiri atas grafik, sampai sekitar umur 50 dan `max HR` 165.
 
     <figure markdown="span">
-      [![Scatter Plot age dan max HR; 45 titik di kiri atas terpilih dan dilingkari kuning](../assets/images/bab-15/01-scatter-pilih.png)](../assets/images/bab-15/01-scatter-pilih.png)
+      ![Scatter Plot age dan max HR; 45 titik di kiri atas terpilih dan dilingkari kuning](../assets/images/bab-15/01-scatter-pilih.png)
       <figcaption>Gambar 15.1. Memilih kelompok muda dengan detak jantung maksimum tinggi</figcaption>
     </figure>
 
@@ -49,7 +49,7 @@ Beberapa grafik, misalnya **Scatter Plot**, juga punya masukan **Data Subset**. 
 3. Hubungkan **Scatter Plot** ke **Distributions** dan beri nama `Kelompok Terpilih`. Pilih `diameter narrowing`.
 
     <figure markdown="span">
-      [![Distributions untuk 45 orang terpilih: 40 orang bernilai 0 dan 5 orang bernilai 1](../assets/images/bab-15/02-kelompok-terpilih.png)](../assets/images/bab-15/02-kelompok-terpilih.png)
+      ![Distributions untuk 45 orang terpilih: 40 orang bernilai 0 dan 5 orang bernilai 1](../assets/images/bab-15/02-kelompok-terpilih.png)
       <figcaption>Gambar 15.2. Isi kelompok yang dipilih</figcaption>
     </figure>
 
@@ -60,7 +60,7 @@ Beberapa grafik, misalnya **Scatter Plot**, juga punya masukan **Data Subset**. 
 1. Hubungkan **Data Jantung** ke **Distributions** lain bernama `Nyeri Dada`. Pilih `chest pain`, lalu klik batang `asymptomatic`.
 
     <figure markdown="span">
-      [![Distributions chest pain dengan batang asymptomatic terpilih: 39 orang bernilai 0 dan 105 orang bernilai 1](../assets/images/bab-15/03-nyeri-dada.png)](../assets/images/bab-15/03-nyeri-dada.png)
+      ![Distributions chest pain dengan batang asymptomatic terpilih: 39 orang bernilai 0 dan 105 orang bernilai 1](../assets/images/bab-15/03-nyeri-dada.png)
       <figcaption>Gambar 15.3. Memilih satu kategori di Distributions</figcaption>
     </figure>
 
@@ -71,7 +71,7 @@ Beberapa grafik, misalnya **Scatter Plot**, juga punya masukan **Data Subset**. 
 3. Buka `Sorotan`. Pilih `age` di **Axis x** dan `max HR` di **Axis y**.
 
     <figure markdown="span">
-      [![Scatter Plot dengan titik penuh untuk 144 orang asymptomatic dan lingkaran kosong untuk sisanya](../assets/images/bab-15/04-sorotan.png)](../assets/images/bab-15/04-sorotan.png)
+      ![Scatter Plot dengan titik penuh untuk 144 orang asymptomatic dan lingkaran kosong untuk sisanya](../assets/images/bab-15/04-sorotan.png)
       <figcaption>Gambar 15.4. Kelompok terpilih disorot di antara semua data</figcaption>
     </figure>
 
@@ -84,7 +84,7 @@ Di Bab 13 Anda menemukan bahwa perempuan lebih sering selamat. Sekarang pertanya
 1. Tambahkan **File** bernama `Data Titanic` dan pilih `titanic.tab`. Hubungkan ke **Distributions** bernama `Kelas`. Pilih `status`, lalu klik batang `third`. Jika kotak legenda menutupi batang, seret ke tempat kosong.
 
     <figure markdown="span">
-      [![Distributions status dengan batang third terpilih: 528 tidak selamat dan 178 selamat](../assets/images/bab-15/05-kelas-tiga.png)](../assets/images/bab-15/05-kelas-tiga.png)
+      ![Distributions status dengan batang third terpilih: 528 tidak selamat dan 178 selamat](../assets/images/bab-15/05-kelas-tiga.png)
       <figcaption>Gambar 15.5. Memilih penumpang kelas tiga</figcaption>
     </figure>
 
@@ -93,7 +93,7 @@ Di Bab 13 Anda menemukan bahwa perempuan lebih sering selamat. Sekarang pertanya
 2. Hubungkan `Kelas` ke **Distributions** lain bernama `Umur per Kelas`. Pilih `age`, lalu centang **Show probabilities**.
 
     <figure markdown="span">
-      [![Distributions umur untuk kelas tiga dengan Show probabilities: peluang selamat dewasa sekitar 0,24 dan anak 0,34](../assets/images/bab-15/06-umur-kelas-tiga.png)](../assets/images/bab-15/06-umur-kelas-tiga.png)
+      ![Distributions umur untuk kelas tiga dengan Show probabilities: peluang selamat dewasa sekitar 0,24 dan anak 0,34](../assets/images/bab-15/06-umur-kelas-tiga.png)
       <figcaption>Gambar 15.6. Peluang selamat di kelas tiga menurut umur</figcaption>
     </figure>
 
@@ -102,7 +102,7 @@ Di Bab 13 Anda menemukan bahwa perempuan lebih sering selamat. Sekarang pertanya
 3. Biarkan `Umur per Kelas` terbuka. Di `Kelas`, klik batang `second`.
 
     <figure markdown="span">
-      [![Distributions umur untuk kelas dua: peluang selamat dewasa 0,36 dan anak 1,0](../assets/images/bab-15/07-umur-kelas-dua.png)](../assets/images/bab-15/07-umur-kelas-dua.png)
+      ![Distributions umur untuk kelas dua: peluang selamat dewasa 0,36 dan anak 1,0](../assets/images/bab-15/07-umur-kelas-dua.png)
       <figcaption>Gambar 15.7. Peluang selamat di kelas dua menurut umur</figcaption>
     </figure>
 
@@ -115,7 +115,7 @@ Di Bab 13 Anda menemukan bahwa perempuan lebih sering selamat. Sekarang pertanya
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas: Data Jantung ke Scatter Plot, Nyeri Dada, dan Sorotan; Data Titanic ke Kelas lalu Umur per Kelas](../assets/images/bab-15/08-kanvas-akhir.png)](../assets/images/bab-15/08-kanvas-akhir.png)
+  ![Kanvas: Data Jantung ke Scatter Plot, Nyeri Dada, dan Sorotan; Data Titanic ke Kelas lalu Umur per Kelas](../assets/images/bab-15/08-kanvas-akhir.png)
   <figcaption>Gambar 15.8. Workflow akhir</figcaption>
 </figure>
 

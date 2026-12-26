@@ -51,14 +51,14 @@ Datanya dari tahun 1970-an. Pakailah untuk belajar, bukan untuk menilai harga ru
 1. Tambahkan widget **File** dan beri nama `Rumah`. Pilih `housing.tab`.
 
     <figure markdown="span">
-      [![Widget File dengan housing.tab: 506 baris dan 13 feature](../assets/images/bab-40/01-file.png)](../assets/images/bab-40/01-file.png)
+      ![Widget File dengan housing.tab: 506 baris dan 13 feature](../assets/images/bab-40/01-file.png)
       <figcaption>Gambar 40.1. Data Housing</figcaption>
     </figure>
 
 2. Hubungkan `Rumah` ke **Distributions** dan pilih `MEDV`. Geser **Bin width** ke 2.
 
     <figure markdown="span">
-      [![Distributions MEDV dengan batang tinggi di ujung kanan](../assets/images/bab-40/02-distributions.png)](../assets/images/bab-40/02-distributions.png)
+      ![Distributions MEDV dengan batang tinggi di ujung kanan](../assets/images/bab-40/02-distributions.png)
       <figcaption>Gambar 40.2. Harga terpotong di 50</figcaption>
     </figure>
 
@@ -67,7 +67,7 @@ Datanya dari tahun 1970-an. Pakailah untuk belajar, bukan untuk menilai harga ru
 3. Hubungkan `Rumah` ke **Correlations** dan pilih `MEDV` di kotak kedua.
 
     <figure markdown="span">
-      [![Correlations dengan MEDV: LSTAT -0,738 dan RM +0,695](../assets/images/bab-40/03-correlations.png)](../assets/images/bab-40/03-correlations.png)
+      ![Correlations dengan MEDV: LSTAT -0,738 dan RM +0,695](../assets/images/bab-40/03-correlations.png)
       <figcaption>Gambar 40.3. Kolom yang berhubungan dengan harga</figcaption>
     </figure>
 
@@ -78,7 +78,7 @@ Datanya dari tahun 1970-an. Pakailah untuk belajar, bukan untuk menilai harga ru
 1. Hubungkan `Rumah` ke **Select Rows**. Klik **Add Condition**, lalu atur `MEDV` **is below** `50`.
 
     <figure markdown="span">
-      [![Select Rows: MEDV is below 50, tersisa 490 baris](../assets/images/bab-40/04-select-rows.png)](../assets/images/bab-40/04-select-rows.png)
+      ![Select Rows: MEDV is below 50, tersisa 490 baris](../assets/images/bab-40/04-select-rows.png)
       <figcaption>Gambar 40.4. Mengeluarkan harga yang terpotong</figcaption>
     </figure>
 
@@ -87,7 +87,7 @@ Datanya dari tahun 1970-an. Pakailah untuk belajar, bukan untuk menilai harga ru
 2. Hubungkan **Select Rows** ke **Select Columns**. Pindahkan `B` ke **Ignored**.
 
     <figure markdown="span">
-      [![Select Columns dengan kolom B di Ignored](../assets/images/bab-40/05-select-columns.png)](../assets/images/bab-40/05-select-columns.png)
+      ![Select Columns dengan kolom B di Ignored](../assets/images/bab-40/05-select-columns.png)
       <figcaption>Gambar 40.5. Tidak memakai kolom B</figcaption>
     </figure>
 
@@ -96,7 +96,7 @@ Datanya dari tahun 1970-an. Pakailah untuk belajar, bukan untuk menilai harga ru
 3. Hubungkan **Select Columns** ke **Data Sampler**. Atur **Fixed proportion of data** ke 70% dan centang **Replicable (deterministic) sampling**. Hapus centang **Stratify sample (when possible)**, lalu klik **Sample Data**.
 
     <figure markdown="span">
-      [![Data Sampler: 343 dan 147 baris](../assets/images/bab-40/06-data-sampler.png)](../assets/images/bab-40/06-data-sampler.png)
+      ![Data Sampler: 343 dan 147 baris](../assets/images/bab-40/06-data-sampler.png)
       <figcaption>Gambar 40.6. Memisahkan data uji akhir</figcaption>
     </figure>
 
@@ -109,7 +109,7 @@ Datanya dari tahun 1970-an. Pakailah untuk belajar, bukan untuk menilai harga ru
 2. Hubungkan **Data Sampler** dan ketiga model ke **Test and Score**. Atur **Number of folds** ke 5. Hapus centang **Stratified**, karena pilihan itu hanya untuk target kategori.
 
     <figure markdown="span">
-      [![Test and Score membandingkan tiga model](../assets/images/bab-40/07-test-and-score.png)](../assets/images/bab-40/07-test-and-score.png)
+      ![Test and Score membandingkan tiga model](../assets/images/bab-40/07-test-and-score.png)
       <figcaption>Gambar 40.7. Membandingkan model</figcaption>
     </figure>
 
@@ -128,7 +128,7 @@ Datanya dari tahun 1970-an. Pakailah untuk belajar, bukan untuk menilai harga ru
 2. Tambahkan **Predictions** dan beri nama `Uji Akhir`. Hubungkan **Random Forest** dan **Data Sampler** ke sana. Klik dua kali garis dari **Data Sampler**, lalu ganti sambungannya menjadi **Remaining Data** ke **Data**.
 
     <figure markdown="span">
-      [![Predictions pada 147 wilayah: MAE 1,928 dan R2 0,891](../assets/images/bab-40/08-uji-akhir.png)](../assets/images/bab-40/08-uji-akhir.png)
+      ![Predictions pada 147 wilayah: MAE 1,928 dan R2 0,891](../assets/images/bab-40/08-uji-akhir.png)
       <figcaption>Gambar 40.8. Nilai pada data yang belum pernah dilihat</figcaption>
     </figure>
 
@@ -137,7 +137,7 @@ Datanya dari tahun 1970-an. Pakailah untuk belajar, bukan untuk menilai harga ru
 3. Hubungkan `Uji Akhir` ke **Scatter Plot** dan beri nama `Tebakan dan Asli`. Pilih `MEDV` di **Axis x**, `Random Forest` di **Axis y**, dan **(Same color)** di **Color**. Centang **Show regression line**.
 
     <figure markdown="span">
-      [![Scatter Plot harga asli dan tebakan, r = 0,94](../assets/images/bab-40/09-tebakan-dan-asli.png)](../assets/images/bab-40/09-tebakan-dan-asli.png)
+      ![Scatter Plot harga asli dan tebakan, r = 0,94](../assets/images/bab-40/09-tebakan-dan-asli.png)
       <figcaption>Gambar 40.9. Tebakan dibandingkan harga asli</figcaption>
     </figure>
 
@@ -148,7 +148,7 @@ Datanya dari tahun 1970-an. Pakailah untuk belajar, bukan untuk menilai harga ru
 1. Hubungkan **Select Columns** ke **Create Instance** dan beri nama `Wilayah Baru`. Klik **Median**, isi `RM` dengan 7, lalu gulir ke bawah dan isi `LSTAT` dengan 5. Hapus centang **Append this instance to input data**.
 
     <figure markdown="span">
-      [![Create Instance dengan RM 7](../assets/images/bab-40/10-wilayah-baru.png)](../assets/images/bab-40/10-wilayah-baru.png)
+      ![Create Instance dengan RM 7](../assets/images/bab-40/10-wilayah-baru.png)
       <figcaption>Gambar 40.10. Membuat satu wilayah</figcaption>
     </figure>
 
@@ -157,7 +157,7 @@ Datanya dari tahun 1970-an. Pakailah untuk belajar, bukan untuk menilai harga ru
 2. Tambahkan **Predictions** lain dan beri nama `Prediksi`. Hubungkan **Random Forest** dan `Wilayah Baru` ke sana. Pilih **(None)** di **Shown regression error** dan hapus centang di bawah tabel, karena harga aslinya tidak ada.
 
     <figure markdown="span">
-      [![Predictions: harga ditebak 31,4](../assets/images/bab-40/11-prediksi.png)](../assets/images/bab-40/11-prediksi.png)
+      ![Predictions: harga ditebak 31,4](../assets/images/bab-40/11-prediksi.png)
       <figcaption>Gambar 40.11. Prediksi untuk wilayah baru</figcaption>
     </figure>
 
@@ -166,7 +166,7 @@ Datanya dari tahun 1970-an. Pakailah untuk belajar, bukan untuk menilai harga ru
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir proyek](../assets/images/bab-40/12-kanvas-akhir.png)](../assets/images/bab-40/12-kanvas-akhir.png)
+  ![Kanvas akhir proyek](../assets/images/bab-40/12-kanvas-akhir.png)
   <figcaption>Gambar 40.12. Workflow akhir</figcaption>
 </figure>
 

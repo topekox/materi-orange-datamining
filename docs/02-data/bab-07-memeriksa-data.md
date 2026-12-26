@@ -57,14 +57,14 @@ Nilai yang jauh berbeda dari kebanyakan nilai lain disebut **pencilan** (*outlie
 1. Tambahkan widget **File** dan ganti namanya menjadi `Data Jantung`. Muat `heart_disease.tab` lewat **Browse documentation datasets**.
 
     <figure markdown="span">
-      [![Widget File berisi heart_disease.tab dengan 303 baris dan 13 feature](../assets/images/bab-07/01-memuat-data-jantung.png)](../assets/images/bab-07/01-memuat-data-jantung.png)
+      ![Widget File berisi heart_disease.tab dengan 303 baris dan 13 feature](../assets/images/bab-07/01-memuat-data-jantung.png)
       <figcaption>Gambar 7.1. Memuat dataset Heart Disease</figcaption>
     </figure>
 
 2. Hubungkan **Data Jantung** ke **Data Table**, lalu buka tabelnya. Baca bagian **Info** lebih dulu.
 
     <figure markdown="span">
-      [![Data Table dengan info 303 instances, 13 features, 0.2 % missing data, dan target dengan 2 nilai](../assets/images/bab-07/02-ringkasan-data-table.png)](../assets/images/bab-07/02-ringkasan-data-table.png)
+      ![Data Table dengan info 303 instances, 13 features, 0.2 % missing data, dan target dengan 2 nilai](../assets/images/bab-07/02-ringkasan-data-table.png)
       <figcaption>Gambar 7.2. Ringkasan data di bagian Info</figcaption>
     </figure>
 
@@ -73,7 +73,7 @@ Nilai yang jauh berbeda dari kebanyakan nilai lain disebut **pencilan** (*outlie
 3. Klik judul kolom `cholesterol` dua kali. Klik pertama mengurutkan dari yang terkecil, klik kedua dari yang terbesar.
 
     <figure markdown="span">
-      [![Tabel terurut menurut kolesterol, baris teratas bernomor 153 dengan nilai 564](../assets/images/bab-07/03-kolesterol-terurut.png)](../assets/images/bab-07/03-kolesterol-terurut.png)
+      ![Tabel terurut menurut kolesterol, baris teratas bernomor 153 dengan nilai 564](../assets/images/bab-07/03-kolesterol-terurut.png)
       <figcaption>Gambar 7.3. Kolesterol diurutkan dari yang terbesar</figcaption>
     </figure>
 
@@ -84,7 +84,7 @@ Nilai yang jauh berbeda dari kebanyakan nilai lain disebut **pencilan** (*outlie
 5. Centang **Visualize numeric values**. Setiap angka mendapat garis yang panjangnya mengikuti nilainya.
 
     <figure markdown="span">
-      [![Kolom numerik dengan garis biru untuk target 0 dan merah untuk target 1](../assets/images/bab-07/04-visualize-numeric.png)](../assets/images/bab-07/04-visualize-numeric.png)
+      ![Kolom numerik dengan garis biru untuk target 0 dan merah untuk target 1](../assets/images/bab-07/04-visualize-numeric.png)
       <figcaption>Gambar 7.4. Angka ditampilkan bersama garis</figcaption>
     </figure>
 
@@ -93,7 +93,7 @@ Nilai yang jauh berbeda dari kebanyakan nilai lain disebut **pencilan** (*outlie
 6. Geser tabel ke kanan sampai kolom `major vessels colored`, lalu gulir ke baris 167.
 
     <figure markdown="span">
-      [![Baris 167 berisi tanda tanya pada kolom major vessels colored](../assets/images/bab-07/05-nilai-kosong.png)](../assets/images/bab-07/05-nilai-kosong.png)
+      ![Baris 167 berisi tanda tanya pada kolom major vessels colored](../assets/images/bab-07/05-nilai-kosong.png)
       <figcaption>Gambar 7.5. Tanda tanya di baris 167 berarti nilainya kosong</figcaption>
     </figure>
 
@@ -107,7 +107,7 @@ Nilai yang jauh berbeda dari kebanyakan nilai lain disebut **pencilan** (*outlie
 1. Hubungkan **Data Jantung** ke **Data Info**, lalu buka jendelanya.
 
     <figure markdown="span">
-      [![Data Info: 303 rows, 14 columns, 7 categorical, 6 numeric, 6 nilai kosong](../assets/images/bab-07/06-data-info.png)](../assets/images/bab-07/06-data-info.png)
+      ![Data Info: 303 rows, 14 columns, 7 categorical, 6 numeric, 6 nilai kosong](../assets/images/bab-07/06-data-info.png)
       <figcaption>Gambar 7.6. Ringkasan data dan asal-usulnya</figcaption>
     </figure>
 
@@ -118,7 +118,7 @@ Nilai yang jauh berbeda dari kebanyakan nilai lain disebut **pencilan** (*outlie
 1. Hubungkan **Data Jantung** ke **Column Statistics**, lalu buka jendelanya. Setiap baris di sini mewakili satu **kolom** data.
 
     <figure markdown="span">
-      [![Column Statistics menampilkan sebaran, mean, mode, median, dispersion, min, max, dan missing setiap kolom](../assets/images/bab-07/07-column-statistics.png)](../assets/images/bab-07/07-column-statistics.png)
+      ![Column Statistics menampilkan sebaran, mean, mode, median, dispersion, min, max, dan missing setiap kolom](../assets/images/bab-07/07-column-statistics.png)
       <figcaption>Gambar 7.7. Statistik setiap kolom</figcaption>
     </figure>
 
@@ -127,7 +127,7 @@ Nilai yang jauh berbeda dari kebanyakan nilai lain disebut **pencilan** (*outlie
 2. Klik judul **Missing** dua kali. Kolom dengan nilai kosong terbanyak naik ke atas.
 
     <figure markdown="span">
-      [![Baris teratas: major vessels colored dengan 4 nilai kosong dan thal dengan 2 nilai kosong](../assets/images/bab-07/08-urut-missing.png)](../assets/images/bab-07/08-urut-missing.png)
+      ![Baris teratas: major vessels colored dengan 4 nilai kosong dan thal dengan 2 nilai kosong](../assets/images/bab-07/08-urut-missing.png)
       <figcaption>Gambar 7.8. Kolom diurutkan menurut nilai kosong</figcaption>
     </figure>
 
@@ -136,14 +136,14 @@ Nilai yang jauh berbeda dari kebanyakan nilai lain disebut **pencilan** (*outlie
 3. Klik baris `major vessels colored`. Tahan ++cmd++ (di Windows ++ctrl++), lalu klik baris `thal`.
 
     <figure markdown="span">
-      [![Baris major vessels colored dan thal terpilih dan berwarna biru](../assets/images/bab-07/09-kolom-dipilih.png)](../assets/images/bab-07/09-kolom-dipilih.png)
+      ![Baris major vessels colored dan thal terpilih dan berwarna biru](../assets/images/bab-07/09-kolom-dipilih.png)
       <figcaption>Gambar 7.9. Memilih dua kolom sekaligus</figcaption>
     </figure>
 
 4. Hubungkan **Column Statistics** ke **Data Table** baru, ganti namanya menjadi `Kolom Terpilih`, lalu buka jendelanya.
 
     <figure markdown="span">
-      [![Data Table berisi dua kolom saja dengan 1.0 % missing data](../assets/images/bab-07/10-tabel-kolom-terpilih.png)](../assets/images/bab-07/10-tabel-kolom-terpilih.png)
+      ![Data Table berisi dua kolom saja dengan 1.0 % missing data](../assets/images/bab-07/10-tabel-kolom-terpilih.png)
       <figcaption>Gambar 7.10. Hanya kolom terpilih yang dikirim</figcaption>
     </figure>
 
@@ -152,7 +152,7 @@ Nilai yang jauh berbeda dari kebanyakan nilai lain disebut **pencilan** (*outlie
 5. Workflow Anda sekarang seperti ini:
 
     <figure markdown="span">
-      [![Kanvas: Data Jantung terhubung ke Data Table, Data Info, dan Column Statistics; Column Statistics terhubung ke Kolom Terpilih](../assets/images/bab-07/11-kanvas-akhir.png)](../assets/images/bab-07/11-kanvas-akhir.png)
+      ![Kanvas: Data Jantung terhubung ke Data Table, Data Info, dan Column Statistics; Column Statistics terhubung ke Kolom Terpilih](../assets/images/bab-07/11-kanvas-akhir.png)
       <figcaption>Gambar 7.11. Workflow akhir</figcaption>
     </figure>
 

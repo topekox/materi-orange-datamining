@@ -46,7 +46,7 @@ Bab ini memakai **Heart Disease**, dataset bawaan Orange berisi 303 pasien. Targ
 2. Pilih `age` di **Variable**, ubah **Split by** menjadi **(None)**, lalu geser **Bin width** ke 10.
 
     <figure markdown="span">
-      [![Distributions untuk age dengan Bin width 10; batang tertinggi pada umur 50 sampai 60](../assets/images/bab-10/01-umur-10.png)](../assets/images/bab-10/01-umur-10.png)
+      ![Distributions untuk age dengan Bin width 10; batang tertinggi pada umur 50 sampai 60](../assets/images/bab-10/01-umur-10.png)
       <figcaption>Gambar 10.1. Sebaran umur dengan lebar kelompok 10 tahun</figcaption>
     </figure>
 
@@ -55,7 +55,7 @@ Bab ini memakai **Heart Disease**, dataset bawaan Orange berisi 303 pasien. Targ
 3. Geser **Bin width** ke 2.
 
     <figure markdown="span">
-      [![Distributions untuk age dengan Bin width 2; batang lebih banyak dan naik turun](../assets/images/bab-10/02-umur-2.png)](../assets/images/bab-10/02-umur-2.png)
+      ![Distributions untuk age dengan Bin width 2; batang lebih banyak dan naik turun](../assets/images/bab-10/02-umur-2.png)
       <figcaption>Gambar 10.2. Sebaran umur dengan lebar kelompok 2 tahun</figcaption>
     </figure>
 
@@ -69,7 +69,7 @@ Bab ini memakai **Heart Disease**, dataset bawaan Orange berisi 303 pasien. Targ
 1. Pilih `max HR`, ubah **Split by** menjadi `diameter narrowing`, lalu atur **Bin width** ke 10.
 
     <figure markdown="span">
-      [![Distributions untuk max HR dibagi menurut diameter narrowing; batang merah lebih ke kiri daripada batang biru](../assets/images/bab-10/03-maxhr-split.png)](../assets/images/bab-10/03-maxhr-split.png)
+      ![Distributions untuk max HR dibagi menurut diameter narrowing; batang merah lebih ke kiri daripada batang biru](../assets/images/bab-10/03-maxhr-split.png)
       <figcaption>Gambar 10.3. Denyut jantung maksimum menurut target</figcaption>
     </figure>
 
@@ -78,7 +78,7 @@ Bab ini memakai **Heart Disease**, dataset bawaan Orange berisi 303 pasien. Targ
 2. Pilih `chest pain`, lalu centang **Show probabilities**.
 
     <figure markdown="span">
-      [![Distributions untuk chest pain dengan Show probabilities; batang merah tertinggi pada asymptomatic](../assets/images/bab-10/04-nyeri-peluang.png)](../assets/images/bab-10/04-nyeri-peluang.png)
+      ![Distributions untuk chest pain dengan Show probabilities; batang merah tertinggi pada asymptomatic](../assets/images/bab-10/04-nyeri-peluang.png)
       <figcaption>Gambar 10.4. Peluang setiap kelas menurut jenis nyeri dada</figcaption>
     </figure>
 
@@ -91,7 +91,7 @@ Bab ini memakai **Heart Disease**, dataset bawaan Orange berisi 303 pasien. Targ
 1. Hubungkan **Data Jantung** ke **Box Plot** dan buka jendelanya. Pilih `max HR` di **Variable** dan `diameter narrowing` di **Subgroups**. Di **Display**, pilih **No comparison**.
 
     <figure markdown="span">
-      [![Box Plot max HR per kelas dengan No comparison; median kelas 0 adalah 161 dan kelas 1 adalah 142](../assets/images/bab-10/05-box-maxhr.png)](../assets/images/bab-10/05-box-maxhr.png)
+      ![Box Plot max HR per kelas dengan No comparison; median kelas 0 adalah 161 dan kelas 1 adalah 142](../assets/images/bab-10/05-box-maxhr.png)
       <figcaption>Gambar 10.5. Box plot denyut jantung maksimum</figcaption>
     </figure>
 
@@ -110,7 +110,7 @@ Bab ini memakai **Heart Disease**, dataset bawaan Orange berisi 303 pasien. Targ
 2. Hapus centang **Annotate** supaya angkanya tidak bertumpuk dengan garis pembanding, lalu pilih **Compare means**.
 
     <figure markdown="span">
-      [![Box Plot max HR dengan Compare means; tertulis Student's t 7.885, p=0.000, N=303](../assets/images/bab-10/06-box-uji.png)](../assets/images/bab-10/06-box-uji.png)
+      ![Box Plot max HR dengan Compare means; tertulis Student's t 7.885, p=0.000, N=303](../assets/images/bab-10/06-box-uji.png)
       <figcaption>Gambar 10.6. Membandingkan rata-rata dua kelompok</figcaption>
     </figure>
 
@@ -119,7 +119,7 @@ Bab ini memakai **Heart Disease**, dataset bawaan Orange berisi 303 pasien. Targ
 3. Centang **Order by relevance to subgroups**.
 
     <figure markdown="span">
-      [![Daftar Variable di Box Plot terurut: thal, chest pain, major vessels colored, ST by exercise, max HR](../assets/images/bab-10/07-relevansi.png)](../assets/images/bab-10/07-relevansi.png)
+      ![Daftar Variable di Box Plot terurut: thal, chest pain, major vessels colored, ST by exercise, max HR](../assets/images/bab-10/07-relevansi.png)
       <figcaption>Gambar 10.7. Kolom diurutkan menurut perbedaannya antarkelompok</figcaption>
     </figure>
 
@@ -128,7 +128,7 @@ Bab ini memakai **Heart Disease**, dataset bawaan Orange berisi 303 pasien. Targ
 4. Pilih `gender`.
 
     <figure markdown="span">
-      [![Box Plot gender per kelas berupa batang persentase female dan male](../assets/images/bab-10/08-box-gender.png)](../assets/images/bab-10/08-box-gender.png)
+      ![Box Plot gender per kelas berupa batang persentase female dan male](../assets/images/bab-10/08-box-gender.png)
       <figcaption>Gambar 10.8. Perbandingan kolom kategorikal</figcaption>
     </figure>
 
@@ -139,7 +139,7 @@ Bab ini memakai **Heart Disease**, dataset bawaan Orange berisi 303 pasien. Targ
 1. Hubungkan **Data Jantung** ke **Violin Plot** dan buka jendelanya. Pilih `max HR` di **Variable** dan `diameter narrowing` di **Subgroups**.
 
     <figure markdown="span">
-      [![Violin Plot max HR untuk kelas 0 dan 1, masing-masing dengan box plot kecil di tengah](../assets/images/bab-10/09-violin-maxhr.png)](../assets/images/bab-10/09-violin-maxhr.png)
+      ![Violin Plot max HR untuk kelas 0 dan 1, masing-masing dengan box plot kecil di tengah](../assets/images/bab-10/09-violin-maxhr.png)
       <figcaption>Gambar 10.9. Violin plot denyut jantung maksimum</figcaption>
     </figure>
 
@@ -148,7 +148,7 @@ Bab ini memakai **Heart Disease**, dataset bawaan Orange berisi 303 pasien. Targ
 2. Pilih `ST by exercise`.
 
     <figure markdown="span">
-      [![Violin Plot ST by exercise; kelas 0 melebar di dekat nol, kelas 1 lebih merata](../assets/images/bab-10/10-violin-st.png)](../assets/images/bab-10/10-violin-st.png)
+      ![Violin Plot ST by exercise; kelas 0 melebar di dekat nol, kelas 1 lebih merata](../assets/images/bab-10/10-violin-st.png)
       <figcaption>Gambar 10.10. Bentuk sebaran yang berbeda</figcaption>
     </figure>
 
@@ -159,7 +159,7 @@ Bab ini memakai **Heart Disease**, dataset bawaan Orange berisi 303 pasien. Targ
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas: Data Jantung terhubung ke Distributions, Box Plot, dan Violin Plot](../assets/images/bab-10/11-kanvas-akhir.png)](../assets/images/bab-10/11-kanvas-akhir.png)
+  ![Kanvas: Data Jantung terhubung ke Distributions, Box Plot, dan Violin Plot](../assets/images/bab-10/11-kanvas-akhir.png)
   <figcaption>Gambar 10.11. Workflow akhir</figcaption>
 </figure>
 

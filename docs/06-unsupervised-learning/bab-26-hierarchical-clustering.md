@@ -58,21 +58,21 @@ Kita mulai dengan 15 hewan agar mudah dibaca.
 1. Tambahkan **File** bernama `Hewan` dan pilih `zoo`. Hubungkan ke **Data Sampler**. Pilih **Fixed sample size** dengan nilai `15`, lalu klik **Sample Data**.
 
     <figure markdown="span">
-      [![Data Sampler dengan Fixed sample size 15, keluaran 15 dan 86 baris](../assets/images/bab-26/01-data-sampler.png)](../assets/images/bab-26/01-data-sampler.png)
+      ![Data Sampler dengan Fixed sample size 15, keluaran 15 dan 86 baris](../assets/images/bab-26/01-data-sampler.png)
       <figcaption>Gambar 26.1. Mengambil 15 hewan sebagai contoh</figcaption>
     </figure>
 
 2. Hubungkan **Data Sampler** ke **Distances** bernama `Jarak Contoh`. Pilih **Rows** dan **Euclidean (normalized)**.
 
     <figure markdown="span">
-      [![Distances dengan Compare Rows dan Euclidean (normalized)](../assets/images/bab-26/02-distances.png)](../assets/images/bab-26/02-distances.png)
+      ![Distances dengan Compare Rows dan Euclidean (normalized)](../assets/images/bab-26/02-distances.png)
       <figcaption>Gambar 26.2. Memilih cara mengukur jarak</figcaption>
     </figure>
 
 3. Hubungkan `Jarak Contoh` ke **Distance Matrix**. Di **Labels**, pilih `name`.
 
     <figure markdown="span">
-      [![Distance Matrix 15 hewan, misalnya puma dan lion 0,000](../assets/images/bab-26/03-distance-matrix.png)](../assets/images/bab-26/03-distance-matrix.png)
+      ![Distance Matrix 15 hewan, misalnya puma dan lion 0,000](../assets/images/bab-26/03-distance-matrix.png)
       <figcaption>Gambar 26.3. Jarak antara setiap pasangan hewan</figcaption>
     </figure>
 
@@ -83,7 +83,7 @@ Kita mulai dengan 15 hewan agar mudah dibaca.
 1. Hubungkan `Jarak Contoh` ke **Distance Map**. Di **Element Sorting**, pilih **Clustering with ordered leaves**. Di **Annotations**, pilih `name`.
 
     <figure markdown="span">
-      [![Distance Map: kotak biru tua untuk hewan yang mirip](../assets/images/bab-26/04-distance-map.png)](../assets/images/bab-26/04-distance-map.png)
+      ![Distance Map: kotak biru tua untuk hewan yang mirip](../assets/images/bab-26/04-distance-map.png)
       <figcaption>Gambar 26.4. Jarak dalam bentuk warna</figcaption>
     </figure>
 
@@ -94,7 +94,7 @@ Kita mulai dengan 15 hewan agar mudah dibaca.
 1. Hubungkan `Jarak Contoh` ke **Hierarchical Clustering** bernama `Dendrogram Contoh`. Di **Linkage**, pilih **Ward**. Di **Annotations**, pilih `name`. Di **Selection**, pilih **Top N** dengan nilai `3`.
 
     <figure markdown="span">
-      [![Dendrogram 15 hewan dengan tiga klaster C1, C2, dan C3](../assets/images/bab-26/05-dendrogram.png)](../assets/images/bab-26/05-dendrogram.png)
+      ![Dendrogram 15 hewan dengan tiga klaster C1, C2, dan C3](../assets/images/bab-26/05-dendrogram.png)
       <figcaption>Gambar 26.5. Dendrogram dengan tiga klaster</figcaption>
     </figure>
 
@@ -107,7 +107,7 @@ Kita mulai dengan 15 hewan agar mudah dibaca.
 1. Hubungkan `Hewan` ke **Distances** kedua bernama `Jarak Semua`, lalu ke **Hierarchical Clustering** baru. Pilih **Ward**, `name`, dan **Top N** `4`. Di **Pruning**, pilih **Max depth** dengan nilai `4`.
 
     <figure markdown="span">
-      [![Dendrogram 101 hewan yang diringkas, dengan empat klaster](../assets/images/bab-26/06-semua-hewan.png)](../assets/images/bab-26/06-semua-hewan.png)
+      ![Dendrogram 101 hewan yang diringkas, dengan empat klaster](../assets/images/bab-26/06-semua-hewan.png)
       <figcaption>Gambar 26.6. Empat klaster dari 101 hewan</figcaption>
     </figure>
 
@@ -118,14 +118,14 @@ Kita mulai dengan 15 hewan agar mudah dibaca.
 1. Hubungkan **Hierarchical Clustering** ke **Pivot Table**. Pilih `Cluster` di **Rows**, `type` di **Columns**, dan **(None)** di **Values**. Centang **Count**.
 
     <figure markdown="span">
-      [![Pivot Table: C1 41 mamalia, C2 20 burung dan 1 reptil, C3 13 ikan, C4 26 hewan lain](../assets/images/bab-26/07-pivot.png)](../assets/images/bab-26/07-pivot.png)
+      ![Pivot Table: C1 41 mamalia, C2 20 burung dan 1 reptil, C3 13 ikan, C4 26 hewan lain](../assets/images/bab-26/07-pivot.png)
       <figcaption>Gambar 26.7. Klaster dibandingkan dengan jenis hewan</figcaption>
     </figure>
 
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-26/08-kanvas-akhir.png)](../assets/images/bab-26/08-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-26/08-kanvas-akhir.png)
   <figcaption>Gambar 26.8. Workflow akhir</figcaption>
 </figure>
 

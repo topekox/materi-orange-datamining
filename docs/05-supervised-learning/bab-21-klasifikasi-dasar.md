@@ -37,14 +37,14 @@ Keduanya bawaan Orange:
 1. Tambahkan **File** bernama `Iris` dan pilih `iris`. Hubungkan ke **Tree**. Biarkan pengaturannya.
 
     <figure markdown="span">
-      [![Jendela widget Tree dengan pengaturan bawaan](../assets/images/bab-21/01-tree.png)](../assets/images/bab-21/01-tree.png)
+      ![Jendela widget Tree dengan pengaturan bawaan](../assets/images/bab-21/01-tree.png)
       <figcaption>Gambar 21.1. Pengaturan Tree</figcaption>
     </figure>
 
 2. Hubungkan **Tree** ke **Tree Viewer**, lalu klik simpul `petal length` yang berada di cabang `≤ 1.7`.
 
     <figure markdown="span">
-      [![Tree Viewer untuk data iris dengan satu simpul petal length dipilih](../assets/images/bab-21/02-tree-viewer.png)](../assets/images/bab-21/02-tree-viewer.png)
+      ![Tree Viewer untuk data iris dengan satu simpul petal length dipilih](../assets/images/bab-21/02-tree-viewer.png)
       <figcaption>Gambar 21.2. Pohon keputusan untuk Iris</figcaption>
     </figure>
 
@@ -55,7 +55,7 @@ Keduanya bawaan Orange:
 3. Hubungkan **Tree Viewer** ke **Data Table**.
 
     <figure markdown="span">
-      [![Data Table berisi 54 bunga dari simpul yang dipilih](../assets/images/bab-21/03-data-table.png)](../assets/images/bab-21/03-data-table.png)
+      ![Data Table berisi 54 bunga dari simpul yang dipilih](../assets/images/bab-21/03-data-table.png)
       <figcaption>Gambar 21.3. Isi simpul yang dipilih</figcaption>
     </figure>
 
@@ -68,7 +68,7 @@ Keduanya bawaan Orange:
 2. Tambahkan **kNN** dan **Naive Bayes** dari kategori **Model**. Hubungkan keduanya, beserta **Tree**, ke **Test and Score**. Biarkan **Cross validation** dengan **Number of folds** 5 dan **Stratified** tercentang.
 
     <figure markdown="span">
-      [![Test and Score: CA Tree 0,749, kNN 0,620, Naive Bayes 0,835](../assets/images/bab-21/04-skor-awal.png)](../assets/images/bab-21/04-skor-awal.png)
+      ![Test and Score: CA Tree 0,749, kNN 0,620, Naive Bayes 0,835](../assets/images/bab-21/04-skor-awal.png)
       <figcaption>Gambar 21.4. Perbandingan pertama</figcaption>
     </figure>
 
@@ -79,7 +79,7 @@ Keduanya bawaan Orange:
 1. Buka jendela **kNN**.
 
     <figure markdown="span">
-      [![Jendela kNN: 5 tetangga, jarak Euclidean, bobot Uniform](../assets/images/bab-21/05-knn.png)](../assets/images/bab-21/05-knn.png)
+      ![Jendela kNN: 5 tetangga, jarak Euclidean, bobot Uniform](../assets/images/bab-21/05-knn.png)
       <figcaption>Gambar 21.5. Pengaturan kNN</figcaption>
     </figure>
 
@@ -88,14 +88,14 @@ Keduanya bawaan Orange:
 2. Tambahkan **Preprocess**. Di jendelanya, klik dua kali **Normalize Features** dan biarkan **Standardize to μ=0, σ²=1**.
 
     <figure markdown="span">
-      [![Preprocess dengan Normalize Features, pilihan Standardize](../assets/images/bab-21/06-preprocess.png)](../assets/images/bab-21/06-preprocess.png)
+      ![Preprocess dengan Normalize Features, pilihan Standardize](../assets/images/bab-21/06-preprocess.png)
       <figcaption>Gambar 21.6. Menyiapkan normalisasi</figcaption>
     </figure>
 
 3. Tambahkan **kNN** kedua, ubah judulnya menjadi `kNN Normalisasi`. Hubungkan **Preprocess** ke widget ini, lalu hubungkan widget ini ke **Test and Score**.
 
     <figure markdown="span">
-      [![Test and Score: kNN Normalisasi mendapat CA 0,842](../assets/images/bab-21/07-skor-normalisasi.png)](../assets/images/bab-21/07-skor-normalisasi.png)
+      ![Test and Score: kNN Normalisasi mendapat CA 0,842](../assets/images/bab-21/07-skor-normalisasi.png)
       <figcaption>Gambar 21.7. kNN setelah dinormalisasi</figcaption>
     </figure>
 
@@ -107,7 +107,7 @@ Keduanya bawaan Orange:
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-21/08-kanvas-akhir.png)](../assets/images/bab-21/08-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-21/08-kanvas-akhir.png)
   <figcaption>Gambar 21.8. Workflow akhir</figcaption>
 </figure>
 

@@ -43,7 +43,7 @@ Cara membacanya sama:
 2. Di daftar **Features**, kolom yang dipakai tercetak **tebal**. Klik `petal width` jika belum tebal, supaya keempat ukuran dipakai.
 
     <figure markdown="span">
-      [![Linear Projection Iris dengan Circular Placement: setosa terpisah di kanan atas, versicolor dan virginica berdekatan di kiri bawah](../assets/images/bab-14/01-linear-circular.png)](../assets/images/bab-14/01-linear-circular.png)
+      ![Linear Projection Iris dengan Circular Placement: setosa terpisah di kanan atas, versicolor dan virginica berdekatan di kiri bawah](../assets/images/bab-14/01-linear-circular.png)
       <figcaption>Gambar 14.1. Empat ukuran bunga dalam satu gambar</figcaption>
     </figure>
 
@@ -52,7 +52,7 @@ Cara membacanya sama:
 3. Pilih **Linear Discriminant Analysis**.
 
     <figure markdown="span">
-      [![Linear Projection dengan Linear Discriminant Analysis: tiga spesies berjajar, virginica dan versicolor masih sedikit bersentuhan](../assets/images/bab-14/02-linear-lda.png)](../assets/images/bab-14/02-linear-lda.png)
+      ![Linear Projection dengan Linear Discriminant Analysis: tiga spesies berjajar, virginica dan versicolor masih sedikit bersentuhan](../assets/images/bab-14/02-linear-lda.png)
       <figcaption>Gambar 14.2. Penempatan yang mencari pemisahan antarspesies</figcaption>
     </figure>
 
@@ -66,7 +66,7 @@ Cara membacanya sama:
 1. Hubungkan **Data Iris** ke **Radviz** dan buka jendelanya. Pastikan keempat ukuran tercetak tebal di **Features**.
 
     <figure markdown="span">
-      [![Radviz Iris: empat fitur di tepi lingkaran, setosa tertarik ke sepal width](../assets/images/bab-14/03-radviz.png)](../assets/images/bab-14/03-radviz.png)
+      ![Radviz Iris: empat fitur di tepi lingkaran, setosa tertarik ke sepal width](../assets/images/bab-14/03-radviz.png)
       <figcaption>Gambar 14.3. Setiap fitur menarik titik ke arahnya</figcaption>
     </figure>
 
@@ -77,14 +77,14 @@ Cara membacanya sama:
 1. Tambahkan widget **File** bernama `Data Hewan` dan pilih `zoo.tab`.
 
     <figure markdown="span">
-      [![Widget File memuat zoo.tab: 101 instances, 16 features, dan target dengan 7 nilai](../assets/images/bab-14/04-widget-file.png)](../assets/images/bab-14/04-widget-file.png)
+      ![Widget File memuat zoo.tab: 101 instances, 16 features, dan target dengan 7 nilai](../assets/images/bab-14/04-widget-file.png)
       <figcaption>Gambar 14.4. Dataset Zoo di widget File</figcaption>
     </figure>
 
 2. Hubungkan **Data Hewan** ke **FreeViz** dan buka jendelanya.
 
     <figure markdown="span">
-      [![FreeViz sebelum dioptimalkan: panah tersebar merata dan jenis hewan bercampur](../assets/images/bab-14/05-freeviz-awal.png)](../assets/images/bab-14/05-freeviz-awal.png)
+      ![FreeViz sebelum dioptimalkan: panah tersebar merata dan jenis hewan bercampur](../assets/images/bab-14/05-freeviz-awal.png)
       <figcaption>Gambar 14.5. Sebelum dioptimalkan, jenis hewan masih bercampur</figcaption>
     </figure>
 
@@ -93,7 +93,7 @@ Cara membacanya sama:
 3. Centang **Gravity**, lalu klik **Start**. Setelah selesai, gulir panel kiri dan geser **Hide radius** ke sekitar tengah untuk menyembunyikan panah yang pendek. Kecilkan **Symbol size** jika titiknya terlalu besar.
 
     <figure markdown="span">
-      [![FreeViz setelah dioptimalkan: burung di arah feathers, mamalia di arah milk, ikan di bawah](../assets/images/bab-14/06-freeviz-hasil.png)](../assets/images/bab-14/06-freeviz-hasil.png)
+      ![FreeViz setelah dioptimalkan: burung di arah feathers, mamalia di arah milk, ikan di bawah](../assets/images/bab-14/06-freeviz-hasil.png)
       <figcaption>Gambar 14.6. Setelah dioptimalkan, jenis hewan mengelompok</figcaption>
     </figure>
 
@@ -102,7 +102,7 @@ Cara membacanya sama:
 4. Perhatikan satu titik mamalia yang terpisah di kiri kelompoknya. Hubungkan **FreeViz** ke **Data Table**, klik titik itu, lalu buka **Data Table**.
 
     <figure markdown="span">
-      [![Data Table berisi platypus: jenis mammal, hair 1, eggs 1, milk 1](../assets/images/bab-14/07-data-table.png)](../assets/images/bab-14/07-data-table.png)
+      ![Data Table berisi platypus: jenis mammal, hair 1, eggs 1, milk 1](../assets/images/bab-14/07-data-table.png)
       <figcaption>Gambar 14.7. Hewan yang terpisah ternyata platypus</figcaption>
     </figure>
 
@@ -111,7 +111,7 @@ Cara membacanya sama:
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas: Data Iris ke Linear Projection dan Radviz, Data Hewan ke FreeViz lalu Data Table](../assets/images/bab-14/08-kanvas-akhir.png)](../assets/images/bab-14/08-kanvas-akhir.png)
+  ![Kanvas: Data Iris ke Linear Projection dan Radviz, Data Hewan ke FreeViz lalu Data Table](../assets/images/bab-14/08-kanvas-akhir.png)
   <figcaption>Gambar 14.8. Workflow akhir</figcaption>
 </figure>
 

@@ -58,14 +58,14 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 1. Buka aplikasi Orange. Jendela **Welcome to Orange** akan muncul.
 
     <figure markdown="span">
-      [![Jendela Welcome to Orange berisi tombol New, Open, Recent, Video Tutorials, Get Started, Examples, dan Documentation](../assets/images/bab-03/01-layar-pembuka.png)](../assets/images/bab-03/01-layar-pembuka.png)
+      ![Jendela Welcome to Orange berisi tombol New, Open, Recent, Video Tutorials, Get Started, Examples, dan Documentation](../assets/images/bab-03/01-layar-pembuka.png)
       <figcaption>Gambar 3.1. Layar pembuka Orange</figcaption>
     </figure>
 
 2. Klik **New** untuk membuat workflow baru. Kanvas kosong berjudul **Untitled** siap dipakai.
 
     <figure markdown="span">
-      [![Jendela utama Orange dengan toolbox di kiri dan kanvas kosong di kanan](../assets/images/bab-03/02-kanvas-kosong.png)](../assets/images/bab-03/02-kanvas-kosong.png)
+      ![Jendela utama Orange dengan toolbox di kiri dan kanvas kosong di kanan](../assets/images/bab-03/02-kanvas-kosong.png)
       <figcaption>Gambar 3.2. Toolbox di sebelah kiri dan kanvas kosong di sebelah kanan</figcaption>
     </figure>
 
@@ -77,7 +77,7 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 1. Di toolbox, buka kategori **Data**, lalu klik widget **File**. Widget itu muncul di kanvas. Anda juga bisa menyeretnya dari toolbox.
 
     <figure markdown="span">
-      [![Widget File berada di kanvas dengan garis putus-putus di sisi kanannya](../assets/images/bab-03/03-widget-file-di-kanvas.png)](../assets/images/bab-03/03-widget-file-di-kanvas.png)
+      ![Widget File berada di kanvas dengan garis putus-putus di sisi kanannya](../assets/images/bab-03/03-widget-file-di-kanvas.png)
       <figcaption>Gambar 3.3. Widget File di kanvas</figcaption>
     </figure>
 
@@ -86,7 +86,7 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 2. Klik dua kali widget **File** untuk membuka jendelanya. Pada pemasangan baru, `iris.tab` sudah terpilih di bagian **Source**.
 
     <figure markdown="span">
-      [![Jendela widget File menampilkan dataset Iris dengan 150 baris dan lima kolom](../assets/images/bab-03/04-jendela-file.png)](../assets/images/bab-03/04-jendela-file.png)
+      ![Jendela widget File menampilkan dataset Iris dengan 150 baris dan lima kolom](../assets/images/bab-03/04-jendela-file.png)
       <figcaption>Gambar 3.4. Jendela widget File dengan dataset Iris</figcaption>
     </figure>
 
@@ -107,14 +107,14 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 1. Seret dari sisi kanan **File** ke area kosong di kanvas, lalu lepaskan. Menu pencarian widget akan muncul. Ketik `data table`.
 
     <figure markdown="span">
-      [![Menu pencarian widget dengan teks data table dan satu hasil bernama Data Table](../assets/images/bab-03/05-menu-cepat.png)](../assets/images/bab-03/05-menu-cepat.png)
+      ![Menu pencarian widget dengan teks data table dan satu hasil bernama Data Table](../assets/images/bab-03/05-menu-cepat.png)
       <figcaption>Gambar 3.5. Mencari widget dari menu cepat</figcaption>
     </figure>
 
 2. Tekan ++enter++. **Data Table** ditambahkan dan langsung terhubung ke **File**.
 
     <figure markdown="span">
-      [![Kanvas berisi widget File yang terhubung ke Data Table melalui sinyal Data](../assets/images/bab-03/06-file-ke-data-table.png)](../assets/images/bab-03/06-file-ke-data-table.png)
+      ![Kanvas berisi widget File yang terhubung ke Data Table melalui sinyal Data](../assets/images/bab-03/06-file-ke-data-table.png)
       <figcaption>Gambar 3.6. File terhubung ke Data Table</figcaption>
     </figure>
 
@@ -123,7 +123,7 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 3. Klik dua kali **Data Table** untuk melihat isinya.
 
     <figure markdown="span">
-      [![Jendela Data Table menampilkan kolom iris, sepal length, sepal width, petal length, dan petal width](../assets/images/bab-03/07-jendela-data-table.png)](../assets/images/bab-03/07-jendela-data-table.png)
+      ![Jendela Data Table menampilkan kolom iris, sepal length, sepal width, petal length, dan petal width](../assets/images/bab-03/07-jendela-data-table.png)
       <figcaption>Gambar 3.7. Isi dataset Iris di Data Table</figcaption>
     </figure>
 
@@ -134,7 +134,7 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 1. Seret lagi dari sisi kanan **File** ke area kosong, ketik `scatter plot`, lalu tekan ++enter++.
 
     <figure markdown="span">
-      [![Kanvas berisi File yang terhubung ke Data Table dan Scatter Plot](../assets/images/bab-03/08-scatter-plot-di-kanvas.png)](../assets/images/bab-03/08-scatter-plot-di-kanvas.png)
+      ![Kanvas berisi File yang terhubung ke Data Table dan Scatter Plot](../assets/images/bab-03/08-scatter-plot-di-kanvas.png)
       <figcaption>Gambar 3.8. Satu widget File mengirim data ke dua widget</figcaption>
     </figure>
 
@@ -143,7 +143,7 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 2. Klik dua kali **Scatter Plot**. Grafik awal memakai **sepal length** sebagai sumbu x dan **sepal width** sebagai sumbu y.
 
     <figure markdown="span">
-      [![Scatter Plot sepal length dan sepal width, titik versicolor dan virginica saling bercampur](../assets/images/bab-03/09-scatter-plot-awal.png)](../assets/images/bab-03/09-scatter-plot-awal.png)
+      ![Scatter Plot sepal length dan sepal width, titik versicolor dan virginica saling bercampur](../assets/images/bab-03/09-scatter-plot-awal.png)
       <figcaption>Gambar 3.9. Scatter Plot dengan sumbu awal</figcaption>
     </figure>
 
@@ -152,7 +152,7 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 3. Ubah **Axis x** menjadi **petal length** dan **Axis y** menjadi **petal width**.
 
     <figure markdown="span">
-      [![Scatter Plot petal length dan petal width, kelompok setosa terpisah jelas di kiri bawah](../assets/images/bab-03/10-scatter-plot-petal.png)](../assets/images/bab-03/10-scatter-plot-petal.png)
+      ![Scatter Plot petal length dan petal width, kelompok setosa terpisah jelas di kiri bawah](../assets/images/bab-03/10-scatter-plot-petal.png)
       <figcaption>Gambar 3.10. Scatter Plot dengan ukuran mahkota bunga</figcaption>
     </figure>
 
@@ -163,7 +163,7 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 1. Pastikan ikon panah aktif di bagian **Zoom/Select**. Seret kotak yang melingkupi semua titik biru di kiri bawah.
 
     <figure markdown="span">
-      [![Scatter Plot dengan semua titik setosa dilingkari kuning sebagai tanda terpilih](../assets/images/bab-03/11-seleksi-setosa.png)](../assets/images/bab-03/11-seleksi-setosa.png)
+      ![Scatter Plot dengan semua titik setosa dilingkari kuning sebagai tanda terpilih](../assets/images/bab-03/11-seleksi-setosa.png)
       <figcaption>Gambar 3.11. Kelompok setosa terpilih</figcaption>
     </figure>
 
@@ -172,7 +172,7 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 2. Tutup jendela **Scatter Plot**. Seret dari sisi kanan **Scatter Plot** ke area kosong, ketik `data table`, lalu tekan ++enter++.
 
     <figure markdown="span">
-      [![Scatter Plot terhubung ke Data Table (1) dengan label Selected Data ke Data](../assets/images/bab-03/12-tabel-kedua.png)](../assets/images/bab-03/12-tabel-kedua.png)
+      ![Scatter Plot terhubung ke Data Table (1) dengan label Selected Data ke Data](../assets/images/bab-03/12-tabel-kedua.png)
       <figcaption>Gambar 3.12. Hasil seleksi dikirim ke tabel kedua</figcaption>
     </figure>
 
@@ -181,7 +181,7 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 3. Klik dua kali **garis** antara **Scatter Plot** dan **Data Table (1)** untuk melihat rincian sinyalnya.
 
     <figure markdown="span">
-      [![Dialog Edit Links menghubungkan Selected Data di Scatter Plot ke Data di Data Table (1)](../assets/images/bab-03/13-edit-links.png)](../assets/images/bab-03/13-edit-links.png)
+      ![Dialog Edit Links menghubungkan Selected Data di Scatter Plot ke Data di Data Table (1)](../assets/images/bab-03/13-edit-links.png)
       <figcaption>Gambar 3.13. Dialog Edit Links</figcaption>
     </figure>
 
@@ -192,7 +192,7 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 1. Klik widget **Data Table**, tekan ++f2++, ketik `Semua Data`, lalu tekan ++enter++. Dengan cara yang sama, ubah **Data Table (1)** menjadi `Data Terpilih`.
 
     <figure markdown="span">
-      [![Workflow dengan nama widget Semua Data dan Data Terpilih](../assets/images/bab-03/14-nama-widget-baru.png)](../assets/images/bab-03/14-nama-widget-baru.png)
+      ![Workflow dengan nama widget Semua Data dan Data Terpilih](../assets/images/bab-03/14-nama-widget-baru.png)
       <figcaption>Gambar 3.14. Nama widget yang menjelaskan isinya</figcaption>
     </figure>
 
@@ -201,7 +201,7 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 2. Klik dua kali **Data Terpilih** untuk memeriksa hasil seleksi.
 
     <figure markdown="span">
-      [![Jendela Data Terpilih berisi 50 baris Iris-setosa dengan kolom tambahan Group](../assets/images/bab-03/15-data-terpilih.png)](../assets/images/bab-03/15-data-terpilih.png)
+      ![Jendela Data Terpilih berisi 50 baris Iris-setosa dengan kolom tambahan Group](../assets/images/bab-03/15-data-terpilih.png)
       <figcaption>Gambar 3.15. Hanya 50 bunga setosa yang diterima</figcaption>
     </figure>
 
@@ -210,7 +210,7 @@ Kita memakai **Iris**, dataset klasik yang sudah tersedia di dalam Orange. Isiny
 1. Pilih **File > Save**, atau tekan ++cmd+s++ di macOS dan ++ctrl+s++ di Windows. Beri nama `bab-03-workflow-pertama`, lalu simpan. Judul jendela berubah menjadi nama berkasnya.
 
     <figure markdown="span">
-      [![Judul jendela Orange menampilkan bab-03-workflow-pertama.ows](../assets/images/bab-03/16-workflow-tersimpan.png)](../assets/images/bab-03/16-workflow-tersimpan.png)
+      ![Judul jendela Orange menampilkan bab-03-workflow-pertama.ows](../assets/images/bab-03/16-workflow-tersimpan.png)
       <figcaption>Gambar 3.16. Workflow yang sudah tersimpan</figcaption>
     </figure>
 

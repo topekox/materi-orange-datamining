@@ -40,7 +40,7 @@ Model di bab ini hanya untuk belajar, bukan untuk diagnosis.
 1. Tambahkan widget **File** dan pilih `heart_disease`. Hubungkan ke widget **Tree** (kategori **Model**), lalu ubah judulnya menjadi `Tree Dibatasi` (klik kanan widget, **Rename**). Buka jendelanya dan isi **Limit the maximal tree depth to** dengan `3`.
 
     <figure markdown="span">
-      [![Jendela Tree bernama Tree Dibatasi dengan kedalaman maksimal 3](../assets/images/bab-20/01-tree-dibatasi.png)](../assets/images/bab-20/01-tree-dibatasi.png)
+      ![Jendela Tree bernama Tree Dibatasi dengan kedalaman maksimal 3](../assets/images/bab-20/01-tree-dibatasi.png)
       <figcaption>Gambar 20.1. Pohon dengan kedalaman dibatasi</figcaption>
     </figure>
 
@@ -49,7 +49,7 @@ Model di bab ini hanya untuk belajar, bukan untuk diagnosis.
 2. Hubungkan `Tree Dibatasi` ke **Tree Viewer**. Di jendelanya, pilih **2 levels** pada **Depth** dan centang **Show details in non-leaves**.
 
     <figure markdown="span">
-      [![Tree Viewer menampilkan dua tingkat teratas pohon: thal, lalu chest pain dan major vessels colored](../assets/images/bab-20/02-tree-viewer.png)](../assets/images/bab-20/02-tree-viewer.png)
+      ![Tree Viewer menampilkan dua tingkat teratas pohon: thal, lalu chest pain dan major vessels colored](../assets/images/bab-20/02-tree-viewer.png)
       <figcaption>Gambar 20.2. Model yang dipelajari dari data</figcaption>
     </figure>
 
@@ -60,7 +60,7 @@ Model di bab ini hanya untuk belajar, bukan untuk diagnosis.
 1. Hubungkan **File** ke **Data Sampler**. Pilih **Fixed proportion of data** sebesar `70 %`, biarkan **Replicable (deterministic) sampling** tercentang, lalu klik **Sample Data**.
 
     <figure markdown="span">
-      [![Data Sampler dengan proporsi 70 persen; keluaran 213 dan 90 baris](../assets/images/bab-20/03-data-sampler.png)](../assets/images/bab-20/03-data-sampler.png)
+      ![Data Sampler dengan proporsi 70 persen; keluaran 213 dan 90 baris](../assets/images/bab-20/03-data-sampler.png)
       <figcaption>Gambar 20.3. Membagi data latih dan data uji</figcaption>
     </figure>
 
@@ -69,7 +69,7 @@ Model di bab ini hanya untuk belajar, bukan untuk diagnosis.
 2. Hubungkan **Data Sampler** ke **Test and Score** (kategori **Evaluate**). Klik dua kali garis penghubungnya, lalu tarik garis dari **Remaining Data** ke **Test Data**. Klik **OK**.
 
     <figure markdown="span">
-      [![Edit Links: Data Sample ke Data, Remaining Data ke Test Data](../assets/images/bab-20/04-edit-links.png)](../assets/images/bab-20/04-edit-links.png)
+      ![Edit Links: Data Sample ke Data, Remaining Data ke Test Data](../assets/images/bab-20/04-edit-links.png)
       <figcaption>Gambar 20.4. Menyambungkan data uji</figcaption>
     </figure>
 
@@ -78,7 +78,7 @@ Model di bab ini hanya untuk belajar, bukan untuk diagnosis.
 1. Tambahkan satu widget **Tree** lagi bernama `Tree Bebas`. Jangan sambungkan data ke widget ini. Hapus centang pada **Min. number of instances in leaves**, **Do not split subsets smaller than**, **Limit the maximal tree depth to**, dan **Stop when majority reaches**.
 
     <figure markdown="span">
-      [![Jendela Tree bernama Tree Bebas dengan semua batasan dimatikan](../assets/images/bab-20/05-tree-bebas.png)](../assets/images/bab-20/05-tree-bebas.png)
+      ![Jendela Tree bernama Tree Bebas dengan semua batasan dimatikan](../assets/images/bab-20/05-tree-bebas.png)
       <figcaption>Gambar 20.5. Pohon tanpa batasan</figcaption>
     </figure>
 
@@ -87,7 +87,7 @@ Model di bab ini hanya untuk belajar, bukan untuk diagnosis.
 2. Hubungkan `Tree Bebas` dan `Tree Dibatasi` ke **Test and Score**. Di jendelanya, pilih **Test on train data**.
 
     <figure markdown="span">
-      [![Test and Score pada data latih: CA Tree Bebas 1,000 dan Tree Dibatasi 0,869](../assets/images/bab-20/06-test-on-train.png)](../assets/images/bab-20/06-test-on-train.png)
+      ![Test and Score pada data latih: CA Tree Bebas 1,000 dan Tree Dibatasi 0,869](../assets/images/bab-20/06-test-on-train.png)
       <figcaption>Gambar 20.6. Nilai pada data latih</figcaption>
     </figure>
 
@@ -96,7 +96,7 @@ Model di bab ini hanya untuk belajar, bukan untuk diagnosis.
 3. Sekarang pilih **Test on test data**.
 
     <figure markdown="span">
-      [![Test and Score pada data uji: CA Tree Bebas 0,778 dan Tree Dibatasi 0,800](../assets/images/bab-20/07-test-on-test.png)](../assets/images/bab-20/07-test-on-test.png)
+      ![Test and Score pada data uji: CA Tree Bebas 0,778 dan Tree Dibatasi 0,800](../assets/images/bab-20/07-test-on-test.png)
       <figcaption>Gambar 20.7. Nilai pada data uji</figcaption>
     </figure>
 
@@ -113,14 +113,14 @@ Bayangkan data rumah sakit memuat biaya tindakan, yang baru tercatat **setelah**
     ```
 
     <figure markdown="span">
-      [![Formula membuat kolom biaya_tindakan dari diameter_narrowing](../assets/images/bab-20/08-formula.png)](../assets/images/bab-20/08-formula.png)
+      ![Formula membuat kolom biaya_tindakan dari diameter_narrowing](../assets/images/bab-20/08-formula.png)
       <figcaption>Gambar 20.8. Membuat kolom yang bocor</figcaption>
     </figure>
 
 2. Tambahkan **Test and Score** kedua bernama `Uji Bocor`. Hubungkan **Formula** dan `Tree Dibatasi` ke widget ini, dan biarkan **Cross validation** terpilih.
 
     <figure markdown="span">
-      [![Uji Bocor: semua metrik Tree Dibatasi bernilai 1,000](../assets/images/bab-20/09-uji-bocor.png)](../assets/images/bab-20/09-uji-bocor.png)
+      ![Uji Bocor: semua metrik Tree Dibatasi bernilai 1,000](../assets/images/bab-20/09-uji-bocor.png)
       <figcaption>Gambar 20.9. Hasil yang terlalu bagus</figcaption>
     </figure>
 
@@ -129,7 +129,7 @@ Bayangkan data rumah sakit memuat biaya tindakan, yang baru tercatat **setelah**
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-20/10-kanvas-akhir.png)](../assets/images/bab-20/10-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-20/10-kanvas-akhir.png)
   <figcaption>Gambar 20.10. Workflow akhir</figcaption>
 </figure>
 

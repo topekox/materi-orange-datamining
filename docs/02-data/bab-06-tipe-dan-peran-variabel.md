@@ -60,7 +60,7 @@ Untuk mengenali tipe, bab ini juga memakai `penjualan-toko.csv` dari [Bab 5](bab
 1. Tambahkan widget **File** dan muat `penjualan-toko.csv`. Lihat bagian **Columns**.
 
     <figure markdown="span">
-      [![Widget File dengan delapan kolom data penjualan bertipe datetime, numeric, categorical, dan text](../assets/images/bab-06/01-empat-tipe-kolom.png)](../assets/images/bab-06/01-empat-tipe-kolom.png)
+      ![Widget File dengan delapan kolom data penjualan bertipe datetime, numeric, categorical, dan text](../assets/images/bab-06/01-empat-tipe-kolom.png)
       <figcaption>Gambar 6.1. Empat tipe kolom pada data penjualan</figcaption>
     </figure>
 
@@ -76,14 +76,14 @@ Untuk mengenali tipe, bab ini juga memakai `penjualan-toko.csv` dari [Bab 5](bab
 2. Gulir **Columns** sampai bawah. Baris abu-abu adalah target, dan baris krem adalah meta. Baris putih adalah feature.
 
     <figure markdown="span">
-      [![Bagian Columns data Zoo: type berperan target, name berperan meta, sisanya feature](../assets/images/bab-06/02-peran-kolom-zoo.png)](../assets/images/bab-06/02-peran-kolom-zoo.png)
+      ![Bagian Columns data Zoo: type berperan target, name berperan meta, sisanya feature](../assets/images/bab-06/02-peran-kolom-zoo.png)
       <figcaption>Gambar 6.2. Peran kolom pada data Zoo</figcaption>
     </figure>
 
 3. Hubungkan **Data Zoo** ke **Data Table**, lalu buka tabelnya. Warna yang sama dipakai di sini.
 
     <figure markdown="span">
-      [![Data Table dengan kolom type berwarna abu-abu dan name berwarna krem](../assets/images/bab-06/03-tabel-zoo.png)](../assets/images/bab-06/03-tabel-zoo.png)
+      ![Data Table dengan kolom type berwarna abu-abu dan name berwarna krem](../assets/images/bab-06/03-tabel-zoo.png)
       <figcaption>Gambar 6.3. Target dan meta diberi warna di Data Table</figcaption>
     </figure>
 
@@ -96,7 +96,7 @@ Kolom `legs` berisi angka, tetapi bertipe kategorikal. Apa bedanya jika diubah m
 1. Hubungkan **Data Zoo** ke **Distributions** dan buka jendelanya. Pilih `legs` di **Variable**, lalu ubah **Split by** menjadi **(None)**.
 
     <figure markdown="span">
-      [![Grafik batang legs dengan enam label berjarak sama: 0, 2, 4, 5, 6, 8](../assets/images/bab-06/04-legs-kategorikal.png)](../assets/images/bab-06/04-legs-kategorikal.png)
+      ![Grafik batang legs dengan enam label berjarak sama: 0, 2, 4, 5, 6, 8](../assets/images/bab-06/04-legs-kategorikal.png)
       <figcaption>Gambar 6.4. legs sebagai kategori, jarak antar-label sama</figcaption>
     </figure>
 
@@ -105,14 +105,14 @@ Kolom `legs` berisi angka, tetapi bertipe kategorikal. Apa bedanya jika diubah m
 2. Buka **Data Zoo**. Pada baris `legs`, klik dua kali **categorical**, lalu pilih **numeric**. Barisnya tercetak tebal. Klik **Apply**.
 
     <figure markdown="span">
-      [![Baris legs tercetak tebal dengan tipe numeric dan tombol Apply aktif](../assets/images/bab-06/05-mengubah-tipe-legs.png)](../assets/images/bab-06/05-mengubah-tipe-legs.png)
+      ![Baris legs tercetak tebal dengan tipe numeric dan tombol Apply aktif](../assets/images/bab-06/05-mengubah-tipe-legs.png)
       <figcaption>Gambar 6.5. Mengubah tipe legs menjadi numeric</figcaption>
     </figure>
 
 3. Buka lagi **Distributions**. Pilih `legs` dan pilih lagi **(None)** jika **Split by** kembali ke `type`.
 
     <figure markdown="span">
-      [![Histogram legs pada garis bilangan 0 sampai 8 dengan celah di 1, 3, dan 7](../assets/images/bab-06/06-legs-numerik.png)](../assets/images/bab-06/06-legs-numerik.png)
+      ![Histogram legs pada garis bilangan 0 sampai 8 dengan celah di 1, 3, dan 7](../assets/images/bab-06/06-legs-numerik.png)
       <figcaption>Gambar 6.6. legs sebagai angka, sumbunya garis bilangan</figcaption>
     </figure>
 
@@ -130,14 +130,14 @@ Kolom `legs` berisi angka, tetapi bertipe kategorikal. Apa bedanya jika diubah m
 2. Buka **Data Zoo**. Pada baris `type`, klik dua kali **target**, pilih **meta**, lalu klik **Apply**.
 
     <figure markdown="span">
-      [![Baris type tercetak tebal dengan peran meta](../assets/images/bab-06/07-target-menjadi-meta.png)](../assets/images/bab-06/07-target-menjadi-meta.png)
+      ![Baris type tercetak tebal dengan peran meta](../assets/images/bab-06/07-target-menjadi-meta.png)
       <figcaption>Gambar 6.7. Mengubah peran type menjadi meta</figcaption>
     </figure>
 
 3. Lihat kanvas. **Tree** kini diberi tanda seru merah.
 
     <figure markdown="span">
-      [![Kanvas dengan Data Zoo terhubung ke Tabel Zoo, Distributions, dan Tree; Tree bertanda seru merah](../assets/images/bab-06/08-tree-tanpa-target.png)](../assets/images/bab-06/08-tree-tanpa-target.png)
+      ![Kanvas dengan Data Zoo terhubung ke Tabel Zoo, Distributions, dan Tree; Tree bertanda seru merah](../assets/images/bab-06/08-tree-tanpa-target.png)
       <figcaption>Gambar 6.8. Tree menandai kesalahan karena tidak ada target</figcaption>
     </figure>
 
@@ -146,7 +146,7 @@ Kolom `legs` berisi angka, tetapi bertipe kategorikal. Apa bedanya jika diubah m
 4. Buka **Data Table**. Bagian **Info** menulis **No target variable**, dan `type` sekarang berwarna krem.
 
     <figure markdown="span">
-      [![Data Table dengan info No target variable dan dua kolom meta](../assets/images/bab-06/09-tabel-tanpa-target.png)](../assets/images/bab-06/09-tabel-tanpa-target.png)
+      ![Data Table dengan info No target variable dan dua kolom meta](../assets/images/bab-06/09-tabel-tanpa-target.png)
       <figcaption>Gambar 6.9. Data tanpa target di Data Table</figcaption>
     </figure>
 

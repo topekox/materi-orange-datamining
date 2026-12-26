@@ -43,7 +43,7 @@ Bab ini memakai dua dataset bawaan Orange:
 2. Hubungkan **File** ke **Scatter Plot**, **File** ke **Distributions**, lalu **Scatter Plot** ke **Data Table**. Pastikan widget **File** memuat `iris.tab`.
 
     <figure markdown="span">
-      [![Kanvas dengan empat widget yang letaknya belum sejajar](../assets/images/bab-04/01-kanvas-berantakan.png)](../assets/images/bab-04/01-kanvas-berantakan.png)
+      ![Kanvas dengan empat widget yang letaknya belum sejajar](../assets/images/bab-04/01-kanvas-berantakan.png)
       <figcaption>Gambar 4.1. Workflow sebelum dirapikan</figcaption>
     </figure>
 
@@ -52,7 +52,7 @@ Bab ini memakai dua dataset bawaan Orange:
 3. Klik **Clean Up** (ikon pagar) di toolbar bawah, atau tekan ++shift+a++. Widget berpindah ke posisi yang sejajar.
 
     <figure markdown="span">
-      [![Kanvas yang sama dengan widget yang sudah sejajar](../assets/images/bab-04/02-setelah-clean-up.png)](../assets/images/bab-04/02-setelah-clean-up.png)
+      ![Kanvas yang sama dengan widget yang sudah sejajar](../assets/images/bab-04/02-setelah-clean-up.png)
       <figcaption>Gambar 4.2. Workflow setelah Clean Up</figcaption>
     </figure>
 
@@ -64,7 +64,7 @@ Bab ini memakai dua dataset bawaan Orange:
 1. Klik **Text** (ikon huruf T) di toolbar bawah. Seret di area kosong di atas **File** untuk membuat kotak, lalu ketik `Data 150 bunga iris`.
 
     <figure markdown="span">
-      [![Kotak teks berisi Data 150 bunga iris yang sedang disunting di atas widget File](../assets/images/bab-04/03-menulis-catatan.png)](../assets/images/bab-04/03-menulis-catatan.png)
+      ![Kotak teks berisi Data 150 bunga iris yang sedang disunting di atas widget File](../assets/images/bab-04/03-menulis-catatan.png)
       <figcaption>Gambar 4.3. Menulis catatan teks di kanvas</figcaption>
     </figure>
 
@@ -73,7 +73,7 @@ Bab ini memakai dua dataset bawaan Orange:
 3. Klik **Arrow** (ikon panah) di toolbar bawah. Seret dari bawah catatan ke arah widget **File**. Kepala panah muncul di titik tempat Anda melepas tombol mouse.
 
     <figure markdown="span">
-      [![Catatan Data 150 bunga iris dengan panah merah menuju widget File](../assets/images/bab-04/04-catatan-dan-panah.png)](../assets/images/bab-04/04-catatan-dan-panah.png)
+      ![Catatan Data 150 bunga iris dengan panah merah menuju widget File](../assets/images/bab-04/04-catatan-dan-panah.png)
       <figcaption>Gambar 4.4. Catatan dengan panah ke widget File</figcaption>
     </figure>
 
@@ -87,7 +87,7 @@ Bab ini memakai dua dataset bawaan Orange:
 2. Isi **Title** dengan `Eksplorasi Bunga Iris`. Di **Description**, tulis tujuan dan sumber datanya, lalu klik **OK**.
 
     <figure markdown="span">
-      [![Dialog Workflow Info dengan judul Eksplorasi Bunga Iris dan deskripsinya](../assets/images/bab-04/05-workflow-info.png)](../assets/images/bab-04/05-workflow-info.png)
+      ![Dialog Workflow Info dengan judul Eksplorasi Bunga Iris dan deskripsinya](../assets/images/bab-04/05-workflow-info.png)
       <figcaption>Gambar 4.5. Mengisi judul dan deskripsi workflow</figcaption>
     </figure>
 
@@ -104,14 +104,14 @@ Secara bawaan, setiap perubahan langsung diteruskan ke widget berikutnya. Ada du
 1. Klik kanan garis dari **File** ke **Distributions**. Menu koneksi muncul, dan **Enabled** tercentang.
 
     <figure markdown="span">
-      [![Menu koneksi berisi Enabled yang tercentang, Insert Widget, Remove, dan Reset Signals](../assets/images/bab-04/06-menu-koneksi.png)](../assets/images/bab-04/06-menu-koneksi.png)
+      ![Menu koneksi berisi Enabled yang tercentang, Insert Widget, Remove, dan Reset Signals](../assets/images/bab-04/06-menu-koneksi.png)
       <figcaption>Gambar 4.6. Menu yang muncul saat garis koneksi diklik kanan</figcaption>
     </figure>
 
 2. Pilih **Enabled** untuk menghilangkan centangnya. Garisnya kini terputus di tengah.
 
     <figure markdown="span">
-      [![Garis dari File ke Distributions terputus di tengah](../assets/images/bab-04/07-koneksi-nonaktif.png)](../assets/images/bab-04/07-koneksi-nonaktif.png)
+      ![Garis dari File ke Distributions terputus di tengah](../assets/images/bab-04/07-koneksi-nonaktif.png)
       <figcaption>Gambar 4.7. Koneksi ke Distributions dinonaktifkan</figcaption>
     </figure>
 
@@ -128,7 +128,7 @@ Secara bawaan, setiap perubahan langsung diteruskan ke widget berikutnya. Ada du
 2. Buka widget **File** dan ganti datanya menjadi `zoo.tab`. Lihat kanvasnya: titik merah muncul di ujung koneksi, tanda ada data yang menunggu dikirim.
 
     <figure markdown="span">
-      [![Tombol Freeze berwarna oranye dan titik merah di ujung koneksi dari File](../assets/images/bab-04/08-freeze.png)](../assets/images/bab-04/08-freeze.png)
+      ![Tombol Freeze berwarna oranye dan titik merah di ujung koneksi dari File](../assets/images/bab-04/08-freeze.png)
       <figcaption>Gambar 4.8. Freeze aktif, data baru masih tertahan</figcaption>
     </figure>
 
@@ -148,7 +148,7 @@ Secara bawaan, setiap perubahan langsung diteruskan ke widget berikutnya. Ada du
 2. Klik tombol laporan di baris bawah jendela. Keterangannya saat ditunjuk adalah **Create and display a report**.
 
     <figure markdown="span">
-      [![Jendela Scatter Plot dengan kotak merah pada tombol laporan di baris bawah](../assets/images/bab-04/09-tombol-laporan.png)](../assets/images/bab-04/09-tombol-laporan.png)
+      ![Jendela Scatter Plot dengan kotak merah pada tombol laporan di baris bawah](../assets/images/bab-04/09-tombol-laporan.png)
       <figcaption>Gambar 4.9. Tombol laporan di jendela Scatter Plot</figcaption>
     </figure>
 
@@ -157,7 +157,7 @@ Secara bawaan, setiap perubahan langsung diteruskan ke widget berikutnya. Ada du
 3. Klik dua kali **Distributions**, pilih **petal length** di daftar **Variable**, lalu klik tombol laporannya. Laporan kini berisi dua item.
 
     <figure markdown="span">
-      [![Jendela Report berisi dua item dengan grafik Distributions](../assets/images/bab-04/10-jendela-report.png)](../assets/images/bab-04/10-jendela-report.png)
+      ![Jendela Report berisi dua item dengan grafik Distributions](../assets/images/bab-04/10-jendela-report.png)
       <figcaption>Gambar 4.10. Laporan berisi dua item</figcaption>
     </figure>
 
@@ -166,7 +166,7 @@ Secara bawaan, setiap perubahan langsung diteruskan ke widget berikutnya. Ada du
 4. Gulir ke bawah grafik **Distributions**. Klik kotak **Write a comment...** dan ketik kesimpulan singkat.
 
     <figure markdown="span">
-      [![Kotak komentar di bawah grafik berisi Setosa: petal length di bawah 2 cm.](../assets/images/bab-04/11-komentar-laporan.png)](../assets/images/bab-04/11-komentar-laporan.png)
+      ![Kotak komentar di bawah grafik berisi Setosa: petal length di bawah 2 cm.](../assets/images/bab-04/11-komentar-laporan.png)
       <figcaption>Gambar 4.11. Menulis komentar di bawah grafik</figcaption>
     </figure>
 
@@ -188,7 +188,7 @@ Jendela **Report** yang tertutup bisa ditampilkan lagi lewat **View > Show repor
 1. Pilih **Help > Example Workflows**, lalu klik salah satu gambar kecil di bagian bawah. Deskripsi dan pratinjaunya tampil di atas.
 
     <figure markdown="span">
-      [![Dialog Example Workflows dengan contoh Interactive Visualizations terpilih](../assets/images/bab-04/12-example-workflows.png)](../assets/images/bab-04/12-example-workflows.png)
+      ![Dialog Example Workflows dengan contoh Interactive Visualizations terpilih](../assets/images/bab-04/12-example-workflows.png)
       <figcaption>Gambar 4.12. Memilih contoh workflow</figcaption>
     </figure>
 
@@ -201,7 +201,7 @@ Tersedia sembilan contoh. Untuk tahap ini, mulailah dari **File and Data Table**
 1. Klik **Show Help** (ikon tanda tanya) di toolbar bawah sampai berwarna oranye, lalu klik widget **Scatter Plot** di kanvas. Penjelasan singkatnya muncul di kiri bawah.
 
     <figure markdown="span">
-      [![Panel bantuan di kiri bawah menjelaskan widget Scatter Plot](../assets/images/bab-04/13-panel-bantuan.png)](../assets/images/bab-04/13-panel-bantuan.png)
+      ![Panel bantuan di kiri bawah menjelaskan widget Scatter Plot](../assets/images/bab-04/13-panel-bantuan.png)
       <figcaption>Gambar 4.13. Penjelasan singkat Scatter Plot di panel bantuan</figcaption>
     </figure>
 

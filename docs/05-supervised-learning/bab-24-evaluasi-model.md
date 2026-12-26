@@ -56,7 +56,7 @@ Keduanya bawaan Orange:
 1. Tambahkan **File** bernama `Jantung` dan pilih `heart_disease`. Hubungkan ke **Test and Score**. Tambahkan **Logistic Regression**, **Naive Bayes**, dan **Constant**, lalu hubungkan ketiganya ke **Test and Score**.
 
     <figure markdown="span">
-      [![Test and Score: CA Logistic Regression 0,848, Naive Bayes 0,835, Constant 0,541](../assets/images/bab-24/01-skor.png)](../assets/images/bab-24/01-skor.png)
+      ![Test and Score: CA Logistic Regression 0,848, Naive Bayes 0,835, Constant 0,541](../assets/images/bab-24/01-skor.png)
       <figcaption>Gambar 24.1. Nilai rata-rata kedua kelas</figcaption>
     </figure>
 
@@ -65,7 +65,7 @@ Keduanya bawaan Orange:
 2. Di **Evaluation results for target**, pilih `1`.
 
     <figure markdown="span">
-      [![Test and Score dengan target 1: Recall Logistic Regression 0,799 dan Naive Bayes 0,820](../assets/images/bab-24/02-target-satu.png)](../assets/images/bab-24/02-target-satu.png)
+      ![Test and Score dengan target 1: Recall Logistic Regression 0,799 dan Naive Bayes 0,820](../assets/images/bab-24/02-target-satu.png)
       <figcaption>Gambar 24.2. Nilai khusus untuk pasien sakit</figcaption>
     </figure>
 
@@ -76,7 +76,7 @@ Keduanya bawaan Orange:
 1. Hubungkan **Test and Score** ke **Confusion Matrix**. Pilih **Logistic Regression**, lalu klik **Select Misclassified**.
 
     <figure markdown="span">
-      [![Confusion Matrix Logistic Regression: 146 dan 111 benar, 18 dan 28 salah](../assets/images/bab-24/03-confusion.png)](../assets/images/bab-24/03-confusion.png)
+      ![Confusion Matrix Logistic Regression: 146 dan 111 benar, 18 dan 28 salah](../assets/images/bab-24/03-confusion.png)
       <figcaption>Gambar 24.3. Rincian tebakan benar dan salah</figcaption>
     </figure>
 
@@ -91,7 +91,7 @@ Keduanya bawaan Orange:
 2. Hubungkan **Confusion Matrix** ke **Data Table** bernama `Salah Tebak`.
 
     <figure markdown="span">
-      [![Data Table berisi 46 pasien yang salah ditebak](../assets/images/bab-24/04-salah-tebak.png)](../assets/images/bab-24/04-salah-tebak.png)
+      ![Data Table berisi 46 pasien yang salah ditebak](../assets/images/bab-24/04-salah-tebak.png)
       <figcaption>Gambar 24.4. Pasien yang salah ditebak</figcaption>
     </figure>
 
@@ -102,7 +102,7 @@ Keduanya bawaan Orange:
 1. Hubungkan **Test and Score** ke **ROC Analysis**. Di **Target**, pilih `1`. Hapus centang **Default threshold (0.5) point** dan **Show performance line** agar grafiknya sederhana.
 
     <figure markdown="span">
-      [![ROC Analysis untuk target 1: dua kurva di kiri atas dan Constant di garis diagonal](../assets/images/bab-24/05-roc.png)](../assets/images/bab-24/05-roc.png)
+      ![ROC Analysis untuk target 1: dua kurva di kiri atas dan Constant di garis diagonal](../assets/images/bab-24/05-roc.png)
       <figcaption>Gambar 24.5. Kurva ROC tiga model</figcaption>
     </figure>
 
@@ -118,7 +118,7 @@ Keduanya bawaan Orange:
 1. Hubungkan **Test and Score** ke **Performance Curve**. Di **Target**, pilih `1`, lalu pilih **Cumulative Gains**. Klik `Naive Bayes` dan `Constant` di daftar **Models** untuk mematikannya, dan hapus centang **Show thresholds**.
 
     <figure markdown="span">
-      [![Performance Curve jenis Cumulative Gains untuk Logistic Regression](../assets/images/bab-24/06-performance.png)](../assets/images/bab-24/06-performance.png)
+      ![Performance Curve jenis Cumulative Gains untuk Logistic Regression](../assets/images/bab-24/06-performance.png)
       <figcaption>Gambar 24.6. Cumulative Gains</figcaption>
     </figure>
 
@@ -131,7 +131,7 @@ Keduanya bawaan Orange:
 1. Tambahkan **File** bernama `Housing` dengan dataset `housing`, **Linear Regression**, dan **Test and Score** kedua bernama `Uji Harga`. Hubungkan `Housing`, **Linear Regression**, dan **Constant** ke `Uji Harga`.
 
     <figure markdown="span">
-      [![Test and Score: Constant R2 -0,004 dan Linear Regression R2 0,722](../assets/images/bab-24/07-uji-harga.png)](../assets/images/bab-24/07-uji-harga.png)
+      ![Test and Score: Constant R2 -0,004 dan Linear Regression R2 0,722](../assets/images/bab-24/07-uji-harga.png)
       <figcaption>Gambar 24.7. Pembanding untuk regresi</figcaption>
     </figure>
 
@@ -140,7 +140,7 @@ Keduanya bawaan Orange:
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-24/08-kanvas-akhir.png)](../assets/images/bab-24/08-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-24/08-kanvas-akhir.png)
   <figcaption>Gambar 24.8. Workflow akhir</figcaption>
 </figure>
 

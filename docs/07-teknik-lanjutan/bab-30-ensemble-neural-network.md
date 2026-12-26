@@ -37,14 +37,14 @@ Bab ini memakai `housing`, dataset bawaan Orange: 506 wilayah di sekitar Boston 
 2. Tambahkan **Random Forest**. Isi **Number of trees** dengan `100` dan centang **Replicable training** supaya hasilnya sama setiap kali dijalankan.
 
     <figure markdown="span">
-      [![Random Forest dengan 100 pohon dan Replicable training](../assets/images/bab-30/01-random-forest.png)](../assets/images/bab-30/01-random-forest.png)
+      ![Random Forest dengan 100 pohon dan Replicable training](../assets/images/bab-30/01-random-forest.png)
       <figcaption>Gambar 30.1. Pengaturan Random Forest</figcaption>
     </figure>
 
 3. Tambahkan **Gradient Boosting**. Biarkan pengaturan awalnya.
 
     <figure markdown="span">
-      [![Gradient Boosting dengan 100 pohon dan learning rate 0,1](../assets/images/bab-30/02-gradient-boosting.png)](../assets/images/bab-30/02-gradient-boosting.png)
+      ![Gradient Boosting dengan 100 pohon dan learning rate 0,1](../assets/images/bab-30/02-gradient-boosting.png)
       <figcaption>Gambar 30.2. Pengaturan Gradient Boosting</figcaption>
     </figure>
 
@@ -53,7 +53,7 @@ Bab ini memakai `housing`, dataset bawaan Orange: 506 wilayah di sekitar Boston 
 4. Hubungkan **Random Forest** dan **Gradient Boosting** ke **Test and Score**, lalu buka **Test and Score**.
 
     <figure markdown="span">
-      [![Skor empat model: Gradient Boosting terbaik dengan RMSE 2,951](../assets/images/bab-30/03-skor-pohon.png)](../assets/images/bab-30/03-skor-pohon.png)
+      ![Skor empat model: Gradient Boosting terbaik dengan RMSE 2,951](../assets/images/bab-30/03-skor-pohon.png)
       <figcaption>Gambar 30.3. Satu pohon dibandingkan dengan banyak pohon</figcaption>
     </figure>
 
@@ -64,7 +64,7 @@ Bab ini memakai `housing`, dataset bawaan Orange: 506 wilayah di sekitar Boston 
 1. Tambahkan **AdaBoost**. Centang **Fixed seed for random generator**, lalu hubungkan ke **Test and Score**.
 
     <figure markdown="span">
-      [![AdaBoost dengan 50 estimator dan seed tetap](../assets/images/bab-30/04-adaboost.png)](../assets/images/bab-30/04-adaboost.png)
+      ![AdaBoost dengan 50 estimator dan seed tetap](../assets/images/bab-30/04-adaboost.png)
       <figcaption>Gambar 30.4. Pengaturan AdaBoost</figcaption>
     </figure>
 
@@ -75,7 +75,7 @@ Bab ini memakai `housing`, dataset bawaan Orange: 506 wilayah di sekitar Boston 
 1. Tambahkan **Neural Network**, biarkan pengaturan awalnya, lalu hubungkan ke **Test and Score**.
 
     <figure markdown="span">
-      [![Neural Network dengan 100 neuron dan 200 iterasi](../assets/images/bab-30/05-neural-network.png)](../assets/images/bab-30/05-neural-network.png)
+      ![Neural Network dengan 100 neuron dan 200 iterasi](../assets/images/bab-30/05-neural-network.png)
       <figcaption>Gambar 30.5. Pengaturan Neural Network</figcaption>
     </figure>
 
@@ -86,7 +86,7 @@ Bab ini memakai `housing`, dataset bawaan Orange: 506 wilayah di sekitar Boston 
 1. Tambahkan **Stacking**. Hubungkan **Random Forest** dan **Gradient Boosting** ke **Stacking**, lalu hubungkan **Stacking** ke **Test and Score**.
 
     <figure markdown="span">
-      [![Jendela Stacking yang menerima dua learner](../assets/images/bab-30/06-stacking.png)](../assets/images/bab-30/06-stacking.png)
+      ![Jendela Stacking yang menerima dua learner](../assets/images/bab-30/06-stacking.png)
       <figcaption>Gambar 30.6. Widget Stacking</figcaption>
     </figure>
 
@@ -95,7 +95,7 @@ Bab ini memakai `housing`, dataset bawaan Orange: 506 wilayah di sekitar Boston 
 2. Buka **Test and Score** dan gulir tabelnya ke bawah.
 
     <figure markdown="span">
-      [![Skor model tambahan: AdaBoost 3,171, Neural Network 5,129, Stack 2,989](../assets/images/bab-30/07-skor-semua.png)](../assets/images/bab-30/07-skor-semua.png)
+      ![Skor model tambahan: AdaBoost 3,171, Neural Network 5,129, Stack 2,989](../assets/images/bab-30/07-skor-semua.png)
       <figcaption>Gambar 30.7. Skor model yang baru ditambahkan</figcaption>
     </figure>
 
@@ -104,7 +104,7 @@ Bab ini memakai `housing`, dataset bawaan Orange: 506 wilayah di sekitar Boston 
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-30/08-kanvas-akhir.png)](../assets/images/bab-30/08-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-30/08-kanvas-akhir.png)
   <figcaption>Gambar 30.8. Workflow akhir</figcaption>
 </figure>
 

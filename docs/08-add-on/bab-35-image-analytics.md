@@ -53,14 +53,14 @@ Bab ini memakai *Luxembourg autumn leaves* dari katalog **Datasets** Orange: 79 
 2. Tambahkan widget **Datasets**. Ketik `Luxembourg autumn leaves` di kotak pencarian, lalu klik dua kali baris pertama. Tunggu sampai muncul titik hijau.
 
     <figure markdown="span">
-      [![Widget Datasets dengan Luxembourg autumn leaves terpilih](../assets/images/bab-35/01-datasets.png)](../assets/images/bab-35/01-datasets.png)
+      ![Widget Datasets dengan Luxembourg autumn leaves terpilih](../assets/images/bab-35/01-datasets.png)
       <figcaption>Gambar 35.1. Memilih kumpulan foto daun</figcaption>
     </figure>
 
 3. Hubungkan **Datasets** ke **Image Viewer**. Pilih `category` di **Title Attribute**.
 
     <figure markdown="span">
-      [![Image Viewer menampilkan foto daun beserta jenisnya](../assets/images/bab-35/02-image-viewer.png)](../assets/images/bab-35/02-image-viewer.png)
+      ![Image Viewer menampilkan foto daun beserta jenisnya](../assets/images/bab-35/02-image-viewer.png)
       <figcaption>Gambar 35.2. Melihat isi dataset</figcaption>
     </figure>
 
@@ -71,7 +71,7 @@ Bab ini memakai *Luxembourg autumn leaves* dari katalog **Datasets** Orange: 79 
 1. Hubungkan **Datasets** ke **Image Embedding**. Pilih **SqueezeNet** di **Embedder**.
 
     <figure markdown="span">
-      [![Image Embedding dengan embedder SqueezeNet](../assets/images/bab-35/03-image-embedding.png)](../assets/images/bab-35/03-image-embedding.png)
+      ![Image Embedding dengan embedder SqueezeNet](../assets/images/bab-35/03-image-embedding.png)
       <figcaption>Gambar 35.3. Mengubah gambar menjadi angka</figcaption>
     </figure>
 
@@ -80,7 +80,7 @@ Bab ini memakai *Luxembourg autumn leaves* dari katalog **Datasets** Orange: 79 
 2. Hubungkan **Image Embedding** ke **Image Grid**. Pilih **Crop** di **Image cell fit** supaya fotonya mengisi kotak.
 
     <figure markdown="span">
-      [![Image Grid: daun yang mirip diletakkan berdekatan](../assets/images/bab-35/04-image-grid.png)](../assets/images/bab-35/04-image-grid.png)
+      ![Image Grid: daun yang mirip diletakkan berdekatan](../assets/images/bab-35/04-image-grid.png)
       <figcaption>Gambar 35.4. Daun yang mirip saling berdekatan</figcaption>
     </figure>
 
@@ -91,14 +91,14 @@ Bab ini memakai *Luxembourg autumn leaves* dari katalog **Datasets** Orange: 79 
 1. Hubungkan **Image Embedding** ke **Distances**. Pilih **Cosine**, yang cocok untuk membandingkan pola pada banyak kolom.
 
     <figure markdown="span">
-      [![Distances dengan metrik Cosine](../assets/images/bab-35/05-distances.png)](../assets/images/bab-35/05-distances.png)
+      ![Distances dengan metrik Cosine](../assets/images/bab-35/05-distances.png)
       <figcaption>Gambar 35.5. Mengukur kemiripan</figcaption>
     </figure>
 
 2. Hubungkan **Distances** ke **Hierarchical Clustering**. Pilih **Ward** di **Linkage**, `category` di **Annotations**, dan **Top N** `8`.
 
     <figure markdown="span">
-      [![Dendrogram dengan 8 klaster: fichte dan pine terpisah rapi](../assets/images/bab-35/06-dendrogram.png)](../assets/images/bab-35/06-dendrogram.png)
+      ![Dendrogram dengan 8 klaster: fichte dan pine terpisah rapi](../assets/images/bab-35/06-dendrogram.png)
       <figcaption>Gambar 35.6. Klaster foto daun</figcaption>
     </figure>
 
@@ -109,7 +109,7 @@ Bab ini memakai *Luxembourg autumn leaves* dari katalog **Datasets** Orange: 79 
 1. Hubungkan **Image Embedding** dan **Logistic Regression** ke **Test and Score**. Pilih **Cross validation** dengan **Number of folds** `5`.
 
     <figure markdown="span">
-      [![Test and Score: Logistic Regression AUC 0,995 dan CA 0,899](../assets/images/bab-35/07-test-and-score.png)](../assets/images/bab-35/07-test-and-score.png)
+      ![Test and Score: Logistic Regression AUC 0,995 dan CA 0,899](../assets/images/bab-35/07-test-and-score.png)
       <figcaption>Gambar 35.7. Skor klasifikasi daun</figcaption>
     </figure>
 
@@ -118,7 +118,7 @@ Bab ini memakai *Luxembourg autumn leaves* dari katalog **Datasets** Orange: 79 
 2. Hubungkan **Test and Score** ke **Confusion Matrix**.
 
     <figure markdown="span">
-      [![Confusion Matrix 8 jenis daun: 71 benar dan 8 salah](../assets/images/bab-35/08-confusion-matrix.png)](../assets/images/bab-35/08-confusion-matrix.png)
+      ![Confusion Matrix 8 jenis daun: 71 benar dan 8 salah](../assets/images/bab-35/08-confusion-matrix.png)
       <figcaption>Gambar 35.8. Jenis daun yang tertukar</figcaption>
     </figure>
 
@@ -127,7 +127,7 @@ Bab ini memakai *Luxembourg autumn leaves* dari katalog **Datasets** Orange: 79 
 3. Klik **Select Misclassified**. Hubungkan **Confusion Matrix** ke **Image Viewer** kedua dan beri nama `Salah Tebak`.
 
     <figure markdown="span">
-      [![Image Viewer menampilkan delapan daun yang salah ditebak](../assets/images/bab-35/09-salah-tebak.png)](../assets/images/bab-35/09-salah-tebak.png)
+      ![Image Viewer menampilkan delapan daun yang salah ditebak](../assets/images/bab-35/09-salah-tebak.png)
       <figcaption>Gambar 35.9. Delapan daun yang salah ditebak</figcaption>
     </figure>
 
@@ -136,7 +136,7 @@ Bab ini memakai *Luxembourg autumn leaves* dari katalog **Datasets** Orange: 79 
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-35/10-kanvas-akhir.png)](../assets/images/bab-35/10-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-35/10-kanvas-akhir.png)
   <figcaption>Gambar 35.10. Workflow akhir</figcaption>
 </figure>
 

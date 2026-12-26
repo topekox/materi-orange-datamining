@@ -45,14 +45,14 @@ Setelah menyelesaikan bab ini, Anda dapat:
 1. Tambahkan **File** bernama `Lokasi` dan buka `titik-lokasi.csv`. Hubungkan ke **k-Means**, lalu pilih **Fixed** dengan nilai `2`.
 
     <figure markdown="span">
-      [![k-Means dengan Fixed 2](../assets/images/bab-28/01-k-means.png)](../assets/images/bab-28/01-k-means.png)
+      ![k-Means dengan Fixed 2](../assets/images/bab-28/01-k-means.png)
       <figcaption>Gambar 28.1. k-Means dengan dua klaster</figcaption>
     </figure>
 
 2. Hubungkan **k-Means** ke **Scatter Plot** bernama `Hasil k-Means`. Pilih `x`, `y`, dan `Cluster` untuk **Color**.
 
     <figure markdown="span">
-      [![Scatter Plot: k-Means memotong kedua lengkungan](../assets/images/bab-28/02-hasil-k-means.png)](../assets/images/bab-28/02-hasil-k-means.png)
+      ![Scatter Plot: k-Means memotong kedua lengkungan](../assets/images/bab-28/02-hasil-k-means.png)
       <figcaption>Gambar 28.2. k-Means memotong kedua lengkungan</figcaption>
     </figure>
 
@@ -63,7 +63,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 1. Hubungkan `Lokasi` ke **DBSCAN**. Isi **Neighborhood distance** dengan `0,33` (pada komputer berbahasa Inggris: `0.33`).
 
     <figure markdown="span">
-      [![DBSCAN dengan Core point neighbors 4 dan Neighborhood distance 0,33](../assets/images/bab-28/03-dbscan.png)](../assets/images/bab-28/03-dbscan.png)
+      ![DBSCAN dengan Core point neighbors 4 dan Neighborhood distance 0,33](../assets/images/bab-28/03-dbscan.png)
       <figcaption>Gambar 28.3. Mengatur DBSCAN lewat grafik jarak</figcaption>
     </figure>
 
@@ -72,7 +72,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 2. Hubungkan **DBSCAN** ke **Scatter Plot** bernama `Hasil DBSCAN` dengan pengaturan yang sama.
 
     <figure markdown="span">
-      [![Scatter Plot: DBSCAN memisahkan kedua lengkungan, enam titik berwarna abu-abu](../assets/images/bab-28/04-hasil-dbscan.png)](../assets/images/bab-28/04-hasil-dbscan.png)
+      ![Scatter Plot: DBSCAN memisahkan kedua lengkungan, enam titik berwarna abu-abu](../assets/images/bab-28/04-hasil-dbscan.png)
       <figcaption>Gambar 28.4. DBSCAN mengikuti bentuk data</figcaption>
     </figure>
 
@@ -83,7 +83,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 1. Tambahkan **File** bernama `Iris` dan pilih `iris`. Hubungkan ke **Louvain Clustering**. Jika tombol **Apply** aktif, klik tombol itu.
 
     <figure markdown="span">
-      [![Louvain Clustering dengan k neighbors 30, menemukan 4 klaster](../assets/images/bab-28/05-louvain.png)](../assets/images/bab-28/05-louvain.png)
+      ![Louvain Clustering dengan k neighbors 30, menemukan 4 klaster](../assets/images/bab-28/05-louvain.png)
       <figcaption>Gambar 28.5. Louvain Clustering</figcaption>
     </figure>
 
@@ -92,7 +92,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 2. Hubungkan **Louvain Clustering** ke **Pivot Table**. Pilih `Cluster` di **Rows**, `iris` di **Columns**, dan **(None)** di **Values**. Centang **Count**.
 
     <figure markdown="span">
-      [![Pivot Table: C1 50 setosa, C2 35, C3 34, dan C4 31 bunga](../assets/images/bab-28/06-pivot.png)](../assets/images/bab-28/06-pivot.png)
+      ![Pivot Table: C1 50 setosa, C2 35, C3 34, dan C4 31 bunga](../assets/images/bab-28/06-pivot.png)
       <figcaption>Gambar 28.6. Klaster Louvain dibandingkan dengan spesies</figcaption>
     </figure>
 
@@ -103,7 +103,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 1. Hubungkan `Iris` ke **Self-Organizing Map**. Di **Color**, pilih `iris`, lalu centang **Show pie charts**.
 
     <figure markdown="span">
-      [![Self-Organizing Map: setosa di atas, versicolor di tengah, virginica di bawah](../assets/images/bab-28/07-som.png)](../assets/images/bab-28/07-som.png)
+      ![Self-Organizing Map: setosa di atas, versicolor di tengah, virginica di bawah](../assets/images/bab-28/07-som.png)
       <figcaption>Gambar 28.7. Peta 150 bunga</figcaption>
     </figure>
 
@@ -114,7 +114,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-28/08-kanvas-akhir.png)](../assets/images/bab-28/08-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-28/08-kanvas-akhir.png)
   <figcaption>Gambar 28.8. Workflow akhir</figcaption>
 </figure>
 

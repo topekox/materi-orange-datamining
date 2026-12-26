@@ -125,6 +125,8 @@ nav:
 # --- Plugins ----------------------------------------------------------------
 plugins:
   - search
+  # Klik gambar untuk memperbesar di atas halaman (aset disertakan plugin, tanpa CDN).
+  - glightbox
 
 # --- Markdown extensions (shared) ------------------------------------------
 markdown_extensions:

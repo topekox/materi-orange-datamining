@@ -59,14 +59,14 @@ Sumber: *Iranian Churn* (2020). UCI Machine Learning Repository. [doi.org/10.244
 1. Tambahkan widget **File** dan beri nama `Pelanggan`. Buka `pelanggan-berhenti.csv`. Ubah **Role** `Berhenti` menjadi **target**, lalu klik **Apply**.
 
     <figure markdown="span">
-      [![Widget File dengan Berhenti sebagai target](../assets/images/bab-43/01-file.png)](../assets/images/bab-43/01-file.png)
+      ![Widget File dengan Berhenti sebagai target](../assets/images/bab-43/01-file.png)
       <figcaption>Gambar 43.1. Data pelanggan telekomunikasi</figcaption>
     </figure>
 
 2. Hubungkan `Pelanggan` ke **Unique**. Biarkan semua kolom terpilih.
 
     <figure markdown="span">
-      [![Unique: 3150 baris masuk dan 2850 keluar](../assets/images/bab-43/02-unique.png)](../assets/images/bab-43/02-unique.png)
+      ![Unique: 3150 baris masuk dan 2850 keluar](../assets/images/bab-43/02-unique.png)
       <figcaption>Gambar 43.2. Membuang baris kembar</figcaption>
     </figure>
 
@@ -75,7 +75,7 @@ Sumber: *Iranian Churn* (2020). UCI Machine Learning Repository. [doi.org/10.244
 3. Hubungkan **Unique** ke **Distributions** dan pilih `Berhenti`.
 
     <figure markdown="span">
-      [![Distributions Berhenti: 2404 tidak dan 446 ya](../assets/images/bab-43/03-distributions.png)](../assets/images/bab-43/03-distributions.png)
+      ![Distributions Berhenti: 2404 tidak dan 446 ya](../assets/images/bab-43/03-distributions.png)
       <figcaption>Gambar 43.3. Jumlah pelanggan yang berhenti</figcaption>
     </figure>
 
@@ -94,7 +94,7 @@ Contoh kolom yang **tidak** boleh dipakai adalah "tanggal penutupan nomor", kare
 1. Hubungkan **Unique** ke **Data Sampler**. Atur **Fixed proportion of data** ke 70%, centang kedua pilihan di **Options**, lalu klik **Sample Data**.
 
     <figure markdown="span">
-      [![Data Sampler: 1995 dan 855 baris](../assets/images/bab-43/04-data-sampler.png)](../assets/images/bab-43/04-data-sampler.png)
+      ![Data Sampler: 1995 dan 855 baris](../assets/images/bab-43/04-data-sampler.png)
       <figcaption>Gambar 43.4. Memisahkan data uji akhir</figcaption>
     </figure>
 
@@ -103,7 +103,7 @@ Contoh kolom yang **tidak** boleh dipakai adalah "tanggal penutupan nomor", kare
 3. Tambahkan **Test and Score** dan beri nama `Bandingkan`. Hubungkan **Data Sampler** dan ketiga model ke sana. Atur **Number of folds** ke 5 dan pilih `ya` di **Evaluation results for target**.
 
     <figure markdown="span">
-      [![Test and Score membandingkan tiga model untuk kelas ya](../assets/images/bab-43/05-bandingkan.png)](../assets/images/bab-43/05-bandingkan.png)
+      ![Test and Score membandingkan tiga model untuk kelas ya](../assets/images/bab-43/05-bandingkan.png)
       <figcaption>Gambar 43.5. Membandingkan model</figcaption>
     </figure>
 
@@ -116,7 +116,7 @@ Contoh kolom yang **tidak** boleh dipakai adalah "tanggal penutupan nomor", kare
 2. Tambahkan **Predictions** dan beri nama `Uji Akhir`. Hubungkan **Random Forest** dan **Data Sampler** ke sana. Ganti sambungan dari **Data Sampler** menjadi **Remaining Data** ke **Data**. Pilih `ya` di **Target class**.
 
     <figure markdown="span">
-      [![Predictions Random Forest pada 855 pelanggan](../assets/images/bab-43/06-uji-akhir.png)](../assets/images/bab-43/06-uji-akhir.png)
+      ![Predictions Random Forest pada 855 pelanggan](../assets/images/bab-43/06-uji-akhir.png)
       <figcaption>Gambar 43.6. Menguji pada pelanggan baru</figcaption>
     </figure>
 
@@ -125,7 +125,7 @@ Contoh kolom yang **tidak** boleh dipakai adalah "tanggal penutupan nomor", kare
 3. Hubungkan `Uji Akhir` ke **Performance Curve**. Pilih `ya` di **Target** dan **Cumulative Gains**, lalu hapus centang **Show points**. Seret garis putus-putus ke sekitar 0,12.
 
     <figure markdown="span">
-      [![Cumulative Gains dengan garis di sekitar 0,12](../assets/images/bab-43/07-performance-curve.png)](../assets/images/bab-43/07-performance-curve.png)
+      ![Cumulative Gains dengan garis di sekitar 0,12](../assets/images/bab-43/07-performance-curve.png)
       <figcaption>Gambar 43.7. Manfaat 100 telepon</figcaption>
     </figure>
 
@@ -138,14 +138,14 @@ Contoh kolom yang **tidak** boleh dipakai adalah "tanggal penutupan nomor", kare
 2. Klik baris paling atas, gulir ke bawah, lalu tekan ++shift++ dan klik baris ke-100. Lihat angka di bawah jendela sampai tertulis `100`.
 
     <figure markdown="span">
-      [![Data Table terurut menurut peluang berhenti dengan 100 baris terpilih](../assets/images/bab-43/08-daftar-telepon.png)](../assets/images/bab-43/08-daftar-telepon.png)
+      ![Data Table terurut menurut peluang berhenti dengan 100 baris terpilih](../assets/images/bab-43/08-daftar-telepon.png)
       <figcaption>Gambar 43.8. 100 pelanggan paling berisiko</figcaption>
     </figure>
 
 3. Hubungkan `Daftar Telepon` ke **Distributions** dan beri nama `100 Teratas`. Pilih `Berhenti`.
 
     <figure markdown="span">
-      [![Distributions 100 teratas: 90 ya dan 10 tidak](../assets/images/bab-43/09-seratus-teratas.png)](../assets/images/bab-43/09-seratus-teratas.png)
+      ![Distributions 100 teratas: 90 ya dan 10 tidak](../assets/images/bab-43/09-seratus-teratas.png)
       <figcaption>Gambar 43.9. Hasil daftar telepon</figcaption>
     </figure>
 
@@ -156,7 +156,7 @@ Contoh kolom yang **tidak** boleh dipakai adalah "tanggal penutupan nomor", kare
 1. Tambahkan **Rank**. Hubungkan **Data Sampler** dan **Random Forest** ke sana.
 
     <figure markdown="span">
-      [![Rank dengan Keluhan di urutan pertama](../assets/images/bab-43/10-rank.png)](../assets/images/bab-43/10-rank.png)
+      ![Rank dengan Keluhan di urutan pertama](../assets/images/bab-43/10-rank.png)
       <figcaption>Gambar 43.10. Kolom yang paling berpengaruh</figcaption>
     </figure>
 
@@ -165,7 +165,7 @@ Contoh kolom yang **tidak** boleh dipakai adalah "tanggal penutupan nomor", kare
 2. Hubungkan **Unique** ke **Pivot Table**. Pilih `Keluhan` di **Rows** dan `Berhenti` di **Columns**.
 
     <figure markdown="span">
-      [![Pivot Table Keluhan dan Berhenti](../assets/images/bab-43/11-pivot.png)](../assets/images/bab-43/11-pivot.png)
+      ![Pivot Table Keluhan dan Berhenti](../assets/images/bab-43/11-pivot.png)
       <figcaption>Gambar 43.11. Keluhan dan pelanggan berhenti</figcaption>
     </figure>
 
@@ -174,7 +174,7 @@ Contoh kolom yang **tidak** boleh dipakai adalah "tanggal penutupan nomor", kare
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir proyek](../assets/images/bab-43/12-kanvas-akhir.png)](../assets/images/bab-43/12-kanvas-akhir.png)
+  ![Kanvas akhir proyek](../assets/images/bab-43/12-kanvas-akhir.png)
   <figcaption>Gambar 43.12. Workflow akhir</figcaption>
 </figure>
 

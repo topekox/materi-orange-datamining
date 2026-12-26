@@ -40,14 +40,14 @@ Setelah menyelesaikan bab ini, Anda dapat:
 1. Tambahkan widget **File** dan ganti namanya menjadi `Data Titanic`. Pilih `titanic.tab`.
 
     <figure markdown="span">
-      [![Widget File memuat titanic.tab: 2201 instances, 3 features kategorikal, dan target survived](../assets/images/bab-13/01-widget-file.png)](../assets/images/bab-13/01-widget-file.png)
+      ![Widget File memuat titanic.tab: 2201 instances, 3 features kategorikal, dan target survived](../assets/images/bab-13/01-widget-file.png)
       <figcaption>Gambar 13.1. Dataset Titanic di widget File</figcaption>
     </figure>
 
 2. Hubungkan **Data Titanic** ke **Mosaic Display** dan buka jendelanya. Pilih `sex` di daftar pertama dan **(None)** di daftar lainnya. Pastikan **Interior Coloring** berisi `survived`.
 
     <figure markdown="span">
-      [![Mosaic Display menurut sex: kotak male jauh lebih lebar, tetapi bagian merah (selamat) lebih tinggi pada female](../assets/images/bab-13/02-mosaic-sex.png)](../assets/images/bab-13/02-mosaic-sex.png)
+      ![Mosaic Display menurut sex: kotak male jauh lebih lebar, tetapi bagian merah (selamat) lebih tinggi pada female](../assets/images/bab-13/02-mosaic-sex.png)
       <figcaption>Gambar 13.2. Keselamatan menurut jenis kelamin</figcaption>
     </figure>
 
@@ -58,7 +58,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 3. Pilih `status` di daftar kedua.
 
     <figure markdown="span">
-      [![Mosaic Display menurut sex dan status: perempuan kelas satu hampir seluruhnya merah](../assets/images/bab-13/03-mosaic-status.png)](../assets/images/bab-13/03-mosaic-status.png)
+      ![Mosaic Display menurut sex dan status: perempuan kelas satu hampir seluruhnya merah](../assets/images/bab-13/03-mosaic-status.png)
       <figcaption>Gambar 13.3. Keselamatan menurut jenis kelamin dan status</figcaption>
     </figure>
 
@@ -69,7 +69,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 1. Hubungkan **Data Titanic** ke **Sieve Diagram** dan buka jendelanya. Pilih `survived` di daftar kiri dan `sex` di daftar kanan.
 
     <figure markdown="span">
-      [![Sieve Diagram survived dan sex: perempuan selamat dan laki-laki tidak selamat berwarna biru, sisanya merah](../assets/images/bab-13/04-sieve.png)](../assets/images/bab-13/04-sieve.png)
+      ![Sieve Diagram survived dan sex: perempuan selamat dan laki-laki tidak selamat berwarna biru, sisanya merah](../assets/images/bab-13/04-sieve.png)
       <figcaption>Gambar 13.4. Kombinasi yang lebih sering (biru) dan lebih jarang (merah) dari dugaan</figcaption>
     </figure>
 
@@ -86,7 +86,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 1. Hubungkan **Data Titanic** ke **Select Rows** dan ganti namanya menjadi `Perempuan`. Atur kondisinya menjadi `sex` **is** `female`.
 
     <figure markdown="span">
-      [![Select Rows bernama Perempuan dengan kondisi sex is female; 470 baris cocok](../assets/images/bab-13/05-select-rows.png)](../assets/images/bab-13/05-select-rows.png)
+      ![Select Rows bernama Perempuan dengan kondisi sex is female; 470 baris cocok](../assets/images/bab-13/05-select-rows.png)
       <figcaption>Gambar 13.5. Menyaring penumpang perempuan</figcaption>
     </figure>
 
@@ -102,7 +102,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
     Ketiga lingkaran bernama `titanic` karena berasal dari data yang sama. Klik dua kali setiap nama, ketik nama barunya, lalu **klik area kosong**. Jangan menekan ++enter++, karena itu hanya menambah baris baru.
 
     <figure markdown="span">
-      [![Venn Diagram dengan tiga lingkaran: Perempuan 470, Selamat 711, Kelas Satu 325](../assets/images/bab-13/06-venn.png)](../assets/images/bab-13/06-venn.png)
+      ![Venn Diagram dengan tiga lingkaran: Perempuan 470, Selamat 711, Kelas Satu 325](../assets/images/bab-13/06-venn.png)
       <figcaption>Gambar 13.6. Irisan tiga kelompok penumpang</figcaption>
     </figure>
 
@@ -114,14 +114,14 @@ Setelah menyelesaikan bab ini, Anda dapat:
 4. Hubungkan **Venn Diagram** ke **Data Table**, lalu klik irisan yang berisi angka 4.
 
     <figure markdown="span">
-      [![Venn Diagram dengan irisan berisi 4 terpilih, bergaris tepi merah](../assets/images/bab-13/07-venn-pilih.png)](../assets/images/bab-13/07-venn-pilih.png)
+      ![Venn Diagram dengan irisan berisi 4 terpilih, bergaris tepi merah](../assets/images/bab-13/07-venn-pilih.png)
       <figcaption>Gambar 13.7. Memilih satu irisan</figcaption>
     </figure>
 
 5. Buka **Data Table**.
 
     <figure markdown="span">
-      [![Data Table berisi 4 baris: perempuan dewasa kelas satu yang tidak selamat](../assets/images/bab-13/08-data-table.png)](../assets/images/bab-13/08-data-table.png)
+      ![Data Table berisi 4 baris: perempuan dewasa kelas satu yang tidak selamat](../assets/images/bab-13/08-data-table.png)
       <figcaption>Gambar 13.8. Isi irisan yang dipilih</figcaption>
     </figure>
 
@@ -130,7 +130,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas: Data Titanic ke Mosaic Display, Sieve Diagram, dan tiga Select Rows yang masuk ke Venn Diagram, lalu Data Table](../assets/images/bab-13/09-kanvas-akhir.png)](../assets/images/bab-13/09-kanvas-akhir.png)
+  ![Kanvas: Data Titanic ke Mosaic Display, Sieve Diagram, dan tiga Select Rows yang masuk ke Venn Diagram, lalu Data Table](../assets/images/bab-13/09-kanvas-akhir.png)
   <figcaption>Gambar 13.9. Workflow akhir</figcaption>
 </figure>
 

@@ -37,7 +37,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 2. Klik `age`, pilih **Custom**, lalu ketik `45, 60` dan tekan Enter.
 
     <figure markdown="span">
-      [![Discretize: kolom age memakai Custom dengan batas 45 dan 60](../assets/images/bab-17/01-discretize.png)](../assets/images/bab-17/01-discretize.png)
+      ![Discretize: kolom age memakai Custom dengan batas 45 dan 60](../assets/images/bab-17/01-discretize.png)
       <figcaption>Gambar 17.1. Membagi umur menjadi tiga kelompok</figcaption>
     </figure>
 
@@ -46,7 +46,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 3. Hubungkan **Discretize** ke **Distributions** bernama `Kelompok Umur`, lalu pilih `age`.
 
     <figure markdown="span">
-      [![Distributions umur dalam tiga kelompok, dibagi menurut diameter narrowing](../assets/images/bab-17/02-kelompok-umur.png)](../assets/images/bab-17/02-kelompok-umur.png)
+      ![Distributions umur dalam tiga kelompok, dibagi menurut diameter narrowing](../assets/images/bab-17/02-kelompok-umur.png)
       <figcaption>Gambar 17.2. Penyempitan pembuluh menurut kelompok umur</figcaption>
     </figure>
 
@@ -57,14 +57,14 @@ Setelah menyelesaikan bab ini, Anda dapat:
 1. Hubungkan **Data Jantung** ke **Continuize**. Di **Categorical Variables**, pastikan **General preset** terpilih, lalu pilih **One-hot encoding**.
 
     <figure markdown="span">
-      [![Continuize dengan One-hot encoding untuk semua kolom kategorikal](../assets/images/bab-17/03-one-hot.png)](../assets/images/bab-17/03-one-hot.png)
+      ![Continuize dengan One-hot encoding untuk semua kolom kategorikal](../assets/images/bab-17/03-one-hot.png)
       <figcaption>Gambar 17.3. Mengubah kategori menjadi kolom 0 dan 1</figcaption>
     </figure>
 
 2. Hubungkan **Continuize** ke **Data Table** bernama `Hasil Continuize`. Geser ke kolom `chest pain`.
 
     <figure markdown="span">
-      [![Data Table berisi kolom chest pain=asymptomatic, chest pain=atypical ang, dan seterusnya, dengan nilai 0 atau 1](../assets/images/bab-17/04-hasil-continuize.png)](../assets/images/bab-17/04-hasil-continuize.png)
+      ![Data Table berisi kolom chest pain=asymptomatic, chest pain=atypical ang, dan seterusnya, dengan nilai 0 atau 1](../assets/images/bab-17/04-hasil-continuize.png)
       <figcaption>Gambar 17.4. Satu kolom per kategori</figcaption>
     </figure>
 
@@ -75,14 +75,14 @@ Setelah menyelesaikan bab ini, Anda dapat:
 1. Kembali ke **Continuize**. Di **Numeric Variables**, klik **General preset**, lalu pilih **Normalize to interval [0, 1]**.
 
     <figure markdown="span">
-      [![Continuize dengan Normalize to interval 0 sampai 1 untuk semua kolom numerik](../assets/images/bab-17/05-normalize.png)](../assets/images/bab-17/05-normalize.png)
+      ![Continuize dengan Normalize to interval 0 sampai 1 untuk semua kolom numerik](../assets/images/bab-17/05-normalize.png)
       <figcaption>Gambar 17.5. Menyamakan skala kolom numerik</figcaption>
     </figure>
 
 2. Hubungkan **Continuize** ke **Column Statistics** bernama `Statistik`.
 
     <figure markdown="span">
-      [![Column Statistics: Min 0 dan Max 1 di setiap kolom yang tampak](../assets/images/bab-17/06-statistik.png)](../assets/images/bab-17/06-statistik.png)
+      ![Column Statistics: Min 0 dan Max 1 di setiap kolom yang tampak](../assets/images/bab-17/06-statistik.png)
       <figcaption>Gambar 17.6. Semua kolom kini berada di antara 0 dan 1</figcaption>
     </figure>
 
@@ -93,7 +93,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 1. Hubungkan **Data Jantung** ke **Preprocess**. Klik dua kali **Impute Missing Values**, lalu klik dua kali **Normalize Features**.
 
     <figure markdown="span">
-      [![Preprocess berisi Impute Missing Values dan Normalize Features](../assets/images/bab-17/07-preprocess.png)](../assets/images/bab-17/07-preprocess.png)
+      ![Preprocess berisi Impute Missing Values dan Normalize Features](../assets/images/bab-17/07-preprocess.png)
       <figcaption>Gambar 17.7. Dua langkah yang dirangkai di Preprocess</figcaption>
     </figure>
 
@@ -102,7 +102,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 2. Hubungkan **Preprocess** ke **Data Table** bernama `Hasil Preprocess`.
 
     <figure markdown="span">
-      [![Data Table tanpa nilai kosong; umur dan kolom numerik lain sudah distandarkan](../assets/images/bab-17/08-hasil-preprocess.png)](../assets/images/bab-17/08-hasil-preprocess.png)
+      ![Data Table tanpa nilai kosong; umur dan kolom numerik lain sudah distandarkan](../assets/images/bab-17/08-hasil-preprocess.png)
       <figcaption>Gambar 17.8. Data setelah melewati Preprocess</figcaption>
     </figure>
 
@@ -111,7 +111,7 @@ Setelah menyelesaikan bab ini, Anda dapat:
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir: Data Jantung ke Discretize, Continuize, dan Preprocess beserta tampilan hasilnya](../assets/images/bab-17/09-kanvas-akhir.png)](../assets/images/bab-17/09-kanvas-akhir.png)
+  ![Kanvas akhir: Data Jantung ke Discretize, Continuize, dan Preprocess beserta tampilan hasilnya](../assets/images/bab-17/09-kanvas-akhir.png)
   <figcaption>Gambar 17.9. Workflow akhir</figcaption>
 </figure>
 

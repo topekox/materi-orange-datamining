@@ -41,7 +41,7 @@ Mengisi nilai kosong disebut **imputasi**. Nilai isiannya adalah tebakan, bukan 
 1. Tambahkan widget **File** bernama `Data Jantung` dan pilih `heart_disease.tab`. Hubungkan ke **Column Statistics**. Klik judul kolom **Missing** sampai angka terbesar berada di atas.
 
     <figure markdown="span">
-      [![Column Statistics terurut menurut Missing: major vessels colored 4 dan thal 2](../assets/images/bab-16/01-missing.png)](../assets/images/bab-16/01-missing.png)
+      ![Column Statistics terurut menurut Missing: major vessels colored 4 dan thal 2](../assets/images/bab-16/01-missing.png)
       <figcaption>Gambar 16.1. Kolom yang punya nilai kosong</figcaption>
     </figure>
 
@@ -54,7 +54,7 @@ Mengisi nilai kosong disebut **imputasi**. Nilai isiannya adalah tebakan, bukan 
 3. Di daftar **Individual Attribute Settings**, klik `major vessels colored`. Pilih **Fixed value** dan biarkan nilainya 0.
 
     <figure markdown="span">
-      [![Impute dengan Default Method Average/Most frequent dan major vessels colored diisi nilai tetap 0](../assets/images/bab-16/02-impute.png)](../assets/images/bab-16/02-impute.png)
+      ![Impute dengan Default Method Average/Most frequent dan major vessels colored diisi nilai tetap 0](../assets/images/bab-16/02-impute.png)
       <figcaption>Gambar 16.2. Mengatur cara mengisi nilai kosong</figcaption>
     </figure>
 
@@ -65,7 +65,7 @@ Mengisi nilai kosong disebut **imputasi**. Nilai isiannya adalah tebakan, bukan 
 1. Hubungkan **Impute** ke **Outliers** dan buka jendelanya. Biarkan pengaturan bawaannya.
 
     <figure markdown="span">
-      [![Outliers dengan metode Local Outlier Factor; 278 baris wajar dan 25 pencilan](../assets/images/bab-16/03-outliers.png)](../assets/images/bab-16/03-outliers.png)
+      ![Outliers dengan metode Local Outlier Factor; 278 baris wajar dan 25 pencilan](../assets/images/bab-16/03-outliers.png)
       <figcaption>Gambar 16.3. Hasil pencarian pencilan</figcaption>
     </figure>
 
@@ -74,14 +74,14 @@ Mengisi nilai kosong disebut **imputasi**. Nilai isiannya adalah tebakan, bukan 
 2. Hubungkan **Impute** ke **Scatter Plot** bernama `Pencilan`. Lalu hubungkan **Outliers** ke `Pencilan`. Di **Edit Links** yang terbuka, klik **Clear All**, tarik garis dari **Outliers** ke **Data Subset**, lalu klik **OK**.
 
     <figure markdown="span">
-      [![Edit Links: keluaran Outliers terhubung ke Data Subset](../assets/images/bab-16/04-edit-links.png)](../assets/images/bab-16/04-edit-links.png)
+      ![Edit Links: keluaran Outliers terhubung ke Data Subset](../assets/images/bab-16/04-edit-links.png)
       <figcaption>Gambar 16.4. Menghubungkan Outliers ke Data Subset</figcaption>
     </figure>
 
 3. Buka `Pencilan`. Pilih `age` di **Axis x** dan `cholesterol` di **Axis y**.
 
     <figure markdown="span">
-      [![Scatter Plot age dan cholesterol; 25 pencilan tampil sebagai titik penuh, salah satunya cholesterol 564](../assets/images/bab-16/05-pencilan.png)](../assets/images/bab-16/05-pencilan.png)
+      ![Scatter Plot age dan cholesterol; 25 pencilan tampil sebagai titik penuh, salah satunya cholesterol 564](../assets/images/bab-16/05-pencilan.png)
       <figcaption>Gambar 16.5. Letak pencilan di antara semua data</figcaption>
     </figure>
 
@@ -97,7 +97,7 @@ Mengisi nilai kosong disebut **imputasi**. Nilai isiannya adalah tebakan, bukan 
 2. Di **Values**, klik dua kali `0` dan ubah menjadi `tidak`. Ubah juga `1` menjadi `ya`. Klik **Apply**.
 
     <figure markdown="span">
-      [![Edit Domain: diameter narrowing menjadi penyempitan, nilai 0 menjadi tidak dan 1 menjadi ya](../assets/images/bab-16/06-edit-domain.png)](../assets/images/bab-16/06-edit-domain.png)
+      ![Edit Domain: diameter narrowing menjadi penyempitan, nilai 0 menjadi tidak dan 1 menjadi ya](../assets/images/bab-16/06-edit-domain.png)
       <figcaption>Gambar 16.6. Mengganti nama kolom dan kategori</figcaption>
     </figure>
 
@@ -108,7 +108,7 @@ Mengisi nilai kosong disebut **imputasi**. Nilai isiannya adalah tebakan, bukan 
 1. Hubungkan **Edit Domain** ke **Select Rows**. Buat syarat `chest pain` **is not** `asymptomatic`.
 
     <figure markdown="span">
-      [![Select Rows dengan syarat chest pain is not asymptomatic; 159 baris cocok](../assets/images/bab-16/07-select-rows.png)](../assets/images/bab-16/07-select-rows.png)
+      ![Select Rows dengan syarat chest pain is not asymptomatic; 159 baris cocok](../assets/images/bab-16/07-select-rows.png)
       <figcaption>Gambar 16.7. Membuang satu kelompok pasien</figcaption>
     </figure>
 
@@ -117,7 +117,7 @@ Mengisi nilai kosong disebut **imputasi**. Nilai isiannya adalah tebakan, bukan 
 2. Hubungkan **Select Rows** ke **Distributions** bernama `Sebelum` dan pilih `chest pain`.
 
     <figure markdown="span">
-      [![Distributions chest pain: kategori asymptomatic masih punya tempat tetapi tidak berbatang](../assets/images/bab-16/08-sebelum.png)](../assets/images/bab-16/08-sebelum.png)
+      ![Distributions chest pain: kategori asymptomatic masih punya tempat tetapi tidak berbatang](../assets/images/bab-16/08-sebelum.png)
       <figcaption>Gambar 16.8. Kategori kosong masih tampil</figcaption>
     </figure>
 
@@ -126,7 +126,7 @@ Mengisi nilai kosong disebut **imputasi**. Nilai isiannya adalah tebakan, bukan 
 3. Hubungkan **Select Rows** ke **Purge Domain** dan buka jendelanya.
 
     <figure markdown="span">
-      [![Purge Domain menampilkan Sorted: 3, reduced: 1, removed: 0 pada Features](../assets/images/bab-16/09-purge.png)](../assets/images/bab-16/09-purge.png)
+      ![Purge Domain menampilkan Sorted: 3, reduced: 1, removed: 0 pada Features](../assets/images/bab-16/09-purge.png)
       <figcaption>Gambar 16.9. Ringkasan perubahan di Purge Domain</figcaption>
     </figure>
 
@@ -135,14 +135,14 @@ Mengisi nilai kosong disebut **imputasi**. Nilai isiannya adalah tebakan, bukan 
 4. Hubungkan **Purge Domain** ke **Distributions** bernama `Sesudah` dan pilih `chest pain`.
 
     <figure markdown="span">
-      [![Distributions chest pain setelah Purge Domain: hanya tiga kategori](../assets/images/bab-16/10-sesudah.png)](../assets/images/bab-16/10-sesudah.png)
+      ![Distributions chest pain setelah Purge Domain: hanya tiga kategori](../assets/images/bab-16/10-sesudah.png)
       <figcaption>Gambar 16.10. Kategori kosong sudah hilang</figcaption>
     </figure>
 
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir: Data Jantung ke Column Statistics dan Impute, lalu ke Outliers, Pencilan, Edit Domain, Select Rows, Purge Domain, Sebelum, dan Sesudah](../assets/images/bab-16/11-kanvas-akhir.png)](../assets/images/bab-16/11-kanvas-akhir.png)
+  ![Kanvas akhir: Data Jantung ke Column Statistics dan Impute, lalu ke Outliers, Pencilan, Edit Domain, Select Rows, Purge Domain, Sebelum, dan Sesudah](../assets/images/bab-16/11-kanvas-akhir.png)
   <figcaption>Gambar 16.11. Workflow akhir</figcaption>
 </figure>
 

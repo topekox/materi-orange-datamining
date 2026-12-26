@@ -53,14 +53,14 @@ ATU adalah sistem penggolongan cerita rakyat yang dipakai para peneliti.
 2. Tambahkan widget **Corpus** dan beri nama `Dongeng`. Pilih `grimm-tales-selected.tab`. Pastikan `Content` ada di **Used text features**, karena kolom itulah yang dianalisis.
 
     <figure markdown="span">
-      [![Widget Corpus dengan grimm-tales-selected.tab, fitur teks Content](../assets/images/bab-34/01-corpus.png)](../assets/images/bab-34/01-corpus.png)
+      ![Widget Corpus dengan grimm-tales-selected.tab, fitur teks Content](../assets/images/bab-34/01-corpus.png)
       <figcaption>Gambar 34.1. Memuat kumpulan dongeng</figcaption>
     </figure>
 
 3. Hubungkan `Dongeng` ke **Corpus Viewer**. Klik sebuah judul untuk membaca isinya.
 
     <figure markdown="span">
-      [![Corpus Viewer menampilkan daftar 44 dongeng dan isi dongeng pertama](../assets/images/bab-34/02-corpus-viewer.png)](../assets/images/bab-34/02-corpus-viewer.png)
+      ![Corpus Viewer menampilkan daftar 44 dongeng dan isi dongeng pertama](../assets/images/bab-34/02-corpus-viewer.png)
       <figcaption>Gambar 34.2. Membaca isi dokumen</figcaption>
     </figure>
 
@@ -69,7 +69,7 @@ ATU adalah sistem penggolongan cerita rakyat yang dipakai para peneliti.
 1. Hubungkan `Dongeng` ke **Word Cloud** dan beri nama `Kata Mentah`. Semakin sering sebuah kata muncul, semakin besar ukurannya.
 
     <figure markdown="span">
-      [![Word Cloud sebelum dibersihkan: koma, the, dan and paling sering](../assets/images/bab-34/03-kata-mentah.png)](../assets/images/bab-34/03-kata-mentah.png)
+      ![Word Cloud sebelum dibersihkan: koma, the, dan and paling sering](../assets/images/bab-34/03-kata-mentah.png)
       <figcaption>Gambar 34.3. Kata sebelum dibersihkan</figcaption>
     </figure>
 
@@ -78,7 +78,7 @@ ATU adalah sistem penggolongan cerita rakyat yang dipakai para peneliti.
 2. Hubungkan `Dongeng` ke **Preprocess Text**. Di bagian **Filtering**, biarkan **Stopwords** tercentang dengan bahasa **English**. Centang juga **Document frequency**, lalu isi **Relative** dengan `0,10` dan `0,50`.
 
     <figure markdown="span">
-      [![Preprocess Text dengan Stopwords dan Document frequency 0,10 sampai 0,50 tercentang](../assets/images/bab-34/04-preprocess.png)](../assets/images/bab-34/04-preprocess.png)
+      ![Preprocess Text dengan Stopwords dan Document frequency 0,10 sampai 0,50 tercentang](../assets/images/bab-34/04-preprocess.png)
       <figcaption>Gambar 34.4. Membersihkan teks</figcaption>
     </figure>
 
@@ -87,7 +87,7 @@ ATU adalah sistem penggolongan cerita rakyat yang dipakai para peneliti.
 3. Hubungkan **Preprocess Text** ke **Word Cloud** kedua dan beri nama `Kata Bersih`.
 
     <figure markdown="span">
-      [![Word Cloud setelah dibersihkan: king, father, wife, mother, fox](../assets/images/bab-34/05-kata-bersih.png)](../assets/images/bab-34/05-kata-bersih.png)
+      ![Word Cloud setelah dibersihkan: king, father, wife, mother, fox](../assets/images/bab-34/05-kata-bersih.png)
       <figcaption>Gambar 34.5. Kata setelah dibersihkan</figcaption>
     </figure>
 
@@ -98,14 +98,14 @@ ATU adalah sistem penggolongan cerita rakyat yang dipakai para peneliti.
 1. Hubungkan **Preprocess Text** ke **Bag of Words**. Biarkan pengaturan bawaannya. Setiap kata kini menjadi satu kolom angka.
 
     <figure markdown="span">
-      [![Bag of Words dengan Term Frequency Count](../assets/images/bab-34/06-bag-of-words.png)](../assets/images/bab-34/06-bag-of-words.png)
+      ![Bag of Words dengan Term Frequency Count](../assets/images/bab-34/06-bag-of-words.png)
       <figcaption>Gambar 34.6. Mengubah kata menjadi angka</figcaption>
     </figure>
 
 2. Hubungkan **Bag of Words** dan **Logistic Regression** ke **Test and Score**. Pilih **Cross validation** dengan **Number of folds** `5`.
 
     <figure markdown="span">
-      [![Test and Score: Logistic Regression AUC 0,957 dan CA 0,932](../assets/images/bab-34/07-test-and-score.png)](../assets/images/bab-34/07-test-and-score.png)
+      ![Test and Score: Logistic Regression AUC 0,957 dan CA 0,932](../assets/images/bab-34/07-test-and-score.png)
       <figcaption>Gambar 34.7. Skor klasifikasi dongeng</figcaption>
     </figure>
 
@@ -114,7 +114,7 @@ ATU adalah sistem penggolongan cerita rakyat yang dipakai para peneliti.
 3. Hubungkan **Test and Score** ke **Confusion Matrix**.
 
     <figure markdown="span">
-      [![Confusion Matrix: 41 benar dan 3 salah](../assets/images/bab-34/08-confusion-matrix.png)](../assets/images/bab-34/08-confusion-matrix.png)
+      ![Confusion Matrix: 41 benar dan 3 salah](../assets/images/bab-34/08-confusion-matrix.png)
       <figcaption>Gambar 34.8. Tiga dongeng salah ditebak</figcaption>
     </figure>
 
@@ -125,7 +125,7 @@ ATU adalah sistem penggolongan cerita rakyat yang dipakai para peneliti.
 1. Hubungkan **Bag of Words** ke **Topic Modelling**. Pilih **Latent Dirichlet Allocation** dan isi **Number of topics** dengan `4`.
 
     <figure markdown="span">
-      [![Topic Modelling dengan empat topik dan kata kuncinya](../assets/images/bab-34/09-topic-modelling.png)](../assets/images/bab-34/09-topic-modelling.png)
+      ![Topic Modelling dengan empat topik dan kata kuncinya](../assets/images/bab-34/09-topic-modelling.png)
       <figcaption>Gambar 34.9. Empat topik dari 44 dongeng</figcaption>
     </figure>
 
@@ -134,7 +134,7 @@ ATU adalah sistem penggolongan cerita rakyat yang dipakai para peneliti.
 2. Hubungkan **Topic Modelling** ke **Box Plot**. Pilih `Topic 3` di **Variable** dan `ATU Topic` di **Subgroups**.
 
     <figure markdown="span">
-      [![Box Plot Topic 3: rata-rata Animal Tales 0,39 dan Tales of Magic 0,12](../assets/images/bab-34/10-box-plot.png)](../assets/images/bab-34/10-box-plot.png)
+      ![Box Plot Topic 3: rata-rata Animal Tales 0,39 dan Tales of Magic 0,12](../assets/images/bab-34/10-box-plot.png)
       <figcaption>Gambar 34.10. Topik 3 lebih kuat di dongeng hewan</figcaption>
     </figure>
 
@@ -143,7 +143,7 @@ ATU adalah sistem penggolongan cerita rakyat yang dipakai para peneliti.
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-34/11-kanvas-akhir.png)](../assets/images/bab-34/11-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-34/11-kanvas-akhir.png)
   <figcaption>Gambar 34.11. Workflow akhir</figcaption>
 </figure>
 

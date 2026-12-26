@@ -47,7 +47,7 @@ Data baru harus punya **nama kolom yang sama persis** dengan data latih. Orange 
 1. Tambahkan **File** bernama `Jantung` dan pilih `heart_disease`. Hubungkan ke **Data Sampler** dengan **Fixed proportion of data** `70 %`.
 
     <figure markdown="span">
-      [![Data Sampler dengan proporsi 70 %, keluaran 213 dan 90 baris](../assets/images/bab-25/01-data-sampler.png)](../assets/images/bab-25/01-data-sampler.png)
+      ![Data Sampler dengan proporsi 70 %, keluaran 213 dan 90 baris](../assets/images/bab-25/01-data-sampler.png)
       <figcaption>Gambar 25.1. Membagi data latih dan data uji</figcaption>
     </figure>
 
@@ -56,14 +56,14 @@ Data baru harus punya **nama kolom yang sama persis** dengan data latih. Orange 
 2. Hubungkan **Data Sampler** ke **Logistic Regression**. Lalu hubungkan **Data Sampler** ke **Predictions** bernama `Uji Model`. Klik dua kali garis ke `Uji Model`, klik **Clear All**, lalu tarik garis dari **Remaining Data** ke **Data**.
 
     <figure markdown="span">
-      [![Edit Links: Remaining Data terhubung ke Data](../assets/images/bab-25/02-edit-links.png)](../assets/images/bab-25/02-edit-links.png)
+      ![Edit Links: Remaining Data terhubung ke Data](../assets/images/bab-25/02-edit-links.png)
       <figcaption>Gambar 25.2. Mengirim sisa data ke Predictions</figcaption>
     </figure>
 
 3. Hubungkan **Logistic Regression** ke `Uji Model`, lalu buka `Uji Model`.
 
     <figure markdown="span">
-      [![Predictions pada 90 pasien uji: AUC 0,913 dan CA 0,867](../assets/images/bab-25/03-uji-model.png)](../assets/images/bab-25/03-uji-model.png)
+      ![Predictions pada 90 pasien uji: AUC 0,913 dan CA 0,867](../assets/images/bab-25/03-uji-model.png)
       <figcaption>Gambar 25.3. Prediksi dan nilai pada data uji</figcaption>
     </figure>
 
@@ -76,7 +76,7 @@ Data baru harus punya **nama kolom yang sama persis** dengan data latih. Orange 
 1. Hubungkan **Logistic Regression** ke **Save Model**. Klik **Save as ...**, beri nama `model-jantung.pkcls`, lalu simpan di folder yang sama dengan `pasien-baru.csv`.
 
     <figure markdown="span">
-      [![Save Model dengan tombol Save as model-jantung.pkcls](../assets/images/bab-25/04-save-model.png)](../assets/images/bab-25/04-save-model.png)
+      ![Save Model dengan tombol Save as model-jantung.pkcls](../assets/images/bab-25/04-save-model.png)
       <figcaption>Gambar 25.4. Model sudah disimpan</figcaption>
     </figure>
 
@@ -85,7 +85,7 @@ Data baru harus punya **nama kolom yang sama persis** dengan data latih. Orange 
 1. Tambahkan **File** bernama `Pasien Baru`, lalu buka `pasien-baru.csv`.
 
     <figure markdown="span">
-      [![File pasien-baru.csv: 8 baris, 13 fitur, tanpa target](../assets/images/bab-25/05-pasien-baru.png)](../assets/images/bab-25/05-pasien-baru.png)
+      ![File pasien-baru.csv: 8 baris, 13 fitur, tanpa target](../assets/images/bab-25/05-pasien-baru.png)
       <figcaption>Gambar 25.5. Data pasien baru tanpa target</figcaption>
     </figure>
 
@@ -94,14 +94,14 @@ Data baru harus punya **nama kolom yang sama persis** dengan data latih. Orange 
 2. Tambahkan **Load Model**. Klik tombol **...** dan pilih `model-jantung.pkcls`.
 
     <figure markdown="span">
-      [![Load Model dengan berkas model-jantung.pkcls](../assets/images/bab-25/06-load-model.png)](../assets/images/bab-25/06-load-model.png)
+      ![Load Model dengan berkas model-jantung.pkcls](../assets/images/bab-25/06-load-model.png)
       <figcaption>Gambar 25.6. Memuat model yang disimpan</figcaption>
     </figure>
 
 3. Hubungkan `Pasien Baru` dan **Load Model** ke **Predictions** baru bernama `Prediksi Pasien`. Di **Show probabilities for**, pilih **Classes known to the model**.
 
     <figure markdown="span">
-      [![Predictions untuk 8 pasien baru: P02, P04, dan P05 ditebak sakit](../assets/images/bab-25/07-prediksi-pasien.png)](../assets/images/bab-25/07-prediksi-pasien.png)
+      ![Predictions untuk 8 pasien baru: P02, P04, dan P05 ditebak sakit](../assets/images/bab-25/07-prediksi-pasien.png)
       <figcaption>Gambar 25.7. Prediksi untuk pasien baru</figcaption>
     </figure>
 
@@ -116,7 +116,7 @@ Kadang data latih diubah dulu, misalnya umur dijadikan kelompok. Data baru harus
 1. Hubungkan **Data Sampler** ke **Discretize**. Pilih `age`, lalu pilih **Equal frequency, intervals** dengan nilai `2`.
 
     <figure markdown="span">
-      [![Discretize: age dibagi dua kelompok pada batas 55,5](../assets/images/bab-25/08-discretize.png)](../assets/images/bab-25/08-discretize.png)
+      ![Discretize: age dibagi dua kelompok pada batas 55,5](../assets/images/bab-25/08-discretize.png)
       <figcaption>Gambar 25.8. Batas kelompok umur dari data latih</figcaption>
     </figure>
 
@@ -125,14 +125,14 @@ Kadang data latih diubah dulu, misalnya umur dijadikan kelompok. Data baru harus
 2. Tambahkan **Apply Domain**. Hubungkan `Pasien Baru` lebih dulu, lalu **Discretize**. Klik dua kali garis dari **Discretize** dan pastikan terhubung ke **Template Data**.
 
     <figure markdown="span">
-      [![Edit Links: Data dari Discretize terhubung ke Template Data](../assets/images/bab-25/09-edit-links-template.png)](../assets/images/bab-25/09-edit-links-template.png)
+      ![Edit Links: Data dari Discretize terhubung ke Template Data](../assets/images/bab-25/09-edit-links-template.png)
       <figcaption>Gambar 25.9. Discretize menjadi contoh transformasi</figcaption>
     </figure>
 
 3. Hubungkan **Apply Domain** ke **Data Table** bernama `Hasil Apply Domain`.
 
     <figure markdown="span">
-      [![Data Table: umur pasien baru menjadi kelompok di bawah 55,5 dan mulai 55,5](../assets/images/bab-25/10-apply-domain.png)](../assets/images/bab-25/10-apply-domain.png)
+      ![Data Table: umur pasien baru menjadi kelompok di bawah 55,5 dan mulai 55,5](../assets/images/bab-25/10-apply-domain.png)
       <figcaption>Gambar 25.10. Pasien baru dengan transformasi yang sama</figcaption>
     </figure>
 
@@ -144,7 +144,7 @@ Kadang data latih diubah dulu, misalnya umur dijadikan kelompok. Data baru harus
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-25/11-kanvas-akhir.png)](../assets/images/bab-25/11-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-25/11-kanvas-akhir.png)
   <figcaption>Gambar 25.11. Workflow akhir</figcaption>
 </figure>
 

@@ -57,7 +57,7 @@ Kita memakai **Iris**, yaitu data 150 bunga yang sudah tersedia di Orange, hanya
 1. Buka Orange. Jendela **Welcome to Orange** akan muncul.
 
     <figure markdown="span">
-      [![Jendela Welcome to Orange dengan tombol New, Open, Recent, Video Tutorials, Get Started, Examples, dan Documentation](../assets/images/bab-02/01-jendela-selamat-datang.png)](../assets/images/bab-02/01-jendela-selamat-datang.png)
+      ![Jendela Welcome to Orange dengan tombol New, Open, Recent, Video Tutorials, Get Started, Examples, dan Documentation](../assets/images/bab-02/01-jendela-selamat-datang.png)
       <figcaption>Gambar 2.1. Jendela selamat datang</figcaption>
     </figure>
 
@@ -76,7 +76,7 @@ Kita memakai **Iris**, yaitu data 150 bunga yang sudah tersedia di Orange, hanya
 3. Periksa versinya. Di macOS, buka menu **Orange > About**. Di Windows, buka **Help > About**.
 
     <figure markdown="span">
-      [![Jendela About Orange yang menampilkan Version 3.41.0](../assets/images/bab-02/02-versi-orange.png)](../assets/images/bab-02/02-versi-orange.png)
+      ![Jendela About Orange yang menampilkan Version 3.41.0](../assets/images/bab-02/02-versi-orange.png)
       <figcaption>Gambar 2.2. Memeriksa versi Orange</figcaption>
     </figure>
 
@@ -87,7 +87,7 @@ Kita memakai **Iris**, yaitu data 150 bunga yang sudah tersedia di Orange, hanya
 1. Perhatikan lima bagian yang diberi nomor.
 
     <figure markdown="span">
-      [![Jendela utama Orange dengan nomor 1 kotak pencarian, 2 toolbox, 3 panel deskripsi, 4 toolbar, dan 5 kanvas](../assets/images/bab-02/03-jendela-utama.png)](../assets/images/bab-02/03-jendela-utama.png)
+      ![Jendela utama Orange dengan nomor 1 kotak pencarian, 2 toolbox, 3 panel deskripsi, 4 toolbar, dan 5 kanvas](../assets/images/bab-02/03-jendela-utama.png)
       <figcaption>Gambar 2.3. Lima bagian jendela utama</figcaption>
     </figure>
 
@@ -102,7 +102,7 @@ Kita memakai **Iris**, yaitu data 150 bunga yang sudah tersedia di Orange, hanya
 2. Perhatikan toolbar di kiri bawah.
 
     <figure markdown="span">
-      [![Enam tombol toolbar: Workflow Info, Clean Up, Text, Arrow, Freeze, dan Show Help](../assets/images/bab-02/04-toolbar.png)](../assets/images/bab-02/04-toolbar.png)
+      ![Enam tombol toolbar: Workflow Info, Clean Up, Text, Arrow, Freeze, dan Show Help](../assets/images/bab-02/04-toolbar.png)
       <figcaption>Gambar 2.4. Enam tombol di toolbar</figcaption>
     </figure>
 
@@ -127,7 +127,7 @@ Kita memakai **Iris**, yaitu data 150 bunga yang sudah tersedia di Orange, hanya
 1. **Lewat kategori.** Klik nama kategori untuk membuka atau menutupnya. Berikut kategori **Visualize**:
 
     <figure markdown="span">
-      [![Kategori Visualize terbuka dengan widget seperti Box Plot, Scatter Plot, dan Heat Map](../assets/images/bab-02/05-kategori-visualize.png)](../assets/images/bab-02/05-kategori-visualize.png)
+      ![Kategori Visualize terbuka dengan widget seperti Box Plot, Scatter Plot, dan Heat Map](../assets/images/bab-02/05-kategori-visualize.png)
       <figcaption>Gambar 2.5. Isi kategori Visualize</figcaption>
     </figure>
 
@@ -145,7 +145,7 @@ Kita memakai **Iris**, yaitu data 150 bunga yang sudah tersedia di Orange, hanya
 2. **Lewat pencarian.** Ketik `tree` di kotak **Filter**. Hanya widget yang cocok yang ditampilkan.
 
     <figure markdown="span">
-      [![Hasil pencarian tree: Tree Viewer, Pythagorean Tree, Tree, dan Gradient Boosting](../assets/images/bab-02/06-pencarian-widget.png)](../assets/images/bab-02/06-pencarian-widget.png)
+      ![Hasil pencarian tree: Tree Viewer, Pythagorean Tree, Tree, dan Gradient Boosting](../assets/images/bab-02/06-pencarian-widget.png)
       <figcaption>Gambar 2.6. Mencari widget dengan kata tree</figcaption>
     </figure>
 
@@ -154,7 +154,7 @@ Kita memakai **Iris**, yaitu data 150 bunga yang sudah tersedia di Orange, hanya
 3. **Lewat menu cepat.** Klik dua kali area kosong di kanvas. Klik kanan atau tombol ++space++ juga bisa dipakai.
 
     <figure markdown="span">
-      [![Menu cepat dengan kotak Search for a widget dan daftar widget](../assets/images/bab-02/07-menu-cepat.png)](../assets/images/bab-02/07-menu-cepat.png)
+      ![Menu cepat dengan kotak Search for a widget dan daftar widget](../assets/images/bab-02/07-menu-cepat.png)
       <figcaption>Gambar 2.7. Menu cepat di kanvas</figcaption>
     </figure>
 
@@ -167,7 +167,7 @@ Kita memakai **Iris**, yaitu data 150 bunga yang sudah tersedia di Orange, hanya
 2. Tambahkan **Linear Regression**, lalu hubungkan **File** ke widget itu juga. Tanda merah akan muncul.
 
     <figure markdown="span">
-      [![File terhubung ke Distributions dan Linear Regression, dengan tanda seru merah di atas Linear Regression](../assets/images/bab-02/08-tanda-kesalahan.png)](../assets/images/bab-02/08-tanda-kesalahan.png)
+      ![File terhubung ke Distributions dan Linear Regression, dengan tanda seru merah di atas Linear Regression](../assets/images/bab-02/08-tanda-kesalahan.png)
       <figcaption>Gambar 2.8. Tanda merah menunjukkan widget yang bermasalah</figcaption>
     </figure>
 
@@ -181,7 +181,7 @@ Kita memakai **Iris**, yaitu data 150 bunga yang sudah tersedia di Orange, hanya
 3. Klik dua kali **Linear Regression** dan lihat pesan di bagian bawah jendelanya.
 
     <figure markdown="span">
-      [![Jendela Linear Regression dengan pesan kesalahan Numeric target variable di bagian bawah](../assets/images/bab-02/09-pesan-kesalahan.png)](../assets/images/bab-02/09-pesan-kesalahan.png)
+      ![Jendela Linear Regression dengan pesan kesalahan Numeric target variable di bagian bawah](../assets/images/bab-02/09-pesan-kesalahan.png)
       <figcaption>Gambar 2.9. Pesan kesalahan ada di bagian bawah jendela</figcaption>
     </figure>
 
@@ -192,7 +192,7 @@ Kita memakai **Iris**, yaitu data 150 bunga yang sudah tersedia di Orange, hanya
 5. Klik dua kali **Distributions**. Pilih **petal length**, lalu geser **Bin width** sampai bernilai 1.
 
     <figure markdown="span">
-      [![Jendela Distributions dengan pengaturan di kiri dan grafik batang panjang mahkota per spesies di kanan](../assets/images/bab-02/10-jendela-widget.png)](../assets/images/bab-02/10-jendela-widget.png)
+      ![Jendela Distributions dengan pengaturan di kiri dan grafik batang panjang mahkota per spesies di kanan](../assets/images/bab-02/10-jendela-widget.png)
       <figcaption>Gambar 2.10. Susunan umum jendela widget</figcaption>
     </figure>
 
@@ -228,7 +228,7 @@ Di macOS, pakai ++cmd++ sebagai pengganti ++ctrl++.
 1. Buka pengaturan. Di macOS, tekan ++cmd+comma++. Di Windows, pilih **Options > Settings**.
 
     <figure markdown="span">
-      [![Jendela Preferences tab General berisi pilihan bahasa, menu cepat, layar pembuka, dan pembaruan](../assets/images/bab-02/11-pengaturan-umum.png)](../assets/images/bab-02/11-pengaturan-umum.png)
+      ![Jendela Preferences tab General berisi pilihan bahasa, menu cepat, layar pembuka, dan pembaruan](../assets/images/bab-02/11-pengaturan-umum.png)
       <figcaption>Gambar 2.11. Pengaturan umum</figcaption>
     </figure>
 
@@ -247,7 +247,7 @@ Di macOS, pakai ++cmd++ sebagai pengganti ++ctrl++.
 1. Pilih **Options > Add-ons...**. Daftarnya diambil dari internet, jadi tunggu beberapa detik.
 
     <figure markdown="span">
-      [![Jendela Installer berisi daftar add-on seperti Associate, Educational, Explain, dan Geo](../assets/images/bab-02/12-daftar-add-on.png)](../assets/images/bab-02/12-daftar-add-on.png)
+      ![Jendela Installer berisi daftar add-on seperti Associate, Educational, Explain, dan Geo](../assets/images/bab-02/12-daftar-add-on.png)
       <figcaption>Gambar 2.12. Daftar add-on Orange</figcaption>
     </figure>
 

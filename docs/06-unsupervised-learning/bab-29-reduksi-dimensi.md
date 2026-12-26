@@ -43,7 +43,7 @@ Anda tidak perlu paham biologi untuk mengikuti bab ini. Anggap saja `function` a
 1. Tambahkan **File** bernama `Gen` dan pilih `brown-selected`. Hubungkan ke **PCA**. Hapus centang **Normalize variables**, lalu isi **Components** dengan `2`.
 
     <figure markdown="span">
-      [![PCA dengan 2 komponen yang menjelaskan 65% keragaman](../assets/images/bab-29/01-pca.png)](../assets/images/bab-29/01-pca.png)
+      ![PCA dengan 2 komponen yang menjelaskan 65% keragaman](../assets/images/bab-29/01-pca.png)
       <figcaption>Gambar 29.1. Memilih jumlah komponen</figcaption>
     </figure>
 
@@ -54,7 +54,7 @@ Anda tidak perlu paham biologi untuk mengikuti bab ini. Anggap saja `function` a
 2. Hubungkan **PCA** ke **Scatter Plot** bernama `Peta PCA`. Pilih `PC1`, `PC2`, dan `function` untuk **Color**.
 
     <figure markdown="span">
-      [![Scatter Plot PC1 dan PC2 dengan tiga kelompok gen](../assets/images/bab-29/02-peta-pca.png)](../assets/images/bab-29/02-peta-pca.png)
+      ![Scatter Plot PC1 dan PC2 dengan tiga kelompok gen](../assets/images/bab-29/02-peta-pca.png)
       <figcaption>Gambar 29.2. Peta dari PCA</figcaption>
     </figure>
 
@@ -65,7 +65,7 @@ Anda tidak perlu paham biologi untuk mengikuti bab ini. Anggap saja `function` a
 1. Hubungkan `Gen` ke **t-SNE**. Tunggu sampai selesai, lalu pilih `function` untuk **Color**.
 
     <figure markdown="span">
-      [![t-SNE dengan tiga kelompok gen](../assets/images/bab-29/03-t-sne.png)](../assets/images/bab-29/03-t-sne.png)
+      ![t-SNE dengan tiga kelompok gen](../assets/images/bab-29/03-t-sne.png)
       <figcaption>Gambar 29.3. Peta dari t-SNE</figcaption>
     </figure>
 
@@ -76,7 +76,7 @@ Anda tidak perlu paham biologi untuk mengikuti bab ini. Anggap saja `function` a
 1. Hubungkan `Gen` ke **MDS**. Tunggu sampai selesai, lalu pilih `function` untuk **Color**.
 
     <figure markdown="span">
-      [![MDS dengan tiga kelompok gen dan Kruskal Stress 0,197](../assets/images/bab-29/04-mds.png)](../assets/images/bab-29/04-mds.png)
+      ![MDS dengan tiga kelompok gen dan Kruskal Stress 0,197](../assets/images/bab-29/04-mds.png)
       <figcaption>Gambar 29.4. Peta dari MDS</figcaption>
     </figure>
 
@@ -87,14 +87,14 @@ Anda tidak perlu paham biologi untuk mengikuti bab ini. Anggap saja `function` a
 1. Hubungkan `Gen` ke **Manifold Learning**. Di **Method**, pilih **Isomap**.
 
     <figure markdown="span">
-      [![Manifold Learning dengan metode Isomap, 5 tetangga, 2 komponen](../assets/images/bab-29/05-manifold.png)](../assets/images/bab-29/05-manifold.png)
+      ![Manifold Learning dengan metode Isomap, 5 tetangga, 2 komponen](../assets/images/bab-29/05-manifold.png)
       <figcaption>Gambar 29.5. Memilih metode Isomap</figcaption>
     </figure>
 
 2. Hubungkan **Manifold Learning** ke **Scatter Plot** bernama `Peta Isomap`. Pilih `C0`, `C1`, dan `function` untuk **Color**.
 
     <figure markdown="span">
-      [![Scatter Plot C0 dan C1 dengan tiga kelompok gen](../assets/images/bab-29/06-peta-isomap.png)](../assets/images/bab-29/06-peta-isomap.png)
+      ![Scatter Plot C0 dan C1 dengan tiga kelompok gen](../assets/images/bab-29/06-peta-isomap.png)
       <figcaption>Gambar 29.6. Peta dari Isomap</figcaption>
     </figure>
 
@@ -105,7 +105,7 @@ Anda tidak perlu paham biologi untuk mengikuti bab ini. Anggap saja `function` a
 1. Tambahkan **File** bernama `Penumpang` dan pilih `titanic`. Hubungkan ke **Correspondence Analysis**. Di **Variables**, pilih keempat kolom (tahan ++cmd++ di macOS atau ++ctrl++ di Windows sambil mengeklik).
 
     <figure markdown="span">
-      [![Correspondence Analysis Titanic: yes dekat female dan first, no dekat male dan crew](../assets/images/bab-29/07-correspondence.png)](../assets/images/bab-29/07-correspondence.png)
+      ![Correspondence Analysis Titanic: yes dekat female dan first, no dekat male dan crew](../assets/images/bab-29/07-correspondence.png)
       <figcaption>Gambar 29.7. Hubungan kategori penumpang Titanic</figcaption>
     </figure>
 
@@ -119,7 +119,7 @@ Anda tidak perlu paham biologi untuk mengikuti bab ini. Anggap saja `function` a
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-29/08-kanvas-akhir.png)](../assets/images/bab-29/08-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-29/08-kanvas-akhir.png)
   <figcaption>Gambar 29.8. Workflow akhir</figcaption>
 </figure>
 

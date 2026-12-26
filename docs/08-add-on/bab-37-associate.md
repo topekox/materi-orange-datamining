@@ -52,14 +52,14 @@ Setiap baris adalah satu transaksi dan setiap kolom adalah satu barang. Tanda `?
 2. Tambahkan widget **Datasets** dan beri nama `Keranjang`. Cari `Market Basket`, lalu klik dua kali barisnya.
 
     <figure markdown="span">
-      [![Widget Datasets dengan Market Basket terpilih](../assets/images/bab-37/01-market-basket.png)](../assets/images/bab-37/01-market-basket.png)
+      ![Widget Datasets dengan Market Basket terpilih](../assets/images/bab-37/01-market-basket.png)
       <figcaption>Gambar 37.1. Memilih data latihan</figcaption>
     </figure>
 
 3. Hubungkan `Keranjang` ke **Data Table** dan beri nama `Isi Keranjang`.
 
     <figure markdown="span">
-      [![Data Table berisi 5 transaksi dan 6 barang](../assets/images/bab-37/02-isi-keranjang.png)](../assets/images/bab-37/02-isi-keranjang.png)
+      ![Data Table berisi 5 transaksi dan 6 barang](../assets/images/bab-37/02-isi-keranjang.png)
       <figcaption>Gambar 37.2. Lima transaksi; tanda tanya berarti tidak dibeli</figcaption>
     </figure>
 
@@ -68,7 +68,7 @@ Setiap baris adalah satu transaksi dan setiap kolom adalah satu barang. Tanda `?
 4. Hubungkan `Keranjang` ke **Frequent Itemsets** dan beri nama `Itemset Kecil`. Geser **Minimal support** ke `40%`, lalu centang kotak di sebelah **Find Itemsets**.
 
     <figure markdown="span">
-      [![Frequent Itemsets: 17 itemset dengan support minimal 40%](../assets/images/bab-37/03-itemset-kecil.png)](../assets/images/bab-37/03-itemset-kecil.png)
+      ![Frequent Itemsets: 17 itemset dengan support minimal 40%](../assets/images/bab-37/03-itemset-kecil.png)
       <figcaption>Gambar 37.3. Kelompok barang yang sering dibeli</figcaption>
     </figure>
 
@@ -77,7 +77,7 @@ Setiap baris adalah satu transaksi dan setiap kolom adalah satu barang. Tanda `?
 5. Hubungkan `Keranjang` ke **Association Rules** dan beri nama `Aturan Kecil`. Atur **Min. supp.** `40%` dan **Min. conf.** `70%`, lalu klik **Find Rules**. Klik judul kolom **Lift** untuk mengurutkan.
 
     <figure markdown="span">
-      [![Association Rules: 15 aturan, diurutkan menurut lift](../assets/images/bab-37/04-aturan-kecil.png)](../assets/images/bab-37/04-aturan-kecil.png)
+      ![Association Rules: 15 aturan, diurutkan menurut lift](../assets/images/bab-37/04-aturan-kecil.png)
       <figcaption>Gambar 37.4. Aturan dari lima transaksi</figcaption>
     </figure>
 
@@ -88,7 +88,7 @@ Setiap baris adalah satu transaksi dan setiap kolom adalah satu barang. Tanda `?
 1. Tambahkan **Datasets** kedua dan beri nama `Toko`. Cari `Online Retail`, lalu klik dua kali barisnya.
 
     <figure markdown="span">
-      [![Widget Datasets dengan Online Retail terpilih](../assets/images/bab-37/05-online-retail.png)](../assets/images/bab-37/05-online-retail.png)
+      ![Widget Datasets dengan Online Retail terpilih](../assets/images/bab-37/05-online-retail.png)
       <figcaption>Gambar 37.5. Memilih data toko</figcaption>
     </figure>
 
@@ -97,7 +97,7 @@ Setiap baris adalah satu transaksi dan setiap kolom adalah satu barang. Tanda `?
 2. Hubungkan `Toko` ke **Discretize**. Klik **General preset** di baris paling atas, pilih **Custom**, lalu ketik `0.5`.
 
     <figure markdown="span">
-      [![Discretize dengan pengaturan umum Custom 0.5](../assets/images/bab-37/06-discretize.png)](../assets/images/bab-37/06-discretize.png)
+      ![Discretize dengan pengaturan umum Custom 0.5](../assets/images/bab-37/06-discretize.png)
       <figcaption>Gambar 37.6. Mengubah jumlah barang menjadi dibeli</figcaption>
     </figure>
 
@@ -108,7 +108,7 @@ Setiap baris adalah satu transaksi dan setiap kolom adalah satu barang. Tanda `?
 1. Hubungkan **Discretize** ke **Frequent Itemsets**. Atur **Minimal support** `5%`, lalu centang kotak di sebelah **Find Itemsets**.
 
     <figure markdown="span">
-      [![Frequent Itemsets: Bottle ada di 262 transaksi atau 28,67%](../assets/images/bab-37/07-frequent-itemsets.png)](../assets/images/bab-37/07-frequent-itemsets.png)
+      ![Frequent Itemsets: Bottle ada di 262 transaksi atau 28,67%](../assets/images/bab-37/07-frequent-itemsets.png)
       <figcaption>Gambar 37.7. Barang yang paling sering dibeli</figcaption>
     </figure>
 
@@ -117,7 +117,7 @@ Setiap baris adalah satu transaksi dan setiap kolom adalah satu barang. Tanda `?
 2. Hubungkan **Discretize** ke **Association Rules**. Atur **Min. supp.** `5%` dan **Min. conf.** `50%`, klik **Find Rules**, lalu urutkan menurut **Lift**.
 
     <figure markdown="span">
-      [![Association Rules: 18 aturan, lift tertinggi 2,824](../assets/images/bab-37/08-association-rules.png)](../assets/images/bab-37/08-association-rules.png)
+      ![Association Rules: 18 aturan, lift tertinggi 2,824](../assets/images/bab-37/08-association-rules.png)
       <figcaption>Gambar 37.8. Aturan dari data toko</figcaption>
     </figure>
 
@@ -126,7 +126,7 @@ Setiap baris adalah satu transaksi dan setiap kolom adalah satu barang. Tanda `?
 3. Klik aturan teratas. Hubungkan **Association Rules** ke **Data Table** dan beri nama `Transaksi`.
 
     <figure markdown="span">
-      [![Data Table berisi 50 transaksi yang cocok dengan aturan](../assets/images/bab-37/09-transaksi.png)](../assets/images/bab-37/09-transaksi.png)
+      ![Data Table berisi 50 transaksi yang cocok dengan aturan](../assets/images/bab-37/09-transaksi.png)
       <figcaption>Gambar 37.9. Transaksi yang cocok dengan satu aturan</figcaption>
     </figure>
 
@@ -135,7 +135,7 @@ Setiap baris adalah satu transaksi dan setiap kolom adalah satu barang. Tanda `?
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-37/10-kanvas-akhir.png)](../assets/images/bab-37/10-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-37/10-kanvas-akhir.png)
   <figcaption>Gambar 37.10. Workflow akhir</figcaption>
 </figure>
 

@@ -40,7 +40,7 @@ Detak jantung maksimum wajar menurun seiring umur. Perkiraan kasarnya adalah `22
 2. Klik **New**, pilih **Numeric**. Di **Name** ketik `persen detak maks`, dan di **Expression** ketik `max_HR / (220 - age) * 100`. Klik **Send**.
 
     <figure markdown="span">
-      [![Formula: variabel persen detak maks dengan ekspresi max_HR / (220 - age) * 100](../assets/images/bab-18/01-formula.png)](../assets/images/bab-18/01-formula.png)
+      ![Formula: variabel persen detak maks dengan ekspresi max_HR / (220 - age) * 100](../assets/images/bab-18/01-formula.png)
       <figcaption>Gambar 18.1. Membuat fitur baru dari dua kolom</figcaption>
     </figure>
 
@@ -49,7 +49,7 @@ Detak jantung maksimum wajar menurun seiring umur. Perkiraan kasarnya adalah `22
 3. Hubungkan **Formula** ke **Distributions** bernama `Persen Detak`. Pilih `persen detak maks` dan atur **Bin width** ke 20.
 
     <figure markdown="span">
-      [![Distributions persen detak maks dibagi menurut diameter narrowing; pasien kelas 1 lebih banyak di nilai rendah](../assets/images/bab-18/02-persen-detak.png)](../assets/images/bab-18/02-persen-detak.png)
+      ![Distributions persen detak maks dibagi menurut diameter narrowing; pasien kelas 1 lebih banyak di nilai rendah](../assets/images/bab-18/02-persen-detak.png)
       <figcaption>Gambar 18.2. Sebaran fitur baru menurut penyempitan pembuluh</figcaption>
     </figure>
 
@@ -62,7 +62,7 @@ Detak jantung maksimum wajar menurun seiring umur. Perkiraan kasarnya adalah `22
 2. Isi baris pertama: **Name** `tanpa nyeri`, **Substring** `asymptomatic`. Di baris kedua isi **Name** `ada nyeri` dan biarkan **Substring** kosong. Klik **Apply**.
 
     <figure markdown="span">
-      [![Create Class dari chest pain: tanpa nyeri berisi 144 orang dan ada nyeri 159 orang](../assets/images/bab-18/03-create-class.png)](../assets/images/bab-18/03-create-class.png)
+      ![Create Class dari chest pain: tanpa nyeri berisi 144 orang dan ada nyeri 159 orang](../assets/images/bab-18/03-create-class.png)
       <figcaption>Gambar 18.3. Membuat target baru dari kolom kategorikal</figcaption>
     </figure>
 
@@ -71,7 +71,7 @@ Detak jantung maksimum wajar menurun seiring umur. Perkiraan kasarnya adalah `22
 3. Hubungkan **Create Class** ke **Data Table** bernama `Kelas Baru`.
 
     <figure markdown="span">
-      [![Data Table: gejala menjadi target dan diameter narrowing menjadi meta](../assets/images/bab-18/04-kelas-baru.png)](../assets/images/bab-18/04-kelas-baru.png)
+      ![Data Table: gejala menjadi target dan diameter narrowing menjadi meta](../assets/images/bab-18/04-kelas-baru.png)
       <figcaption>Gambar 18.4. Kolom target yang baru</figcaption>
     </figure>
 
@@ -82,7 +82,7 @@ Detak jantung maksimum wajar menurun seiring umur. Perkiraan kasarnya adalah `22
 1. Hubungkan **Data Jantung** ke **Rank** dan buka jendelanya.
 
     <figure markdown="span">
-      [![Rank mengurutkan fitur menurut Gain ratio dan Gini; lima teratas terpilih](../assets/images/bab-18/05-rank.png)](../assets/images/bab-18/05-rank.png)
+      ![Rank mengurutkan fitur menurut Gain ratio dan Gini; lima teratas terpilih](../assets/images/bab-18/05-rank.png)
       <figcaption>Gambar 18.5. Peringkat fitur</figcaption>
     </figure>
 
@@ -91,7 +91,7 @@ Detak jantung maksimum wajar menurun seiring umur. Perkiraan kasarnya adalah `22
 2. Hubungkan **Rank** ke **Data Table** bernama `Lima Fitur`.
 
     <figure markdown="span">
-      [![Data Table berisi lima fitur terbaik dan target](../assets/images/bab-18/06-lima-fitur.png)](../assets/images/bab-18/06-lima-fitur.png)
+      ![Data Table berisi lima fitur terbaik dan target](../assets/images/bab-18/06-lima-fitur.png)
       <figcaption>Gambar 18.6. Data dengan lima fitur saja</figcaption>
     </figure>
 
@@ -104,14 +104,14 @@ Detak jantung maksimum wajar menurun seiring umur. Perkiraan kasarnya adalah `22
 2. Pada **Selected variables**, klik `alpha 0`, lalu tahan **Shift** dan klik kolom `alpha` yang terakhir. Pilih **Mean value** di **Operation**, lalu ketik `rata alpha` di **Output variable name**.
 
     <figure markdown="span">
-      [![Aggregate Columns: kolom alpha terpilih, operasi Mean value, nama rata alpha](../assets/images/bab-18/07-aggregate.png)](../assets/images/bab-18/07-aggregate.png)
+      ![Aggregate Columns: kolom alpha terpilih, operasi Mean value, nama rata alpha](../assets/images/bab-18/07-aggregate.png)
       <figcaption>Gambar 18.7. Merata-ratakan 18 kolom</figcaption>
     </figure>
 
 3. Hubungkan **Aggregate Columns** ke **Box Plot**. Pilih `rata alpha` di **Variable** dan `function` di **Subgroups**.
 
     <figure markdown="span">
-      [![Box Plot rata alpha menurut function; Resp paling rendah dan Ribo paling tinggi](../assets/images/bab-18/08-box-plot.png)](../assets/images/bab-18/08-box-plot.png)
+      ![Box Plot rata alpha menurut function; Resp paling rendah dan Ribo paling tinggi](../assets/images/bab-18/08-box-plot.png)
       <figcaption>Gambar 18.8. Rata-rata ekspresi alpha menurut fungsi gen</figcaption>
     </figure>
 
@@ -120,7 +120,7 @@ Detak jantung maksimum wajar menurun seiring umur. Perkiraan kasarnya adalah `22
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir: Data Jantung ke Formula, Create Class, dan Rank; Data Gen ke Aggregate Columns lalu Box Plot](../assets/images/bab-18/09-kanvas-akhir.png)](../assets/images/bab-18/09-kanvas-akhir.png)
+  ![Kanvas akhir: Data Jantung ke Formula, Create Class, dan Rank; Data Gen ke Aggregate Columns lalu Box Plot](../assets/images/bab-18/09-kanvas-akhir.png)
   <figcaption>Gambar 18.9. Workflow akhir</figcaption>
 </figure>
 

@@ -50,14 +50,14 @@ Sasaran ditulis sekarang, sebelum melihat hasil model. Di dunia nyata, dokterlah
 1. Tambahkan widget **File** dan beri nama `Jantung`. Pilih `heart_disease.tab`.
 
     <figure markdown="span">
-      [![Widget File dengan heart_disease.tab: 303 baris dan 13 feature](../assets/images/bab-41/01-file.png)](../assets/images/bab-41/01-file.png)
+      ![Widget File dengan heart_disease.tab: 303 baris dan 13 feature](../assets/images/bab-41/01-file.png)
       <figcaption>Gambar 41.1. Data Heart Disease</figcaption>
     </figure>
 
 2. Hubungkan `Jantung` ke **Distributions** dan pilih `diameter narrowing`.
 
     <figure markdown="span">
-      [![Distributions diameter narrowing: 164 bernilai 0 dan 139 bernilai 1](../assets/images/bab-41/02-distributions.png)](../assets/images/bab-41/02-distributions.png)
+      ![Distributions diameter narrowing: 164 bernilai 0 dan 139 bernilai 1](../assets/images/bab-41/02-distributions.png)
       <figcaption>Gambar 41.2. Jumlah pasien sakit dan tidak</figcaption>
     </figure>
 
@@ -66,7 +66,7 @@ Sasaran ditulis sekarang, sebelum melihat hasil model. Di dunia nyata, dokterlah
 3. Hubungkan `Jantung` ke **Data Sampler**. Atur **Fixed proportion of data** ke 70%, centang kedua pilihan di **Options**, lalu klik **Sample Data**.
 
     <figure markdown="span">
-      [![Data Sampler: 213 dan 90 baris](../assets/images/bab-41/03-data-sampler.png)](../assets/images/bab-41/03-data-sampler.png)
+      ![Data Sampler: 213 dan 90 baris](../assets/images/bab-41/03-data-sampler.png)
       <figcaption>Gambar 41.3. Memisahkan data uji akhir</figcaption>
     </figure>
 
@@ -79,7 +79,7 @@ Sasaran ditulis sekarang, sebelum melihat hasil model. Di dunia nyata, dokterlah
 2. Tambahkan **Test and Score** dan beri nama `Bandingkan`. Hubungkan **Data Sampler** dan ketiga model ke sana. Atur **Number of folds** ke 5 dan pilih `1` di **Evaluation results for target**.
 
     <figure markdown="span">
-      [![Test and Score membandingkan tiga model untuk kelas 1](../assets/images/bab-41/04-bandingkan.png)](../assets/images/bab-41/04-bandingkan.png)
+      ![Test and Score membandingkan tiga model untuk kelas 1](../assets/images/bab-41/04-bandingkan.png)
       <figcaption>Gambar 41.4. Membandingkan model</figcaption>
     </figure>
 
@@ -92,7 +92,7 @@ Sasaran ditulis sekarang, sebelum melihat hasil model. Di dunia nyata, dokterlah
 2. Seret garis putus-putus ke kiri sampai 0,20. Lihat angkanya di kotak **Info**.
 
     <figure markdown="span">
-      [![Calibration Plot dengan garis ambang di 0,20](../assets/images/bab-41/05-pilih-ambang.png)](../assets/images/bab-41/05-pilih-ambang.png)
+      ![Calibration Plot dengan garis ambang di 0,20](../assets/images/bab-41/05-pilih-ambang.png)
       <figcaption>Gambar 41.5. Mencari ambang yang mencapai sasaran</figcaption>
     </figure>
 
@@ -105,7 +105,7 @@ Sasaran ditulis sekarang, sebelum melihat hasil model. Di dunia nyata, dokterlah
 1. Tambahkan **Test and Score** kedua dan beri nama `Latih Ulang`. Hubungkan **Data Sampler** dan **Logistic Regression** ke sana. Pilih **Test on train data**.
 
     <figure markdown="span">
-      [![Test and Score dengan Test on train data](../assets/images/bab-41/06-latih-ulang.png)](../assets/images/bab-41/06-latih-ulang.png)
+      ![Test and Score dengan Test on train data](../assets/images/bab-41/06-latih-ulang.png)
       <figcaption>Gambar 41.6. Melatih satu model</figcaption>
     </figure>
 
@@ -114,7 +114,7 @@ Sasaran ditulis sekarang, sebelum melihat hasil model. Di dunia nyata, dokterlah
 2. Hubungkan `Latih Ulang` ke **Calibration Plot** kedua dan beri nama `Pasang Ambang`. Atur sama seperti `Pilih Ambang`, lalu seret garisnya ke 0,20.
 
     <figure markdown="span">
-      [![Calibration Plot kedua dengan ambang 0,20](../assets/images/bab-41/07-pasang-ambang.png)](../assets/images/bab-41/07-pasang-ambang.png)
+      ![Calibration Plot kedua dengan ambang 0,20](../assets/images/bab-41/07-pasang-ambang.png)
       <figcaption>Gambar 41.7. Memasang ambang pada model</figcaption>
     </figure>
 
@@ -127,7 +127,7 @@ Sasaran ditulis sekarang, sebelum melihat hasil model. Di dunia nyata, dokterlah
 2. Tambahkan **Predictions** dan beri nama `Uji Akhir`. Hubungkan **Logistic Regression**, `Pasang Ambang`, dan **Data Sampler** ke sana. Ganti sambungan dari **Data Sampler** menjadi **Remaining Data** ke **Data**. Pilih `1` di **Target class**.
 
     <figure markdown="span">
-      [![Predictions pada 90 pasien dengan dua model](../assets/images/bab-41/08-uji-akhir.png)](../assets/images/bab-41/08-uji-akhir.png)
+      ![Predictions pada 90 pasien dengan dua model](../assets/images/bab-41/08-uji-akhir.png)
       <figcaption>Gambar 41.8. Membandingkan ambang 0,50 dan 0,20</figcaption>
     </figure>
 
@@ -136,14 +136,14 @@ Sasaran ditulis sekarang, sebelum melihat hasil model. Di dunia nyata, dokterlah
 3. Hubungkan `Uji Akhir` ke **Confusion Matrix**. Pilih `Logistic Regression` di **Learners**.
 
     <figure markdown="span">
-      [![Confusion Matrix ambang 0,50: 10 orang sakit terlewat](../assets/images/bab-41/09-matrix-biasa.png)](../assets/images/bab-41/09-matrix-biasa.png)
+      ![Confusion Matrix ambang 0,50: 10 orang sakit terlewat](../assets/images/bab-41/09-matrix-biasa.png)
       <figcaption>Gambar 41.9. Ambang bawaan 0,50</figcaption>
     </figure>
 
 4. Pilih `Logistic Regression, thresh=0.20`.
 
     <figure markdown="span">
-      [![Confusion Matrix ambang 0,20: 4 orang sakit terlewat](../assets/images/bab-41/10-matrix-ambang.png)](../assets/images/bab-41/10-matrix-ambang.png)
+      ![Confusion Matrix ambang 0,20: 4 orang sakit terlewat](../assets/images/bab-41/10-matrix-ambang.png)
       <figcaption>Gambar 41.10. Ambang 0,20</figcaption>
     </figure>
 
@@ -156,7 +156,7 @@ Sasaran ditulis sekarang, sebelum melihat hasil model. Di dunia nyata, dokterlah
 5. Hubungkan **Logistic Regression** ke **Nomogram**. Pilih `1` di **Target class** dan isi **Best ranked** dengan `4`.
 
     <figure markdown="span">
-      [![Nomogram empat kolom yang paling berpengaruh](../assets/images/bab-41/11-nomogram.png)](../assets/images/bab-41/11-nomogram.png)
+      ![Nomogram empat kolom yang paling berpengaruh](../assets/images/bab-41/11-nomogram.png)
       <figcaption>Gambar 41.11. Kolom yang paling berpengaruh</figcaption>
     </figure>
 
@@ -165,7 +165,7 @@ Sasaran ditulis sekarang, sebelum melihat hasil model. Di dunia nyata, dokterlah
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir proyek](../assets/images/bab-41/12-kanvas-akhir.png)](../assets/images/bab-41/12-kanvas-akhir.png)
+  ![Kanvas akhir proyek](../assets/images/bab-41/12-kanvas-akhir.png)
   <figcaption>Gambar 41.12. Workflow akhir</figcaption>
 </figure>
 

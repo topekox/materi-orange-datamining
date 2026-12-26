@@ -64,7 +64,7 @@ Buat folder baru di komputer Anda, misalnya `latihan`, untuk menampung berkas da
 1. Tambahkan widget **File**, ganti namanya menjadi `Data Jantung`, lalu muat `heart_disease.tab`. Hubungkan ke **Select Rows**, lalu atur syaratnya menjadi **All variables** dan **are defined**.
 
     <figure markdown="span">
-      [![Select Rows dengan syarat All variables are defined, 297 baris cocok dan 6 tidak](../assets/images/bab-09/01-data-lengkap.png)](../assets/images/bab-09/01-data-lengkap.png)
+      ![Select Rows dengan syarat All variables are defined, 297 baris cocok dan 6 tidak](../assets/images/bab-09/01-data-lengkap.png)
       <figcaption>Gambar 9.1. Memilih baris yang datanya lengkap</figcaption>
     </figure>
 
@@ -75,7 +75,7 @@ Buat folder baru di komputer Anda, misalnya `latihan`, untuk menampung berkas da
 1. Hubungkan **Select Rows** ke **Save Data**, lalu buka jendelanya.
 
     <figure markdown="span">
-      [![Widget Save Data dengan opsi keterangan tipe tercentang dan tombol Save serta Save as](../assets/images/bab-09/02-save-data.png)](../assets/images/bab-09/02-save-data.png)
+      ![Widget Save Data dengan opsi keterangan tipe tercentang dan tombol Save serta Save as](../assets/images/bab-09/02-save-data.png)
       <figcaption>Gambar 9.2. Widget Save Data menerima 297 baris</figcaption>
     </figure>
 
@@ -84,7 +84,7 @@ Buat folder baru di komputer Anda, misalnya `latihan`, untuk menampung berkas da
 2. Klik **Save as ...**. Pilih folder `latihan`, isi nama `pasien-lengkap`, pilih format **Tab-separated values (\*.tab)**, lalu simpan.
 
     <figure markdown="span">
-      [![Tombol di Save Data berubah menjadi Save as pasien-lengkap.tab](../assets/images/bab-09/03-tersimpan.png)](../assets/images/bab-09/03-tersimpan.png)
+      ![Tombol di Save Data berubah menjadi Save as pasien-lengkap.tab](../assets/images/bab-09/03-tersimpan.png)
       <figcaption>Gambar 9.3. Nama berkas tampil di tombol</figcaption>
     </figure>
 
@@ -97,7 +97,7 @@ Cara terbaik memastikan data tersimpan dengan benar adalah memuatnya kembali.
 1. Tambahkan widget **File** baru, ganti namanya menjadi `Muat Ulang`. Klik **...**, lalu buka `pasien-lengkap.tab`. Gulir **Columns** sampai bawah.
 
     <figure markdown="span">
-      [![Widget File memuat pasien-lengkap.tab, diameter narrowing tetap berperan target](../assets/images/bab-09/04-muat-tab.png)](../assets/images/bab-09/04-muat-tab.png)
+      ![Widget File memuat pasien-lengkap.tab, diameter narrowing tetap berperan target](../assets/images/bab-09/04-muat-tab.png)
       <figcaption>Gambar 9.4. Peran target ikut tersimpan</figcaption>
     </figure>
 
@@ -110,14 +110,14 @@ Cara terbaik memastikan data tersimpan dengan benar adalah memuatnya kembali.
 1. Buka **Save Data**. Hapus centang **Add type annotations to header**. Klik **Save as ...**, pilih format **Comma-separated values (\*.csv)**, lalu simpan sebagai `pasien-lengkap`.
 
     <figure markdown="span">
-      [![Save Data tanpa keterangan tipe, tombolnya Save as pasien-lengkap.csv](../assets/images/bab-09/05-tanpa-keterangan.png)](../assets/images/bab-09/05-tanpa-keterangan.png)
+      ![Save Data tanpa keterangan tipe, tombolnya Save as pasien-lengkap.csv](../assets/images/bab-09/05-tanpa-keterangan.png)
       <figcaption>Gambar 9.5. Menyimpan CSV tanpa keterangan tipe</figcaption>
     </figure>
 
 2. Buka **Muat Ulang**, klik **...**, lalu buka `pasien-lengkap.csv`.
 
     <figure markdown="span">
-      [![Widget File memuat pasien-lengkap.csv dengan pesan Data has no target variable](../assets/images/bab-09/06-muat-csv.png)](../assets/images/bab-09/06-muat-csv.png)
+      ![Widget File memuat pasien-lengkap.csv dengan pesan Data has no target variable](../assets/images/bab-09/06-muat-csv.png)
       <figcaption>Gambar 9.6. Peran target hilang</figcaption>
     </figure>
 
@@ -134,7 +134,7 @@ Cara terbaik memastikan data tersimpan dengan benar adalah memuatnya kembali.
 2. Centang **Autosave when receiving new data**.
 
     <figure markdown="span">
-      [![Save Data dengan opsi Autosave when receiving new data tercentang](../assets/images/bab-09/07-autosave.png)](../assets/images/bab-09/07-autosave.png)
+      ![Save Data dengan opsi Autosave when receiving new data tercentang](../assets/images/bab-09/07-autosave.png)
       <figcaption>Gambar 9.7. Penyimpanan otomatis aktif</figcaption>
     </figure>
 
@@ -146,7 +146,7 @@ Cara terbaik memastikan data tersimpan dengan benar adalah memuatnya kembali.
 3. Hapus centang **Autosave when receiving new data**. Workflow Anda sekarang seperti ini:
 
     <figure markdown="span">
-      [![Kanvas: Data Jantung, Select Rows, dan Save Data terhubung; widget Muat Ulang terpisah](../assets/images/bab-09/08-kanvas-akhir.png)](../assets/images/bab-09/08-kanvas-akhir.png)
+      ![Kanvas: Data Jantung, Select Rows, dan Save Data terhubung; widget Muat Ulang terpisah](../assets/images/bab-09/08-kanvas-akhir.png)
       <figcaption>Gambar 9.8. Workflow akhir</figcaption>
     </figure>
 

@@ -56,21 +56,21 @@ Sumber: Sutoyo, R., Chowanda, A., Achmad, S., dkk. (2022). *PRDECT-ID Dataset*. 
 2. Tambahkan widget **File** dan beri nama `Ulasan`. Buka `ulasan-belanja.csv`. Ubah **Role** `Kategori` menjadi **meta** dan `Sentimen` menjadi **target**, lalu klik **Apply**.
 
     <figure markdown="span">
-      [![Widget File dengan Sentimen sebagai target](../assets/images/bab-44/01-file.png)](../assets/images/bab-44/01-file.png)
+      ![Widget File dengan Sentimen sebagai target](../assets/images/bab-44/01-file.png)
       <figcaption>Gambar 44.1. Data ulasan belanja</figcaption>
     </figure>
 
 3. Hubungkan `Ulasan` ke **Corpus** dan beri nama `Korpus`. Pilih **Indonesian** di **Language**. Pastikan `Ulasan` ada di **Used text features**.
 
     <figure markdown="span">
-      [![Corpus dengan bahasa Indonesian dan kolom Ulasan](../assets/images/bab-44/02-corpus.png)](../assets/images/bab-44/02-corpus.png)
+      ![Corpus dengan bahasa Indonesian dan kolom Ulasan](../assets/images/bab-44/02-corpus.png)
       <figcaption>Gambar 44.2. Mengubah data menjadi korpus</figcaption>
     </figure>
 
 4. Hubungkan `Korpus` ke **Corpus Viewer** dan beri nama `Baca Ulasan`. Bacalah beberapa ulasan.
 
     <figure markdown="span">
-      [![Corpus Viewer menampilkan ulasan pertama](../assets/images/bab-44/03-baca-ulasan.png)](../assets/images/bab-44/03-baca-ulasan.png)
+      ![Corpus Viewer menampilkan ulasan pertama](../assets/images/bab-44/03-baca-ulasan.png)
       <figcaption>Gambar 44.3. Membaca ulasan</figcaption>
     </figure>
 
@@ -91,7 +91,7 @@ Sumber: Sutoyo, R., Chowanda, A., Achmad, S., dkk. (2022). *PRDECT-ID Dataset*. 
 3. Centang **Document frequency**, pilih **Absolute**, dan isi `5` dan `2000`.
 
     <figure markdown="span">
-      [![Preprocess Text dengan filter Regexp dan Document frequency 5 sampai 2000](../assets/images/bab-44/04-preprocess.png)](../assets/images/bab-44/04-preprocess.png)
+      ![Preprocess Text dengan filter Regexp dan Document frequency 5 sampai 2000](../assets/images/bab-44/04-preprocess.png)
       <figcaption>Gambar 44.4. Membersihkan teks</figcaption>
     </figure>
 
@@ -105,14 +105,14 @@ Sumber: Sutoyo, R., Chowanda, A., Achmad, S., dkk. (2022). *PRDECT-ID Dataset*. 
 1. Hubungkan **Preprocess Text** ke **Bag of Words**. Biarkan pengaturan bawaannya.
 
     <figure markdown="span">
-      [![Bag of Words dengan Term Frequency Count](../assets/images/bab-44/05-bag-of-words.png)](../assets/images/bab-44/05-bag-of-words.png)
+      ![Bag of Words dengan Term Frequency Count](../assets/images/bab-44/05-bag-of-words.png)
       <figcaption>Gambar 44.5. Mengubah kata menjadi angka</figcaption>
     </figure>
 
 2. Hubungkan **Bag of Words** ke **Data Sampler**. Atur **Fixed proportion of data** ke 70%, centang kedua pilihan di **Options**, lalu klik **Sample Data**.
 
     <figure markdown="span">
-      [![Data Sampler: 1400 dan 600 ulasan](../assets/images/bab-44/06-data-sampler.png)](../assets/images/bab-44/06-data-sampler.png)
+      ![Data Sampler: 1400 dan 600 ulasan](../assets/images/bab-44/06-data-sampler.png)
       <figcaption>Gambar 44.6. Memisahkan data uji</figcaption>
     </figure>
 
@@ -123,7 +123,7 @@ Sumber: Sutoyo, R., Chowanda, A., Achmad, S., dkk. (2022). *PRDECT-ID Dataset*. 
 1. Hubungkan **Data Sampler** ke **Sentiment Analysis** dan beri nama `Kamus`. Ganti sambungannya menjadi **Remaining Data** ke **Corpus**. Pilih **Multilingual sentiment** dengan bahasa **Indonesian**.
 
     <figure markdown="span">
-      [![Sentiment Analysis dengan Multilingual sentiment bahasa Indonesian](../assets/images/bab-44/07-kamus.png)](../assets/images/bab-44/07-kamus.png)
+      ![Sentiment Analysis dengan Multilingual sentiment bahasa Indonesian](../assets/images/bab-44/07-kamus.png)
       <figcaption>Gambar 44.7. Menilai dengan kamus kata</figcaption>
     </figure>
 
@@ -136,14 +136,14 @@ Sumber: Sutoyo, R., Chowanda, A., Achmad, S., dkk. (2022). *PRDECT-ID Dataset*. 
     ```
 
     <figure markdown="span">
-      [![Formula mengubah skor menjadi tebakan](../assets/images/bab-44/08-tebakan-kamus.png)](../assets/images/bab-44/08-tebakan-kamus.png)
+      ![Formula mengubah skor menjadi tebakan](../assets/images/bab-44/08-tebakan-kamus.png)
       <figcaption>Gambar 44.8. Mengubah skor menjadi tebakan</figcaption>
     </figure>
 
 3. Hubungkan `Tebakan Kamus` ke **Pivot Table** dan beri nama `Hasil Kamus`. Pilih `Sentimen` di **Rows** dan `Tebakan` di **Columns**.
 
     <figure markdown="span">
-      [![Pivot Table sentimen dan tebakan kamus](../assets/images/bab-44/09-hasil-kamus.png)](../assets/images/bab-44/09-hasil-kamus.png)
+      ![Pivot Table sentimen dan tebakan kamus](../assets/images/bab-44/09-hasil-kamus.png)
       <figcaption>Gambar 44.9. Hasil kamus kata</figcaption>
     </figure>
 
@@ -154,7 +154,7 @@ Sumber: Sutoyo, R., Chowanda, A., Achmad, S., dkk. (2022). *PRDECT-ID Dataset*. 
 1. Tambahkan **Logistic Regression** dan **Naive Bayes**. Hubungkan keduanya dan **Data Sampler** ke **Test and Score**, lalu beri nama `Bandingkan`. Atur **Number of folds** ke 5 dan pilih `negatif` di **Evaluation results for target**.
 
     <figure markdown="span">
-      [![Test and Score membandingkan dua model](../assets/images/bab-44/10-bandingkan.png)](../assets/images/bab-44/10-bandingkan.png)
+      ![Test and Score membandingkan dua model](../assets/images/bab-44/10-bandingkan.png)
       <figcaption>Gambar 44.10. Membandingkan model</figcaption>
     </figure>
 
@@ -165,7 +165,7 @@ Sumber: Sutoyo, R., Chowanda, A., Achmad, S., dkk. (2022). *PRDECT-ID Dataset*. 
 3. Hubungkan `Uji Akhir` ke **Confusion Matrix**, lalu klik **Select Misclassified**.
 
     <figure markdown="span">
-      [![Confusion Matrix: 281 dan 278 benar, 41 salah](../assets/images/bab-44/11-confusion-matrix.png)](../assets/images/bab-44/11-confusion-matrix.png)
+      ![Confusion Matrix: 281 dan 278 benar, 41 salah](../assets/images/bab-44/11-confusion-matrix.png)
       <figcaption>Gambar 44.11. Hasil model pada ulasan uji</figcaption>
     </figure>
 
@@ -182,7 +182,7 @@ Sumber: Sutoyo, R., Chowanda, A., Achmad, S., dkk. (2022). *PRDECT-ID Dataset*. 
 1. Hubungkan **Confusion Matrix** ke **Corpus Viewer** dan beri nama `Salah Tebak`.
 
     <figure markdown="span">
-      [![Corpus Viewer berisi 41 ulasan yang salah ditebak](../assets/images/bab-44/12-salah-tebak.png)](../assets/images/bab-44/12-salah-tebak.png)
+      ![Corpus Viewer berisi 41 ulasan yang salah ditebak](../assets/images/bab-44/12-salah-tebak.png)
       <figcaption>Gambar 44.12. Ulasan yang salah ditebak</figcaption>
     </figure>
 
@@ -193,7 +193,7 @@ Sumber: Sutoyo, R., Chowanda, A., Achmad, S., dkk. (2022). *PRDECT-ID Dataset*. 
 1. Hubungkan **Logistic Regression** ke **Data Table** dan beri nama `Kata Penentu`. Klik judul kolom `positif` sampai angka paling kecil ada di atas.
 
     <figure markdown="span">
-      [![Data Table koefisien: tidak, kurang, dan kecewa di atas](../assets/images/bab-44/13-kata-penentu.png)](../assets/images/bab-44/13-kata-penentu.png)
+      ![Data Table koefisien: tidak, kurang, dan kecewa di atas](../assets/images/bab-44/13-kata-penentu.png)
       <figcaption>Gambar 44.13. Kata yang menandai ulasan negatif</figcaption>
     </figure>
 
@@ -204,7 +204,7 @@ Sumber: Sutoyo, R., Chowanda, A., Achmad, S., dkk. (2022). *PRDECT-ID Dataset*. 
 3. Hubungkan `Ulasan Negatif` ke **Word Cloud** dan beri nama `Kata Keluhan`.
 
     <figure markdown="span">
-      [![Word Cloud 1000 ulasan negatif](../assets/images/bab-44/14-kata-keluhan.png)](../assets/images/bab-44/14-kata-keluhan.png)
+      ![Word Cloud 1000 ulasan negatif](../assets/images/bab-44/14-kata-keluhan.png)
       <figcaption>Gambar 44.14. Kata di ulasan negatif</figcaption>
     </figure>
 
@@ -213,7 +213,7 @@ Sumber: Sutoyo, R., Chowanda, A., Achmad, S., dkk. (2022). *PRDECT-ID Dataset*. 
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir proyek](../assets/images/bab-44/15-kanvas-akhir.png)](../assets/images/bab-44/15-kanvas-akhir.png)
+  ![Kanvas akhir proyek](../assets/images/bab-44/15-kanvas-akhir.png)
   <figcaption>Gambar 44.15. Workflow akhir</figcaption>
 </figure>
 

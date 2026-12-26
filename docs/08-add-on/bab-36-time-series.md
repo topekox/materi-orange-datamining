@@ -51,14 +51,14 @@ Bab ini memakai *Air passengers*, data klasik jumlah penumpang pesawat internasi
 2. Tambahkan widget **File**, beri nama `Penumpang`, lalu muat `airpassengers.csv`.
 
     <figure markdown="span">
-      [![Widget File memuat airpassengers.csv: 144 baris, Month dan Air passengers](../assets/images/bab-36/01-file.png)](../assets/images/bab-36/01-file.png)
+      ![Widget File memuat airpassengers.csv: 144 baris, Month dan Air passengers](../assets/images/bab-36/01-file.png)
       <figcaption>Gambar 36.1. Memuat data penumpang</figcaption>
     </figure>
 
 3. Hubungkan `Penumpang` ke **Form Timeseries**. Pilih **Select the column with date**, lalu pilih `Month` di **Variable**.
 
     <figure markdown="span">
-      [![Form Timeseries dengan kolom Month sebagai waktu](../assets/images/bab-36/02-form-timeseries.png)](../assets/images/bab-36/02-form-timeseries.png)
+      ![Form Timeseries dengan kolom Month sebagai waktu](../assets/images/bab-36/02-form-timeseries.png)
       <figcaption>Gambar 36.2. Menentukan kolom waktu</figcaption>
     </figure>
 
@@ -67,7 +67,7 @@ Bab ini memakai *Air passengers*, data klasik jumlah penumpang pesawat internasi
 4. Hubungkan **Form Timeseries** ke **Line Chart**.
 
     <figure markdown="span">
-      [![Line Chart jumlah penumpang 1949 sampai 1960](../assets/images/bab-36/03-line-chart.png)](../assets/images/bab-36/03-line-chart.png)
+      ![Line Chart jumlah penumpang 1949 sampai 1960](../assets/images/bab-36/03-line-chart.png)
       <figcaption>Gambar 36.3. Jumlah penumpang per bulan</figcaption>
     </figure>
 
@@ -78,7 +78,7 @@ Bab ini memakai *Air passengers*, data klasik jumlah penumpang pesawat internasi
 1. Hubungkan **Form Timeseries** ke **Correlogram**.
 
     <figure markdown="span">
-      [![Correlogram dengan batang tertinggi di jarak 12 bulan](../assets/images/bab-36/04-correlogram.png)](../assets/images/bab-36/04-correlogram.png)
+      ![Correlogram dengan batang tertinggi di jarak 12 bulan](../assets/images/bab-36/04-correlogram.png)
       <figcaption>Gambar 36.4. Pola yang berulang tiap 12 bulan</figcaption>
     </figure>
 
@@ -87,7 +87,7 @@ Bab ini memakai *Air passengers*, data klasik jumlah penumpang pesawat internasi
 2. Hubungkan **Form Timeseries** ke **Moving Transform**. Isi **Window width** dengan `12`, klik `Air passengers`, lalu centang **Mean value**.
 
     <figure markdown="span">
-      [![Moving Transform dengan Window width 12 dan Mean value](../assets/images/bab-36/05-moving-transform.png)](../assets/images/bab-36/05-moving-transform.png)
+      ![Moving Transform dengan Window width 12 dan Mean value](../assets/images/bab-36/05-moving-transform.png)
       <figcaption>Gambar 36.5. Menghitung rata-rata 12 bulan</figcaption>
     </figure>
 
@@ -96,7 +96,7 @@ Bab ini memakai *Air passengers*, data klasik jumlah penumpang pesawat internasi
 3. Hubungkan **Moving Transform** ke **Line Chart** baru dan beri nama `Tren`. Pilih kedua variabel sambil menahan ++cmd++ (++ctrl++ di Windows).
 
     <figure markdown="span">
-      [![Line Chart data asli dan rata-rata bergerak 12 bulan](../assets/images/bab-36/06-tren.png)](../assets/images/bab-36/06-tren.png)
+      ![Line Chart data asli dan rata-rata bergerak 12 bulan](../assets/images/bab-36/06-tren.png)
       <figcaption>Gambar 36.6. Data asli (merah) dan trennya (biru)</figcaption>
     </figure>
 
@@ -105,7 +105,7 @@ Bab ini memakai *Air passengers*, data klasik jumlah penumpang pesawat internasi
 4. Hubungkan **Form Timeseries** ke **Spiralogram**. Pilih **Month of year** di **Time Period**, `Month` di **Radial**, dan `Air passengers` di **Color**. Geser **Bin width** sampai tertulis **1 year**.
 
     <figure markdown="span">
-      [![Spiralogram: satu cincin per tahun, bulan Juli dan Agustus paling terang](../assets/images/bab-36/07-spiralogram.png)](../assets/images/bab-36/07-spiralogram.png)
+      ![Spiralogram: satu cincin per tahun, bulan Juli dan Agustus paling terang](../assets/images/bab-36/07-spiralogram.png)
       <figcaption>Gambar 36.7. Satu cincin untuk satu tahun</figcaption>
     </figure>
 
@@ -118,7 +118,7 @@ Bab ini memakai *Air passengers*, data klasik jumlah penumpang pesawat internasi
 2. Tambahkan **ARIMA Model** kedua bernama `Musiman`. Pengaturannya sama, tetapi isi **p** dengan `12`.
 
     <figure markdown="span">
-      [![ARIMA Model bernama Musiman dengan p 12, d 1, q 0](../assets/images/bab-36/08-arima.png)](../assets/images/bab-36/08-arima.png)
+      ![ARIMA Model bernama Musiman dengan p 12, d 1, q 0](../assets/images/bab-36/08-arima.png)
       <figcaption>Gambar 36.8. Pengaturan model Musiman</figcaption>
     </figure>
 
@@ -127,7 +127,7 @@ Bab ini memakai *Air passengers*, data klasik jumlah penumpang pesawat internasi
 3. Tambahkan **Line Chart** baru bernama `Ramalan`. Hubungkan **Form Timeseries** dan `Musiman` ke widget ini. Perbesar bagian kanan grafik dengan menggulir mouse.
 
     <figure markdown="span">
-      [![Line Chart dengan ramalan 12 bulan dan rentang 95%](../assets/images/bab-36/09-ramalan.png)](../assets/images/bab-36/09-ramalan.png)
+      ![Line Chart dengan ramalan 12 bulan dan rentang 95%](../assets/images/bab-36/09-ramalan.png)
       <figcaption>Gambar 36.9. Ramalan tahun 1961</figcaption>
     </figure>
 
@@ -140,7 +140,7 @@ Bab ini memakai *Air passengers*, data klasik jumlah penumpang pesawat internasi
 2. Isi **Number of folds** dengan `5` dan **Forecast steps** dengan `12`, lalu centang kotak di sebelah **Apply**.
 
     <figure markdown="span">
-      [![Model Evaluation: RMSE Sederhana 81,9 dan Musiman 28,8](../assets/images/bab-36/10-model-evaluation.png)](../assets/images/bab-36/10-model-evaluation.png)
+      ![Model Evaluation: RMSE Sederhana 81,9 dan Musiman 28,8](../assets/images/bab-36/10-model-evaluation.png)
       <figcaption>Gambar 36.10. Membandingkan dua model</figcaption>
     </figure>
 
@@ -149,7 +149,7 @@ Bab ini memakai *Air passengers*, data klasik jumlah penumpang pesawat internasi
 Workflow Anda sekarang seperti ini:
 
 <figure markdown="span">
-  [![Kanvas akhir bab ini](../assets/images/bab-36/11-kanvas-akhir.png)](../assets/images/bab-36/11-kanvas-akhir.png)
+  ![Kanvas akhir bab ini](../assets/images/bab-36/11-kanvas-akhir.png)
   <figcaption>Gambar 36.11. Workflow akhir</figcaption>
 </figure>
 

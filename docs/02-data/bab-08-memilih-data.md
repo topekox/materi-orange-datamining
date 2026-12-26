@@ -40,7 +40,7 @@ Bab ini memakai dua dataset bawaan Orange:
 1. Tambahkan widget **File**, ganti namanya menjadi `Data Jantung`, lalu muat `heart_disease.tab`. Hubungkan ke **Select Columns** dan buka jendelanya.
 
     <figure markdown="span">
-      [![Select Columns dengan 13 kolom di Features dan 1 kolom di Target](../assets/images/bab-08/01-select-columns-awal.png)](../assets/images/bab-08/01-select-columns-awal.png)
+      ![Select Columns dengan 13 kolom di Features dan 1 kolom di Target](../assets/images/bab-08/01-select-columns-awal.png)
       <figcaption>Gambar 8.1. Keadaan awal Select Columns</figcaption>
     </figure>
 
@@ -49,7 +49,7 @@ Bab ini memakai dua dataset bawaan Orange:
 2. Di **Features**, klik `fasting blood sugar > 120`. Tahan ++cmd++ (di Windows ++ctrl++), lalu klik `rest ECG`, `exerc ind ang`, `ST by exercise`, `slope peak exc ST`, `major vessels colored`, dan `thal`.
 
     <figure markdown="span">
-      [![Beberapa kolom di Features terpilih dan tombol panah mengarah ke kiri](../assets/images/bab-08/02-memilih-kolom.png)](../assets/images/bab-08/02-memilih-kolom.png)
+      ![Beberapa kolom di Features terpilih dan tombol panah mengarah ke kiri](../assets/images/bab-08/02-memilih-kolom.png)
       <figcaption>Gambar 8.2. Kolom yang tidak diperlukan dipilih</figcaption>
     </figure>
 
@@ -58,7 +58,7 @@ Bab ini memakai dua dataset bawaan Orange:
 3. Klik tombol **<**. Ketujuh kolom pindah ke **Ignored**.
 
     <figure markdown="span">
-      [![Tujuh kolom di Ignored dan enam kolom di Features](../assets/images/bab-08/03-kolom-diabaikan.png)](../assets/images/bab-08/03-kolom-diabaikan.png)
+      ![Tujuh kolom di Ignored dan enam kolom di Features](../assets/images/bab-08/03-kolom-diabaikan.png)
       <figcaption>Gambar 8.3. Tujuh kolom diabaikan, enam tersisa</figcaption>
     </figure>
 
@@ -71,7 +71,7 @@ Bab ini memakai dua dataset bawaan Orange:
 2. Klik **Add Condition**. Atur syarat kedua menjadi `age`, **is at least**, lalu ketik `60` dan tekan ++enter++.
 
     <figure markdown="span">
-      [![Select Rows dengan syarat gender is female dan age is at least 60](../assets/images/bab-08/04-dua-syarat.png)](../assets/images/bab-08/04-dua-syarat.png)
+      ![Select Rows dengan syarat gender is female dan age is at least 60](../assets/images/bab-08/04-dua-syarat.png)
       <figcaption>Gambar 8.4. Dua syarat untuk memilih baris</figcaption>
     </figure>
 
@@ -80,7 +80,7 @@ Bab ini memakai dua dataset bawaan Orange:
 3. Hubungkan **Select Rows** ke **Data Table**, ganti namanya menjadi `Pasien Terpilih`, lalu buka jendelanya.
 
     <figure markdown="span">
-      [![Data Table berisi 39 baris, semuanya perempuan berumur 60 tahun ke atas](../assets/images/bab-08/05-pasien-terpilih.png)](../assets/images/bab-08/05-pasien-terpilih.png)
+      ![Data Table berisi 39 baris, semuanya perempuan berumur 60 tahun ke atas](../assets/images/bab-08/05-pasien-terpilih.png)
       <figcaption>Gambar 8.5. Pasien yang memenuhi kedua syarat</figcaption>
     </figure>
 
@@ -94,7 +94,7 @@ Bab ini memakai dua dataset bawaan Orange:
 1. Hubungkan **Data Jantung** ke **Data Sampler**, lalu buka jendelanya. Biarkan **Fixed proportion of data** pada **70 %**.
 
     <figure markdown="span">
-      [![Data Sampler dengan Fixed proportion of data 70 % dan Replicable sampling tercentang](../assets/images/bab-08/06-data-sampler.png)](../assets/images/bab-08/06-data-sampler.png)
+      ![Data Sampler dengan Fixed proportion of data 70 % dan Replicable sampling tercentang](../assets/images/bab-08/06-data-sampler.png)
       <figcaption>Gambar 8.6. Mengambil 70% data secara acak</figcaption>
     </figure>
 
@@ -103,7 +103,7 @@ Bab ini memakai dua dataset bawaan Orange:
 2. Hubungkan **Data Sampler** ke **Data Table**, ganti namanya menjadi `Sampel`, lalu buka jendelanya.
 
     <figure markdown="span">
-      [![Data Table Sampel berisi 213 baris](../assets/images/bab-08/07-tabel-sampel.png)](../assets/images/bab-08/07-tabel-sampel.png)
+      ![Data Table Sampel berisi 213 baris](../assets/images/bab-08/07-tabel-sampel.png)
       <figcaption>Gambar 8.7. Isi sampel</figcaption>
     </figure>
 
@@ -121,7 +121,7 @@ Bab ini memakai dua dataset bawaan Orange:
 2. Di **Group by**, semua kolom awalnya terpilih. Gulir ke bawah, lalu klik `type` supaya hanya kolom itu yang terpilih.
 
     <figure markdown="span">
-      [![Widget Unique dengan type terpilih di Group by dan Last instance](../assets/images/bab-08/08-unique.png)](../assets/images/bab-08/08-unique.png)
+      ![Widget Unique dengan type terpilih di Group by dan Last instance](../assets/images/bab-08/08-unique.png)
       <figcaption>Gambar 8.8. Mengambil satu baris untuk setiap type</figcaption>
     </figure>
 
@@ -130,7 +130,7 @@ Bab ini memakai dua dataset bawaan Orange:
 3. Hubungkan **Unique** ke **Data Table**, ganti namanya menjadi `Satu per Jenis`, lalu buka jendelanya.
 
     <figure markdown="span">
-      [![Data Table berisi tujuh hewan, satu untuk setiap jenis](../assets/images/bab-08/09-satu-per-jenis.png)](../assets/images/bab-08/09-satu-per-jenis.png)
+      ![Data Table berisi tujuh hewan, satu untuk setiap jenis](../assets/images/bab-08/09-satu-per-jenis.png)
       <figcaption>Gambar 8.9. Satu hewan untuk setiap jenis</figcaption>
     </figure>
 
@@ -139,7 +139,7 @@ Bab ini memakai dua dataset bawaan Orange:
 4. Workflow Anda sekarang seperti ini:
 
     <figure markdown="span">
-      [![Kanvas dengan tiga alur: memilih kolom dan baris, mengambil sampel, dan Unique](../assets/images/bab-08/10-kanvas-akhir.png)](../assets/images/bab-08/10-kanvas-akhir.png)
+      ![Kanvas dengan tiga alur: memilih kolom dan baris, mengambil sampel, dan Unique](../assets/images/bab-08/10-kanvas-akhir.png)
       <figcaption>Gambar 8.10. Workflow akhir</figcaption>
     </figure>
 
