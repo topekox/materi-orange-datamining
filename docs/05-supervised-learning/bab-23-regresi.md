@@ -196,4 +196,4 @@ Untuk mencocokkan hasil, buka berkas workflow berikut di Orange lewat **File > O
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-23-regresi.ows){ .md-button .md-button--primary download="bab-23-regresi.ows" }
 
-**Bab berikutnya:** Bab 24, Evaluasi Model (sedang disiapkan).
+**Bab berikutnya:** [Bab 24: Evaluasi Model](bab-24-evaluasi-model.md).

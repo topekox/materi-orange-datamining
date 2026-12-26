@@ -29,3 +29,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 21: Klasifikasi Dasar](05-supervised-learning/bab-21-klasifikasi-dasar.md)
 - [Bab 22: Klasifikasi Lanjutan](05-supervised-learning/bab-22-klasifikasi-lanjutan.md)
 - [Bab 23: Regresi](05-supervised-learning/bab-23-regresi.md)
+- [Bab 24: Evaluasi Model](05-supervised-learning/bab-24-evaluasi-model.md)
