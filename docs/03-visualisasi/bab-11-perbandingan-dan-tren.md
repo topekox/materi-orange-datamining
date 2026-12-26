@@ -183,4 +183,4 @@ Simpan berkas ini di folder yang sama dengan `penjualan-kedai.csv`, lalu buka di
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-11-perbandingan-dan-tren.ows){ .md-button .md-button--primary download="bab-11-perbandingan-dan-tren.ows" }
 
-**Bab berikutnya:** Bab 12, Hubungan Numerik (sedang disiapkan).
+**Bab berikutnya:** [Bab 12: Hubungan Numerik](bab-12-hubungan-numerik.md).

@@ -66,6 +66,7 @@ nav:
       - 03-visualisasi/index.md
       - "Bab 10: Distribusi": 03-visualisasi/bab-10-distribusi.md
       - "Bab 11: Perbandingan dan Tren": 03-visualisasi/bab-11-perbandingan-dan-tren.md
+      - "Bab 12: Hubungan Numerik": 03-visualisasi/bab-12-hubungan-numerik.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:

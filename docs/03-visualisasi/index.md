@@ -6,5 +6,6 @@ Bagian ini membahas cara melihat pola dalam data lewat grafik: sebaran nilai, pe
 
 - [Bab 10: Distribusi](bab-10-distribusi.md): melihat sebaran nilai dan membandingkannya antarkelompok dengan histogram, box plot, dan violin plot.
 - [Bab 11: Perbandingan dan Tren](bab-11-perbandingan-dan-tren.md): membandingkan nilai dengan bar plot dan melihat perubahan antarwaktu dengan line plot.
+- [Bab 12: Hubungan Numerik](bab-12-hubungan-numerik.md): mencari dan membaca hubungan antarkolom dengan korelasi, scatter plot, dan heat map.
 
-Bab 12 sampai 15 sedang disiapkan.
+Bab 13 sampai 15 sedang disiapkan.
