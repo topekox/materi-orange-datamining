@@ -37,3 +37,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 29: Reduksi Dimensi](06-unsupervised-learning/bab-29-reduksi-dimensi.md)
 - [Bab 30: Ensemble dan Neural Network](07-teknik-lanjutan/bab-30-ensemble-neural-network.md)
 - [Bab 31: Penyetelan dan Kalibrasi](07-teknik-lanjutan/bab-31-penyetelan-dan-kalibrasi.md)
+- [Bab 32: Python Script](07-teknik-lanjutan/bab-32-python-script.md)

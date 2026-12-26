@@ -207,4 +207,4 @@ Untuk mencocokkan hasil, buka berkas workflow berikut di Orange lewat **File > O
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-31-penyetelan-dan-kalibrasi.ows){ .md-button .md-button--primary download="bab-31-penyetelan-dan-kalibrasi.ows" }
 
-**Bab berikutnya:** Bab 32, Python Script (sedang disiapkan).
+**Bab berikutnya:** [Bab 32: Python Script](bab-32-python-script.md).
