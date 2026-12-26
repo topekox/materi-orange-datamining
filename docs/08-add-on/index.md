@@ -11,3 +11,4 @@ Setiap bab di bagian ini membutuhkan add-on. Cara memasangnya dijelaskan di Bab 
 - [Bab 35: Image Analytics](bab-35-image-analytics.md): embedding, klaster, dan klasifikasi gambar.
 - [Bab 36: Time Series](bab-36-time-series.md): tren, pola musiman, dan peramalan.
 - [Bab 37: Associate](bab-37-associate.md): itemset, aturan asosiasi, dan lift.
+- [Bab 38: Geo dan Network](bab-38-geo-dan-network.md): peta, jaringan, dan kelompok.

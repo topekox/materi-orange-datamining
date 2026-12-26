@@ -205,4 +205,4 @@ Untuk mencocokkan hasil, pasang add-on **Associate** terlebih dahulu, lalu buka 
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-37-associate.ows){ .md-button .md-button--primary download="bab-37-associate.ows" }
 
-**Bab berikutnya:** Bab 38, Geo dan Network (sedang disiapkan).
+**Bab berikutnya:** [Bab 38: Geo dan Network](bab-38-geo-dan-network.md).

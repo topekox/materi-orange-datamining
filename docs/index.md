@@ -43,3 +43,4 @@ Materi disusun langkah demi langkah dengan screenshot aplikasi, dari dasar sampa
 - [Bab 35: Image Analytics](08-add-on/bab-35-image-analytics.md)
 - [Bab 36: Time Series](08-add-on/bab-36-time-series.md)
 - [Bab 37: Associate](08-add-on/bab-37-associate.md)
+- [Bab 38: Geo dan Network](08-add-on/bab-38-geo-dan-network.md)
