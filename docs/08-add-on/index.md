@@ -1,0 +1,9 @@
+# Bagian 8: Add-on
+
+Add-on menambah kemampuan Orange untuk jenis data dan pekerjaan tertentu, misalnya menjelaskan model, mengolah teks, gambar, deret waktu, dan peta.
+
+Setiap bab di bagian ini membutuhkan add-on. Cara memasangnya dijelaskan di Bab 33.
+
+## Bab yang tersedia
+
+- [Bab 33: Memasang Add-on dan Explain](bab-33-addon-dan-explain.md): memasang add-on, fitur penting, SHAP, dan ICE.

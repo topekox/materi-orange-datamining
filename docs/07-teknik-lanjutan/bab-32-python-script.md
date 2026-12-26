@@ -249,4 +249,4 @@ Untuk mencocokkan hasil, buka berkas workflow berikut di Orange lewat **File > O
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-32-python-script.ows){ .md-button .md-button--primary download="bab-32-python-script.ows" }
 
-**Bab berikutnya:** Bab 33, Memasang Add-on dan Explain (sedang disiapkan).
+**Bab berikutnya:** [Bab 33: Memasang Add-on dan Explain](../08-add-on/bab-33-addon-dan-explain.md).

@@ -95,6 +95,9 @@ nav:
       - "Bab 30: Ensemble dan Neural Network": 07-teknik-lanjutan/bab-30-ensemble-neural-network.md
       - "Bab 31: Penyetelan dan Kalibrasi": 07-teknik-lanjutan/bab-31-penyetelan-dan-kalibrasi.md
       - "Bab 32: Python Script": 07-teknik-lanjutan/bab-32-python-script.md
+  - "Bagian 8: Add-on":
+      - 08-add-on/index.md
+      - "Bab 33: Memasang Add-on dan Explain": 08-add-on/bab-33-addon-dan-explain.md
 
 # --- Plugins ----------------------------------------------------------------
 plugins:
