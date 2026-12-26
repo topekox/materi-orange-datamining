@@ -168,4 +168,4 @@ Untuk mencocokkan hasil, buka berkas workflow berikut di Orange lewat **File > O
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-30-ensemble-neural-network.ows){ .md-button .md-button--primary download="bab-30-ensemble-neural-network.ows" }
 
-**Bab berikutnya:** Bab 31, Penyetelan dan Kalibrasi (sedang disiapkan).
+**Bab berikutnya:** [Bab 31: Penyetelan dan Kalibrasi](bab-31-penyetelan-dan-kalibrasi.md).
