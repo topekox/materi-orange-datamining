@@ -1,0 +1,2690 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Belajar Orange Data Mining">
+      
+      
+      
+        <link rel="canonical" href="https://topekox.github.io/materi-orange-datamining/08-add-on/bab-35-image-analytics/">
+      
+      
+        <link rel="prev" href="../bab-34-text/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Bab 35: Image Analytics - Belajar Orange Data Mining</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#bab-35-image-analytics" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-header__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Belajar Orange Data Mining
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Bab 35: Image Analytics
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: system (click for light)"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Theme: system (click for light)" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: light (click for dark)"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Theme: light (click for dark)" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Theme: dark (click for system)"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Theme: dark (click for system)" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Belajar Orange Data Mining" class="md-nav__button md-logo" aria-label="Belajar Orange Data Mining" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Belajar Orange Data Mining
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../01-pengenalan/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 1: Pengenalan
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 1: Pengenalan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-01-pengenalan-data-mining/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 1: Pengenalan Data Mining
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-02-instalasi-dan-antarmuka/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 2: Instalasi dan Antarmuka
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-03-workflow-pertama/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 3: Workflow Pertama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-pengenalan/bab-04-mengelola-workflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 4: Mengelola Workflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../02-data/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 2: Data
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 2: Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-05-memuat-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 5: Memuat Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-06-tipe-dan-peran-variabel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 6: Tipe dan Peran Variabel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-07-memeriksa-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 7: Memeriksa Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-08-memilih-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 8: Memilih Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-data/bab-09-menyimpan-hasil/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 9: Menyimpan Hasil
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../03-visualisasi/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 3: Visualisasi
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 3: Visualisasi
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-visualisasi/bab-10-distribusi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 10: Distribusi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-visualisasi/bab-11-perbandingan-dan-tren/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 11: Perbandingan dan Tren
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-visualisasi/bab-12-hubungan-numerik/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 12: Hubungan Numerik
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-visualisasi/bab-13-hubungan-kategorikal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 13: Hubungan Kategorikal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-visualisasi/bab-14-data-multidimensi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 14: Data Multidimensi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-visualisasi/bab-15-eksplorasi-interaktif/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 15: Eksplorasi Interaktif
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../04-persiapan-data/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 4: Persiapan Data
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 4: Persiapan Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-persiapan-data/bab-16-pembersihan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 16: Pembersihan Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-persiapan-data/bab-17-transformasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 17: Transformasi Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-persiapan-data/bab-18-rekayasa-fitur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 18: Rekayasa Fitur
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-persiapan-data/bab-19-menggabungkan-dan-meringkas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 19: Menggabungkan dan Meringkas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../05-supervised-learning/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 5: Supervised Learning
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 5: Supervised Learning
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-supervised-learning/bab-20-konsep-pemodelan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 20: Konsep Pemodelan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-supervised-learning/bab-21-klasifikasi-dasar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 21: Klasifikasi Dasar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-supervised-learning/bab-22-klasifikasi-lanjutan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 22: Klasifikasi Lanjutan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-supervised-learning/bab-23-regresi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 23: Regresi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-supervised-learning/bab-24-evaluasi-model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 24: Evaluasi Model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-supervised-learning/bab-25-prediksi-data-baru/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 25: Prediksi Data Baru
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../06-unsupervised-learning/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 6: Unsupervised Learning
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 6: Unsupervised Learning
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-unsupervised-learning/bab-26-hierarchical-clustering/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 26: Jarak dan Hierarchical Clustering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-unsupervised-learning/bab-27-k-means/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 27: k-Means dan Evaluasi Klaster
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-unsupervised-learning/bab-28-clustering-lain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 28: Metode Clustering Lain
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-unsupervised-learning/bab-29-reduksi-dimensi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 29: Reduksi Dimensi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../07-teknik-lanjutan/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 7: Teknik Lanjutan
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 7: Teknik Lanjutan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-teknik-lanjutan/bab-30-ensemble-neural-network/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 30: Ensemble dan Neural Network
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-teknik-lanjutan/bab-31-penyetelan-dan-kalibrasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 31: Penyetelan dan Kalibrasi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-teknik-lanjutan/bab-32-python-script/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 32: Python Script
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bagian 8: Add-on
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_9" id="__nav_9_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Bagian 8: Add-on
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-33-addon-dan-explain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 33: Memasang Add-on dan Explain
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bab-34-text/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 34: Text
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 35: Image Analytics
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bab 35: Image Analytics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-memuat-gambar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Memuat gambar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-mengubah-gambar-menjadi-angka" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Mengubah gambar menjadi angka
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-mengelompokkan-gambar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Mengelompokkan gambar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-menebak-jenis-daun" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Menebak jenis daun
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Membaca hasil">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#memakai-foto-sendiri" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Memakai foto sendiri
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-belajar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan belajar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#konsep-singkat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Konsep singkat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#langkah-praktik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Langkah praktik
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Langkah praktik">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-memuat-gambar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Memuat gambar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-mengubah-gambar-menjadi-angka" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Mengubah gambar menjadi angka
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-mengelompokkan-gambar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Mengelompokkan gambar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-menebak-jenis-daun" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Menebak jenis daun
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#membaca-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Membaca hasil
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Membaca hasil">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#memakai-foto-sendiri" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Memakai foto sendiri
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kesalahan umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Bagian 8: Add-on
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="bab-35-image-analytics">Bab 35: Image Analytics<a class="headerlink" href="#bab-35-image-analytics" title="Permanent link">&para;</a></h1>
+<p><strong>Tingkat:</strong> Mahir · <strong>Prasyarat:</strong> <a href="../../05-supervised-learning/bab-24-evaluasi-model/">Bab 24</a>, <a href="../../06-unsupervised-learning/bab-26-hierarchical-clustering/">Bab 26</a>, dan <a href="../bab-33-addon-dan-explain/">Bab 33</a> · <strong>Add-on:</strong> Image Analytics 0.14.0 · <strong>Versi yang dipakai:</strong> Orange 3.41.0 di macOS</p>
+<p>Bagi komputer, foto hanyalah jutaan titik warna. Titik-titik itu tidak langsung berkata "ini daun maple". Di bab ini, Anda mengubah foto menjadi angka yang bermakna, lalu mengelompokkan dan menebak jenis daun tanpa menulis kode.</p>
+<h2 id="tujuan-belajar">Tujuan belajar<a class="headerlink" href="#tujuan-belajar" title="Permanent link">&para;</a></h2>
+<p>Setelah menyelesaikan bab ini, Anda dapat:</p>
+<ul>
+<li>memuat dan melihat kumpulan gambar</li>
+<li>mengubah gambar menjadi angka dengan <em>embedding</em></li>
+<li>mengelompokkan gambar yang mirip</li>
+<li>mengklasifikasikan gambar dan memeriksa kesalahannya</li>
+</ul>
+<h2 id="konsep-singkat">Konsep singkat<a class="headerlink" href="#konsep-singkat" title="Permanent link">&para;</a></h2>
+<p><em><strong>Embedding</strong></em> mengubah satu gambar menjadi sederet angka. Gambar yang mirip mendapat deretan angka yang mirip.</p>
+<p>Angka itu dihasilkan oleh <em>neural network</em> yang sudah dilatih orang lain dengan lebih dari sejuta foto. Jaringan itu sudah pandai mengenali bentuk, tepi, dan tekstur. Anda cukup meminjam kepandaiannya, sehingga puluhan foto saja bisa memberi hasil yang baik. Cara ini disebut <em><strong>transfer learning</strong></em>.</p>
+<p>Pembuat embedding di Orange (<strong>Embedder</strong>) ada dua macam:</p>
+<table>
+<thead>
+<tr>
+<th>Jenis</th>
+<th>Tempat gambar diproses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tanpa keterangan, mis. <strong>SqueezeNet</strong></td>
+<td>Di komputer Anda. Selain SqueezeNet, modelnya diunduh dulu saat pertama dipakai</td>
+</tr>
+<tr>
+<td>Bertanda <strong>(Remote)</strong>, mis. <strong>VGG-16 (Remote)</strong></td>
+<td><strong>Gambar dikirim ke server Orange</strong></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Gambar pribadi</p>
+<p>Jangan memakai embedder <strong>(Remote)</strong> untuk foto wajah, dokumen, atau data pasien. Pilih yang berjalan di komputer sendiri.</p>
+</div>
+<h2 id="dataset">Dataset<a class="headerlink" href="#dataset" title="Permanent link">&para;</a></h2>
+<p>Bab ini memakai <em>Luxembourg autumn leaves</em> dari katalog <strong>Datasets</strong> Orange: 79 foto daun yang dipetik di sebuah taman di Luksemburg pada musim gugur 2024. Targetnya <code>category</code>, dengan 8 jenis pohon. Sebagian besar namanya berbahasa Jerman:</p>
+<table>
+<thead>
+<tr>
+<th>Kategori</th>
+<th>Arti</th>
+<th>Foto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ahorn</code></td>
+<td>Maple</td>
+<td>11</td>
+</tr>
+<tr>
+<td><code>birke</code></td>
+<td>Birch</td>
+<td>14</td>
+</tr>
+<tr>
+<td><code>buche</code></td>
+<td>Beech</td>
+<td>11</td>
+</tr>
+<tr>
+<td><code>eiche</code></td>
+<td>Ek (<em>oak</em>)</td>
+<td>10</td>
+</tr>
+<tr>
+<td><code>fichte</code></td>
+<td>Spruce, sejenis cemara berdaun jarum</td>
+<td>9</td>
+</tr>
+<tr>
+<td><code>linde</code></td>
+<td>Linden</td>
+<td>10</td>
+</tr>
+<tr>
+<td><code>pine</code></td>
+<td>Pinus</td>
+<td>5</td>
+</tr>
+<tr>
+<td><code>vogelbeere</code></td>
+<td>Rowan, daunnya majemuk</td>
+<td>9</td>
+</tr>
+</tbody>
+</table>
+<h2 id="langkah-praktik">Langkah praktik<a class="headerlink" href="#langkah-praktik" title="Permanent link">&para;</a></h2>
+<h3 id="a-memuat-gambar">A. Memuat gambar<a class="headerlink" href="#a-memuat-gambar" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Pasang add-on <strong>Image Analytics</strong> lewat <strong>Options &gt; Add-ons...</strong>, lalu buka ulang Orange. Caranya sama dengan <a href="../bab-33-addon-dan-explain/#a-memasang-add-on">Bab 33</a>.</p>
+</li>
+<li>
+<p>Tambahkan widget <strong>Datasets</strong>. Ketik <code>Luxembourg autumn leaves</code> di kotak pencarian, lalu klik dua kali baris pertama. Tunggu sampai muncul titik hijau.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-35/01-datasets.png"><img alt="Widget Datasets dengan Luxembourg autumn leaves terpilih" src="../../assets/images/bab-35/01-datasets.png" /></a>
+  <figcaption>Gambar 35.1. Memilih kumpulan foto daun</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Hubungkan <strong>Datasets</strong> ke <strong>Image Viewer</strong>. Pilih <code>category</code> di <strong>Title Attribute</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-35/02-image-viewer.png"><img alt="Image Viewer menampilkan foto daun beserta jenisnya" src="../../assets/images/bab-35/02-image-viewer.png" /></a>
+  <figcaption>Gambar 35.2. Melihat isi dataset</figcaption>
+</figure></p>
+<p>Foto dimuat dari internet, jadi mungkin perlu beberapa detik.</p>
+</li>
+</ol>
+<h3 id="b-mengubah-gambar-menjadi-angka">B. Mengubah gambar menjadi angka<a class="headerlink" href="#b-mengubah-gambar-menjadi-angka" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Hubungkan <strong>Datasets</strong> ke <strong>Image Embedding</strong>. Pilih <strong>SqueezeNet</strong> di <strong>Embedder</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-35/03-image-embedding.png"><img alt="Image Embedding dengan embedder SqueezeNet" src="../../assets/images/bab-35/03-image-embedding.png" /></a>
+  <figcaption>Gambar 35.3. Mengubah gambar menjadi angka</figcaption>
+</figure></p>
+<p>Tunggu sampai angka keluaran di bagian bawah menjadi 79. Setiap foto sekarang punya 1.000 kolom angka.</p>
+</li>
+<li>
+<p>Hubungkan <strong>Image Embedding</strong> ke <strong>Image Grid</strong>. Pilih <strong>Crop</strong> di <strong>Image cell fit</strong> supaya fotonya mengisi kotak.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-35/04-image-grid.png"><img alt="Image Grid: daun yang mirip diletakkan berdekatan" src="../../assets/images/bab-35/04-image-grid.png" /></a>
+  <figcaption>Gambar 35.4. Daun yang mirip saling berdekatan</figcaption>
+</figure></p>
+<p>Widget ini menyusun foto berdasarkan kemiripan. Daun jarum berkumpul di kiri bawah, daun lebar bergerigi di kanan bawah, dan daun bulat di atas. Kita belum memberi tahu jenisnya sama sekali.</p>
+</li>
+</ol>
+<h3 id="c-mengelompokkan-gambar">C. Mengelompokkan gambar<a class="headerlink" href="#c-mengelompokkan-gambar" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Hubungkan <strong>Image Embedding</strong> ke <strong>Distances</strong>. Pilih <strong>Cosine</strong>, yang cocok untuk membandingkan pola pada banyak kolom.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-35/05-distances.png"><img alt="Distances dengan metrik Cosine" src="../../assets/images/bab-35/05-distances.png" /></a>
+  <figcaption>Gambar 35.5. Mengukur kemiripan</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Hubungkan <strong>Distances</strong> ke <strong>Hierarchical Clustering</strong>. Pilih <strong>Ward</strong> di <strong>Linkage</strong>, <code>category</code> di <strong>Annotations</strong>, dan <strong>Top N</strong> <code>8</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-35/06-dendrogram.png"><img alt="Dendrogram dengan 8 klaster: fichte dan pine terpisah rapi" src="../../assets/images/bab-35/06-dendrogram.png" /></a>
+  <figcaption>Gambar 35.6. Klaster foto daun</figcaption>
+</figure></p>
+<p>Klaster C1 berisi semua <code>fichte</code>, sedangkan C2 dan C3 hanya berisi <code>pine</code>. Klaster C4 mencampur <code>ahorn</code> dan <code>eiche</code>, dua jenis daun yang sama-sama berlekuk.</p>
+</li>
+</ol>
+<h3 id="d-menebak-jenis-daun">D. Menebak jenis daun<a class="headerlink" href="#d-menebak-jenis-daun" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Hubungkan <strong>Image Embedding</strong> dan <strong>Logistic Regression</strong> ke <strong>Test and Score</strong>. Pilih <strong>Cross validation</strong> dengan <strong>Number of folds</strong> <code>5</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-35/07-test-and-score.png"><img alt="Test and Score: Logistic Regression AUC 0,995 dan CA 0,899" src="../../assets/images/bab-35/07-test-and-score.png" /></a>
+  <figcaption>Gambar 35.7. Skor klasifikasi daun</figcaption>
+</figure></p>
+<p><strong>CA</strong> 0,899 berarti 71 dari 79 foto ditebak benar. Jika selalu menebak jenis terbanyak (<code>birke</code>), hanya 14 yang benar.</p>
+</li>
+<li>
+<p>Hubungkan <strong>Test and Score</strong> ke <strong>Confusion Matrix</strong>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-35/08-confusion-matrix.png"><img alt="Confusion Matrix 8 jenis daun: 71 benar dan 8 salah" src="../../assets/images/bab-35/08-confusion-matrix.png" /></a>
+  <figcaption>Gambar 35.8. Jenis daun yang tertukar</figcaption>
+</figure></p>
+<p>Panel kiri di gambar ini disembunyikan dengan mengklik panah di tepinya, supaya semua kolom terlihat.</p>
+</li>
+<li>
+<p>Klik <strong>Select Misclassified</strong>. Hubungkan <strong>Confusion Matrix</strong> ke <strong>Image Viewer</strong> kedua dan beri nama <code>Salah Tebak</code>.</p>
+<p><figure markdown="span">
+  <a href="../../assets/images/bab-35/09-salah-tebak.png"><img alt="Image Viewer menampilkan delapan daun yang salah ditebak" src="../../assets/images/bab-35/09-salah-tebak.png" /></a>
+  <figcaption>Gambar 35.9. Delapan daun yang salah ditebak</figcaption>
+</figure></p>
+<p>Anda bisa melihat langsung foto yang salah ditebak. Tulisan di bawah foto adalah jenis yang sebenarnya.</p>
+</li>
+</ol>
+<p>Workflow Anda sekarang seperti ini:</p>
+<figure>
+  <a href="../../assets/images/bab-35/10-kanvas-akhir.png"><img alt="Kanvas akhir bab ini" src="../../assets/images/bab-35/10-kanvas-akhir.png" /></a>
+<br />
+<figcaption>Gambar 35.10. Workflow akhir</figcaption>
+</figure>
+<h2 id="membaca-hasil">Membaca hasil<a class="headerlink" href="#membaca-hasil" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Kesalahannya masuk akal.</strong> <code>eiche</code> dikira <code>ahorn</code> karena sama-sama berlekuk, dan <code>linde</code> dikira <code>buche</code> karena sama-sama membulat. Jenis yang bentuknya khas, yaitu <code>fichte</code> dan <code>pine</code>, tidak pernah salah.</li>
+<li><strong>Latar belakang ikut dibaca.</strong> Sebagian foto diambil di atas kertas dan sebagian memperlihatkan rumput. Jika satu jenis selalu difoto di rumput, model bisa belajar mengenali rumputnya, bukan daunnya.</li>
+<li><strong>Datanya sedikit.</strong> Satu foto mengubah <strong>CA</strong> sekitar 0,013. Foto dari taman, musim, atau kamera lain bisa memberi hasil yang berbeda.</li>
+<li><strong>Kolom embedding tidak punya nama yang berarti.</strong> Kita tahu gambarnya mirip, tetapi tidak tahu arti setiap kolomnya. Karena itu, memeriksa foto yang salah sangat penting.</li>
+</ul>
+<h3 id="memakai-foto-sendiri">Memakai foto sendiri<a class="headerlink" href="#memakai-foto-sendiri" title="Permanent link">&para;</a></h3>
+<p>Buat satu folder untuk setiap jenis, misalnya <code>apel</code> dan <code>jeruk</code>, lalu simpan semuanya di dalam satu folder induk. Muat folder induk itu dengan widget <strong>Import Images</strong>. Nama setiap folder otomatis menjadi <code>category</code>.</p>
+<h2 id="kesalahan-umum">Kesalahan umum<a class="headerlink" href="#kesalahan-umum" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Gejala</th>
+<th>Penyebab</th>
+<th>Solusi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Image Embedding</strong> lama di 0%</td>
+<td>Model embedder masih diunduh, atau koneksi lambat</td>
+<td>Tunggu sebentar dan periksa koneksi internet</td>
+</tr>
+<tr>
+<td>Pesan <em>Please provide data with an image attribute</em></td>
+<td>Data tidak punya kolom gambar</td>
+<td>Pakai <strong>Datasets</strong> atau <strong>Import Images</strong></td>
+</tr>
+<tr>
+<td>Foto tidak tampil di <strong>Image Viewer</strong></td>
+<td>Tidak ada koneksi internet</td>
+<td>Periksa koneksi, lalu buka ulang widgetnya</td>
+</tr>
+<tr>
+<td><strong>Hierarchical Clustering</strong> terasa acak</td>
+<td>Metrik kurang cocok</td>
+<td>Pakai <strong>Cosine</strong> di <strong>Distances</strong></td>
+</tr>
+<tr>
+<td>Skor tinggi, tetapi gagal pada foto baru</td>
+<td>Model mengenali latar, bukan benda</td>
+<td>Variasikan latar dan cahaya saat memotret</td>
+</tr>
+</tbody>
+</table>
+<h2 id="latihan">Latihan<a class="headerlink" href="#latihan" title="Permanent link">&para;</a></h2>
+<p>Kerjakan dulu, lalu klik <strong>Lihat jawaban</strong> untuk mencocokkan. Kembalikan pengaturannya setelah setiap soal.</p>
+<ol>
+<li>
+<p>Gulir dendrogram sampai bawah. Klaster mana saja yang hanya berisi satu jenis daun?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>C1 (<code>fichte</code>), C2 dan C3 (<code>pine</code>), serta C5 (<code>eiche</code>). C8 paling campur: <code>birke</code>, <code>vogelbeere</code>, <code>buche</code>, <code>ahorn</code>, dan <code>linde</code>.</p>
+</details>
+</li>
+<li>
+<p>Hubungkan <strong>kNN</strong> ke <strong>Test and Score</strong>. Bandingkan <strong>CA</strong>-nya dengan <strong>Logistic Regression</strong>.</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p><strong>CA</strong> kNN 0,810, lebih rendah daripada 0,899. <strong>AUC</strong>-nya juga lebih rendah: 0,960 dibanding 0,995.</p>
+</details>
+</li>
+<li>
+<p>Di <strong>Confusion Matrix</strong>, jenis apa yang paling sering salah ditebak? Dikira apa?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p><code>buche</code>, 3 dari 11 foto. Dua dikira <code>birke</code> dan satu dikira <code>vogelbeere</code>.</p>
+</details>
+</li>
+<li>
+<p>Di <strong>Datasets</strong>, ganti dengan <em>Traffic signs</em> (70 gambar rambu dalam 3 kelompok). Berapa <strong>CA</strong> Logistic Regression? Mengapa lebih tinggi?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>0,971. Gambar rambu seragam: warnanya tegas, bentuknya baku, dan latarnya polos. Foto daun jauh lebih beragam.</p>
+</details>
+</li>
+<li>
+<p>Ganti <strong>Embedder</strong> menjadi <strong>InceptionNeXt Atto</strong>, yang juga berjalan di komputer Anda. Apakah <strong>CA</strong> Logistic Regression berubah?</p>
+<details class="success">
+<summary>Lihat jawaban</summary>
+<p>Naik menjadi 0,949, atau 75 dari 79 foto. Modelnya lebih baru daripada SqueezeNet. Modelnya perlu diunduh dulu saat pertama dipakai.</p>
+</details>
+</li>
+</ol>
+<h2 id="ringkasan">Ringkasan<a class="headerlink" href="#ringkasan" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Image Embedding</strong> mengubah gambar menjadi angka dengan memanfaatkan jaringan yang sudah terlatih.</li>
+<li>Setelah menjadi angka, gambar bisa diolah dengan widget biasa: <strong>Distances</strong>, <strong>Hierarchical Clustering</strong>, dan <strong>Logistic Regression</strong>.</li>
+<li><strong>Image Grid</strong> menunjukkan kemiripan, dan <strong>Image Viewer</strong> membantu memeriksa kesalahan.</li>
+<li>Embedder <strong>(Remote)</strong> mengirim gambar ke server. Untuk gambar pribadi, pilih yang lokal.</li>
+</ul>
+<p>Untuk mencocokkan hasil, pasang add-on <strong>Image Analytics</strong> terlebih dahulu, lalu buka berkas workflow berikut di Orange lewat <strong>File &gt; Open</strong>. Fotonya dimuat dari internet.</p>
+<p><a class="md-button md-button--primary" download="bab-35-image-analytics.ows" href="../../assets/workflows/bab-35-image-analytics.ows"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Unduh contoh workflow (.ows)</a></p>
+<p><strong>Bab berikutnya:</strong> Bab 36, Time Series (sedang disiapkan).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../bab-34-text/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Bab 34: Text">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Bab 34: Text
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.indexes", "navigation.path", "navigation.footer", "navigation.top", "navigation.tracking", "toc.follow", "search.highlight", "search.suggest", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/vendor/mermaid/mermaid.min.js"></script>
+      
+        <script src="../../javascripts/mermaid-config.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
