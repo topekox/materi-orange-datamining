@@ -192,4 +192,4 @@ Untuk mencocokkan hasil, buka berkas workflow berikut di Orange lewat **File > O
 
 [:material-download: Unduh contoh workflow (.ows)](../assets/workflows/bab-27-k-means.ows){ .md-button .md-button--primary download="bab-27-k-means.ows" }
 
-**Bab berikutnya:** Bab 28, Metode Clustering Lain (sedang disiapkan).
+**Bab berikutnya:** [Bab 28: Metode Clustering Lain](bab-28-clustering-lain.md).
